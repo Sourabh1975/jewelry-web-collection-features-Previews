@@ -347,14 +347,14 @@ const SECTIONS = [
     title: "SECTION 1 — STOREFRONT / HOMEPAGE & DISCOVERY",
     filterGroup: "Storefront",
     features: [
-      { id: "s1-1", code: "S1·01", name: "Luxury homepage with hero banner/video", desc: "Editorial full-bleed campaign showcase with curated collection entry points.", cat: "Storefront" },
-      { id: "s1-2", code: "S1·02", name: "Featured collections", desc: "Curated bridal, heirloom polki, and contemporary diamond capsule grids.", cat: "Storefront" },
-      { id: "s1-3", code: "S1·03", name: "Product search with suggestions", desc: "Instant typeahead with gemstone, metal, and SKU visual suggestions.", cat: "Storefront" },
-      { id: "s1-4", code: "S1·04", name: "Filters: price, metal, gemstone, color, size and occasion", desc: "Multi-faceted editorial sidebar filtering with live inventory counts.", cat: "Storefront" },
-      { id: "s1-5", code: "S1·05", name: "Mobile responsive design", desc: "Touch-optimized luxury browsing across smartphone and tablet viewports.", cat: "Storefront" },
-      { id: "s1-6", code: "S1·06", name: "SEO-friendly pages", desc: "Structured schema markup, clean URLs, and live SERP metadata control.", cat: "Storefront" },
-      { id: "s1-7", code: "S1·07", name: "Fast loading and image optimization", desc: "Next-gen WebP/AVIF delivery with progressive blur-up for macro jewelry shots.", cat: "Storefront" },
-      { id: "s1-8", code: "S1·08", name: "Multi-language and multi-currency", desc: "Seamless switching between INR, USD, AED, GBP and regional languages.", cat: "Storefront" }
+      { id: "s1-1", code: "S1·01", icon: "web", name: "Luxury homepage with hero banner/video", desc: "Editorial full-bleed campaign showcase with curated collection entry points.", cat: "Storefront" },
+      { id: "s1-2", code: "S1·02", icon: "collections_bookmark", name: "Featured collections", desc: "Curated bridal, heirloom polki, and contemporary diamond capsule grids.", cat: "Storefront" },
+      { id: "s1-3", code: "S1·03", icon: "manage_search", name: "Product search with suggestions", desc: "Instant typeahead with gemstone, metal, and SKU visual suggestions.", cat: "Storefront" },
+      { id: "s1-4", code: "S1·04", icon: "tune", name: "Filters: price, metal, gemstone, color, size and occasion", desc: "Multi-faceted editorial sidebar filtering with live inventory counts.", cat: "Storefront" },
+      { id: "s1-5", code: "S1·05", icon: "smartphone", name: "Mobile responsive design", desc: "Touch-optimized luxury browsing across smartphone and tablet viewports.", cat: "Storefront" },
+      { id: "s1-6", code: "S1·06", icon: "travel_explore", name: "SEO-friendly pages", desc: "Structured schema markup, clean URLs, and live SERP metadata control.", cat: "Storefront" },
+      { id: "s1-7", code: "S1·07", icon: "bolt", name: "Fast loading and image optimization", desc: "Next-gen WebP/AVIF delivery with progressive blur-up for macro jewelry shots.", cat: "Storefront" },
+      { id: "s1-8", code: "S1·08", icon: "currency_exchange", name: "Multi-language and multi-currency", desc: "Seamless switching between INR, USD, AED, GBP and regional languages.", cat: "Storefront" }
     ]
   },
   {
@@ -363,14 +363,14 @@ const SECTIONS = [
     title: "SECTION 2 — STOREFRONT / PRODUCT EXPERIENCE",
     filterGroup: "Storefront",
     features: [
-      { id: "s2-1", code: "S2·01", name: "Product gallery with zoom, 360-degree view and videos", desc: "Interactive loupe zoom, 360° turntable spin, and atelier craftsmanship reel.", cat: "Storefront" },
-      { id: "s2-2", code: "S2·02", name: "Product details: purity, weight and dimensions", desc: "Transparent breakdown of gross weight, net gold weight, making charge & GST.", cat: "Storefront" },
-      { id: "s2-3", code: "S2·03", name: "Certification and care guide", desc: "IGI, GIA, and BIS Hallmark HUID verification alongside longevity care.", cat: "Storefront" },
-      { id: "s2-4", code: "S2·04", name: "Metal options: 18K gold, 22K gold, platinum, rose gold and white gold", desc: "Interactive alloy swatches updating jewelry finish, weight, and live pricing.", cat: "Storefront" },
-      { id: "s2-5", code: "S2·05", name: "Ring-size guide and size selector", desc: "Calibrated millimeter ring slider converting Indian, US, UK & EU sizes live.", cat: "Storefront" },
-      { id: "s2-6", code: "S2·06", name: "Wishlist and favorites", desc: "Private curation boards for bridal trousseaus and shareable gifting lists.", cat: "Storefront" },
-      { id: "s2-7", code: "S2·07", name: "Customer reviews and ratings", desc: "Verified patron testimonials with craftsmanship breakdown and occasion tags.", cat: "Storefront" },
-      { id: "s2-8", code: "S2·08", name: "Gift packaging and personalized message", desc: "Signature teak-velvet presentation boxes with handwritten calligraphy notes.", cat: "Storefront" }
+      { id: "s2-1", code: "S2·01", icon: "360", name: "Product gallery with zoom, 360-degree view and videos", desc: "Interactive loupe zoom, 360° turntable spin, and atelier craftsmanship reel.", cat: "Storefront" },
+      { id: "s2-2", code: "S2·02", icon: "scale", name: "Product details: purity, weight and dimensions", desc: "Transparent breakdown of gross weight, net gold weight, making charge & GST.", cat: "Storefront" },
+      { id: "s2-3", code: "S2·03", icon: "verified", name: "Certification and care guide", desc: "IGI, GIA, and BIS Hallmark HUID verification alongside longevity care.", cat: "Storefront" },
+      { id: "s2-4", code: "S2·04", icon: "palette", name: "Metal options: 18K gold, 22K gold, platinum, rose gold and white gold", desc: "Interactive alloy swatches updating jewelry finish, weight, and live pricing.", cat: "Storefront" },
+      { id: "s2-5", code: "S2·05", icon: "straighten", name: "Ring-size guide and size selector", desc: "Calibrated millimeter ring slider converting Indian, US, UK & EU sizes live.", cat: "Storefront" },
+      { id: "s2-6", code: "S2·06", icon: "favorite", name: "Wishlist and favorites", desc: "Private curation boards for bridal trousseaus and shareable gifting lists.", cat: "Storefront" },
+      { id: "s2-7", code: "S2·07", icon: "star_rate", name: "Customer reviews and ratings", desc: "Verified patron testimonials with craftsmanship breakdown and occasion tags.", cat: "Storefront" },
+      { id: "s2-8", code: "S2·08", icon: "redeem", name: "Gift packaging and personalized message", desc: "Signature teak-velvet presentation boxes with handwritten calligraphy notes.", cat: "Storefront" }
     ]
   },
   {
@@ -379,16 +379,16 @@ const SECTIONS = [
     title: "SECTION 3 — STOREFRONT / COMMERCE & SUPPORT",
     filterGroup: "Storefront",
     features: [
-      { id: "s3-1", code: "S3·01", name: "Add to cart and buy now", desc: "Live stateful jewel bag with insured delivery summary and express checkout.", cat: "Storefront" },
-      { id: "s3-2", code: "S3·02", name: "Secure checkout", desc: "Encrypted multi-step checkout synced to your active bag and armored delivery.", cat: "Storefront" },
-      { id: "s3-3", code: "S3·03", name: "Guest checkout and account login", desc: "Frictionless WhatsApp/SMS OTP login or discreet guest purchasing.", cat: "Storefront" },
-      { id: "s3-4", code: "S3·04", name: "UPI, cards, net banking, wallets and COD", desc: "Complete Indian payment rails with instant bank-grade verification.", cat: "Storefront" },
-      { id: "s3-5", code: "S3·05", name: "EMI and payment plans", desc: "Interactive zero-cost EMI & down-payment calculator for bridal pieces.", cat: "Storefront" },
-      { id: "s3-6", code: "S3·06", name: "Pincode delivery checker", desc: "Real-time serviceability and armored Sequel/Brinks transit time by pincode.", cat: "Storefront" },
-      { id: "s3-7", code: "S3·07", name: "Order tracking", desc: "Live milestone tracking from Jaipur karigar bench to sealed armored delivery.", cat: "Storefront" },
-      { id: "s3-8", code: "S3·08", name: "Shipping, returns and exchange policy", desc: "Transparent 15-day exchange, lifetime buyback, and insured transit terms.", cat: "Storefront" },
-      { id: "s3-9", code: "S3·09", name: "Coupon and discount system", desc: "Apply live privilege codes and making-charge waivers straight to your bag.", cat: "Storefront" },
-      { id: "s3-10", code: "S3·10", name: "Gift cards", desc: "Digital and physical gold-embossed Aurelia privilege gift cards.", cat: "Storefront" }
+      { id: "s3-1", code: "S3·01", icon: "shopping_bag", name: "Add to cart and buy now", desc: "Live stateful jewel bag with insured delivery summary and express checkout.", cat: "Storefront" },
+      { id: "s3-2", code: "S3·02", icon: "lock", name: "Secure checkout", desc: "Encrypted multi-step checkout synced to your active bag and armored delivery.", cat: "Storefront" },
+      { id: "s3-3", code: "S3·03", icon: "vpn_key", name: "Guest checkout and account login", desc: "Frictionless WhatsApp/SMS OTP login or discreet guest purchasing.", cat: "Storefront" },
+      { id: "s3-4", code: "S3·04", icon: "qr_code_scanner", name: "UPI, cards, net banking, wallets and COD", desc: "Complete Indian payment rails with instant bank-grade verification.", cat: "Storefront" },
+      { id: "s3-5", code: "S3·05", icon: "calendar_month", name: "EMI and payment plans", desc: "Interactive zero-cost EMI & down-payment calculator for bridal pieces.", cat: "Storefront" },
+      { id: "s3-6", code: "S3·06", icon: "pin_drop", name: "Pincode delivery checker", desc: "Real-time serviceability and armored Sequel/Brinks transit time by pincode.", cat: "Storefront" },
+      { id: "s3-7", code: "S3·07", icon: "local_shipping", name: "Order tracking", desc: "Live milestone tracking from Jaipur karigar bench to sealed armored delivery.", cat: "Storefront" },
+      { id: "s3-8", code: "S3·08", icon: "assignment_return", name: "Shipping, returns and exchange policy", desc: "Transparent 15-day exchange, lifetime buyback, and insured transit terms.", cat: "Storefront" },
+      { id: "s3-9", code: "S3·09", icon: "confirmation_number", name: "Coupon and discount system", desc: "Apply live privilege codes and making-charge waivers straight to your bag.", cat: "Storefront" },
+      { id: "s3-10", code: "S3·10", icon: "card_giftcard", name: "Gift cards", desc: "Digital and physical gold-embossed Aurelia privilege gift cards.", cat: "Storefront" }
     ]
   },
   {
@@ -397,14 +397,14 @@ const SECTIONS = [
     title: "SECTION 4 — STOREFRONT / RELATIONSHIP & RETENTION",
     filterGroup: "Storefront",
     features: [
-      { id: "s4-1", code: "S4·01", name: "Custom jewelry request", desc: "Live bespoke commission configurator with metal, gemstone, and budget.", cat: "Storefront" },
-      { id: "s4-2", code: "S4·02", name: "Book appointment with jewelry consultant", desc: "Interactive boutique or video-call scheduling with master gemologists.", cat: "Storefront" },
-      { id: "s4-3", code: "S4·03", name: "WhatsApp and chat support", desc: "Interactive concierge chat for sizing, bespoke styling, and order status.", cat: "Storefront" },
-      { id: "s4-4", code: "S4·04", name: "Store locator", desc: "Interactive flagship boutique finder across Mumbai, Delhi, and Jaipur.", cat: "Storefront" },
-      { id: "s4-5", code: "S4·05", name: "Newsletter subscription", desc: "Discreet invitations to trunk shows and private archive releases.", cat: "Storefront" },
-      { id: "s4-6", code: "S4·06", name: "New arrival and sale alerts", desc: "Automated WhatsApp and email alerts for back-in-stock heirlooms.", cat: "Storefront" },
-      { id: "s4-7", code: "S4·07", name: "Instagram and social gallery", desc: "Shoppable editorial lookbook featuring real brides and patrons.", cat: "Storefront" },
-      { id: "s4-8", code: "S4·08", name: "Loyalty and VIP membership", desc: "Aurelia Privé tier explorer with annual polishing & trunk previews.", cat: "Storefront" }
+      { id: "s4-1", code: "S4·01", icon: "draw", name: "Custom jewelry request", desc: "Live bespoke commission configurator with metal, gemstone, and budget.", cat: "Storefront" },
+      { id: "s4-2", code: "S4·02", icon: "event_available", name: "Book appointment with jewelry consultant", desc: "Interactive boutique or video-call scheduling with master gemologists.", cat: "Storefront" },
+      { id: "s4-3", code: "S4·03", icon: "support_agent", name: "WhatsApp and chat support", desc: "Interactive concierge chat for sizing, bespoke styling, and order status.", cat: "Storefront" },
+      { id: "s4-4", code: "S4·04", icon: "storefront", name: "Store locator", desc: "Interactive flagship boutique finder across Mumbai, Delhi, and Jaipur.", cat: "Storefront" },
+      { id: "s4-5", code: "S4·05", icon: "mail", name: "Newsletter subscription", desc: "Discreet invitations to trunk shows and private archive releases.", cat: "Storefront" },
+      { id: "s4-6", code: "S4·06", icon: "notifications_active", name: "New arrival and sale alerts", desc: "Automated WhatsApp and email alerts for back-in-stock heirlooms.", cat: "Storefront" },
+      { id: "s4-7", code: "S4·07", icon: "photo_library", name: "Instagram and social gallery", desc: "Shoppable editorial lookbook featuring real brides and patrons.", cat: "Storefront" },
+      { id: "s4-8", code: "S4·08", icon: "workspace_premium", name: "Loyalty and VIP membership", desc: "Aurelia Privé tier explorer with annual polishing & trunk previews.", cat: "Storefront" }
     ]
   },
   {
@@ -413,17 +413,17 @@ const SECTIONS = [
     title: "SECTION 5 — LUXURY BRAND / BRAND STORYTELLING",
     filterGroup: "Luxury Brand",
     features: [
-      { id: "s5-1", code: "S5·01", name: "Brand story and craftsmanship", desc: "Heritage narrative celebrating Jaipur karigars and generational artistry.", cat: "Luxury Brand" },
-      { id: "s5-2", code: "S5·02", name: "Made-to-order section", desc: "Dedicated atelier workflow for handcrafted, non-mass-produced pieces.", cat: "Luxury Brand" },
-      { id: "s5-3", code: "S5·03", name: "Diamond education guide", desc: "Interactive 4Cs simulator for Cut, Clarity, Color, and Carat proportions.", cat: "Luxury Brand" },
-      { id: "s5-4", code: "S5·04", name: "Jewelry care and maintenance guide", desc: "Interactive care rituals for Polki, Zambian emeralds, pearls, and 22K gold.", cat: "Luxury Brand" },
-      { id: "s5-5", code: "S5·05", name: "Certification showcase", desc: "Digital vault & live HUID checker for BIS Hallmark, IGI, and GIA authenticity.", cat: "Luxury Brand" },
-      { id: "s5-6", code: "S5·06", name: "Celebrity and influencer collection", desc: "Red-carpet appearances and shoppable editorial collaborations.", cat: "Luxury Brand" },
-      { id: "s5-7", code: "S5·07", name: "Private viewing request", desc: "Home or suite-level private trunk viewing for high-jewelry collectors.", cat: "Luxury Brand" },
-      { id: "s5-8", code: "S5·08", name: "Bridal consultation", desc: "Curated trousseau planning aligned to wedding ceremonies and outfits.", cat: "Luxury Brand" },
-      { id: "s5-9", code: "S5·09", name: "Personalization and engraving", desc: "Live custom monogramming, calligraphy styles, and inner-band preview.", cat: "Luxury Brand" },
-      { id: "s5-10", code: "S5·10", name: "Limited-edition collection labels", desc: "Numbered edition certificates for rare, one-of-a-kind gemstone suites.", cat: "Luxury Brand" },
-      { id: "s5-11", code: "S5·11", name: "Premium packaging showcase", desc: "Unboxing experience featuring handcrafted teak and champagne-suede cases.", cat: "Luxury Brand" }
+      { id: "s5-1", code: "S5·01", icon: "history_edu", name: "Brand story and craftsmanship", desc: "Heritage narrative celebrating Jaipur karigars and generational artistry.", cat: "Luxury Brand" },
+      { id: "s5-2", code: "S5·02", icon: "handyman", name: "Made-to-order section", desc: "Dedicated atelier workflow for handcrafted, non-mass-produced pieces.", cat: "Luxury Brand" },
+      { id: "s5-3", code: "S5·03", icon: "diamond", name: "Diamond education guide", desc: "Interactive 4Cs simulator for Cut, Clarity, Color, and Carat proportions.", cat: "Luxury Brand" },
+      { id: "s5-4", code: "S5·04", icon: "cleaning_services", name: "Jewelry care and maintenance guide", desc: "Interactive care rituals for Polki, Zambian emeralds, pearls, and 22K gold.", cat: "Luxury Brand" },
+      { id: "s5-5", code: "S5·05", icon: "verified_user", name: "Certification showcase", desc: "Digital vault & live HUID checker for BIS Hallmark, IGI, and GIA authenticity.", cat: "Luxury Brand" },
+      { id: "s5-6", code: "S5·06", icon: "stars", name: "Celebrity and influencer collection", desc: "Red-carpet appearances and shoppable editorial collaborations.", cat: "Luxury Brand" },
+      { id: "s5-7", code: "S5·07", icon: "visibility", name: "Private viewing request", desc: "Home or suite-level private trunk viewing for high-jewelry collectors.", cat: "Luxury Brand" },
+      { id: "s5-8", code: "S5·08", icon: "diversity_1", name: "Bridal consultation", desc: "Curated trousseau planning aligned to wedding ceremonies and outfits.", cat: "Luxury Brand" },
+      { id: "s5-9", code: "S5·09", icon: "edit_note", name: "Personalization and engraving", desc: "Live custom monogramming, calligraphy styles, and inner-band preview.", cat: "Luxury Brand" },
+      { id: "s5-10", code: "S5·10", icon: "military_tech", name: "Limited-edition collection labels", desc: "Numbered edition certificates for rare, one-of-a-kind gemstone suites.", cat: "Luxury Brand" },
+      { id: "s5-11", code: "S5·11", icon: "inventory_2", name: "Premium packaging showcase", desc: "Unboxing experience featuring handcrafted teak and champagne-suede cases.", cat: "Luxury Brand" }
     ]
   },
   {
@@ -432,14 +432,14 @@ const SECTIONS = [
     title: "SECTION 6 — ADMIN PANEL / OPERATIONS & CATALOG",
     filterGroup: "Admin Panel",
     features: [
-      { id: "s6-1", code: "S6·01", name: "Add, edit and delete products", desc: "Interactive catalog CRUD manager with SKU, purity, and gemstone metadata.", cat: "Admin Panel" },
-      { id: "s6-2", code: "S6·02", name: "Manage inventory and stock", desc: "Real-time vault tracking across Mumbai, Delhi, and Jaipur flagships.", cat: "Admin Panel" },
-      { id: "s6-3", code: "S6·03", name: "Manage orders and customers", desc: "Live order stage updater with VIP patron purchase history.", cat: "Admin Panel" },
-      { id: "s6-4", code: "S6·04", name: "Product variants and pricing", desc: "Automated gold-rate sync engine updating 18K, 22K & Platinum prices live.", cat: "Admin Panel" },
-      { id: "s6-5", code: "S6·05", name: "Coupon management", desc: "Create and toggle percentage, flat-value, or making-charge privilege codes.", cat: "Admin Panel" },
-      { id: "s6-6", code: "S6·06", name: "Appointment management", desc: "Boutique calendar assignment for gemologists and bridal stylists.", cat: "Admin Panel" },
-      { id: "s6-7", code: "S6·07", name: "Review moderation", desc: "Approve, feature, and respond to verified patron reviews live.", cat: "Admin Panel" },
-      { id: "s6-8", code: "S6·08", name: "Homepage banner management", desc: "Schedule seasonal campaign heroes and toggle active storefront slots.", cat: "Admin Panel" }
+      { id: "s6-1", code: "S6·01", icon: "add_box", name: "Add, edit and delete products", desc: "Interactive catalog CRUD manager with SKU, purity, and gemstone metadata.", cat: "Admin Panel" },
+      { id: "s6-2", code: "S6·02", icon: "warehouse", name: "Manage inventory and stock", desc: "Real-time vault tracking across Mumbai, Delhi, and Jaipur flagships.", cat: "Admin Panel" },
+      { id: "s6-3", code: "S6·03", icon: "receipt_long", name: "Manage orders and customers", desc: "Live order stage updater with VIP patron purchase history.", cat: "Admin Panel" },
+      { id: "s6-4", code: "S6·04", icon: "price_change", name: "Product variants and pricing", desc: "Automated gold-rate sync engine updating 18K, 22K & Platinum prices live.", cat: "Admin Panel" },
+      { id: "s6-5", code: "S6·05", icon: "sell", name: "Coupon management", desc: "Create and toggle percentage, flat-value, or making-charge privilege codes.", cat: "Admin Panel" },
+      { id: "s6-6", code: "S6·06", icon: "edit_calendar", name: "Appointment management", desc: "Boutique calendar assignment for gemologists and bridal stylists.", cat: "Admin Panel" },
+      { id: "s6-7", code: "S6·07", icon: "rate_review", name: "Review moderation", desc: "Approve, feature, and respond to verified patron reviews live.", cat: "Admin Panel" },
+      { id: "s6-8", code: "S6·08", icon: "view_carousel", name: "Homepage banner management", desc: "Schedule seasonal campaign heroes and toggle active storefront slots.", cat: "Admin Panel" }
     ]
   },
   {
@@ -448,12 +448,12 @@ const SECTIONS = [
     title: "SECTION 7 — ADMIN PANEL / INSIGHTS & SETTINGS",
     filterGroup: "Admin Panel",
     features: [
-      { id: "s7-1", code: "S7·01", name: "Sales analytics", desc: "Executive revenue chart, category mix breakdown, and conversion metrics.", cat: "Admin Panel" },
-      { id: "s7-2", code: "S7·02", name: "Abandoned cart tracking", desc: "Recover high-value carts with 1-click concierge WhatsApp nudges.", cat: "Admin Panel" },
-      { id: "s7-3", code: "S7·03", name: "Customer WhatsApp and email notifications", desc: "Automated crafting, hallmarking, and dispatch template tester.", cat: "Admin Panel" },
-      { id: "s7-4", code: "S7·04", name: "SEO metadata management", desc: "Per-page title, description, canonical URL & JSON-LD schema control.", cat: "Admin Panel" },
-      { id: "s7-5", code: "S7·05", name: "Tax, shipping and payment settings", desc: "3% jewelry GST engine, armored courier insurance & UPI/gateway keys.", cat: "Admin Panel" },
-      { id: "s7-6", code: "S7·06", name: "SSL, security and fraud protection", desc: "256-bit encryption, 3DS2 verification & ₹5L+ video KYC screening.", cat: "Admin Panel" }
+      { id: "s7-1", code: "S7·01", icon: "monitoring", name: "Sales analytics", desc: "Executive revenue chart, category mix breakdown, and conversion metrics.", cat: "Admin Panel" },
+      { id: "s7-2", code: "S7·02", icon: "remove_shopping_cart", name: "Abandoned cart tracking", desc: "Recover high-value carts with 1-click concierge WhatsApp nudges.", cat: "Admin Panel" },
+      { id: "s7-3", code: "S7·03", icon: "chat", name: "Customer WhatsApp and email notifications", desc: "Automated crafting, hallmarking, and dispatch template tester.", cat: "Admin Panel" },
+      { id: "s7-4", code: "S7·04", icon: "code", name: "SEO metadata management", desc: "Per-page title, description, canonical URL & JSON-LD schema control.", cat: "Admin Panel" },
+      { id: "s7-5", code: "S7·05", icon: "receipt", name: "Tax, shipping and payment settings", desc: "3% jewelry GST engine, armored courier insurance & UPI/gateway keys.", cat: "Admin Panel" },
+      { id: "s7-6", code: "S7·06", icon: "security", name: "SSL, security and fraud protection", desc: "256-bit encryption, 3DS2 verification & ₹5L+ video KYC screening.", cat: "Admin Panel" }
     ]
   },
   {
@@ -462,26 +462,26 @@ const SECTIONS = [
     title: "SECTION 8 — RECOMMENDED PAGES",
     filterGroup: "Recommended Pages",
     features: [
-      { id: "s8-1", code: "S8·01", name: "Home", desc: "Primary editorial storefront and brand campaign showcase.", cat: "Recommended Pages" },
-      { id: "s8-2", code: "S8·02", name: "Shop", desc: "Complete catalog with multi-faceted gemstone and metal filters.", cat: "Recommended Pages" },
-      { id: "s8-3", code: "S8·03", name: "Collections", desc: "Curated capsules including Bridal, Polki, and Solitaire.", cat: "Recommended Pages" },
-      { id: "s8-4", code: "S8·04", name: "Product details", desc: "Immersive product page with 360° view, purity breakdown, and sizing.", cat: "Recommended Pages" },
-      { id: "s8-5", code: "S8·05", name: "About us", desc: "Brand heritage since 1998, ethos, and atelier leadership.", cat: "Recommended Pages" },
-      { id: "s8-6", code: "S8·06", name: "Our craftsmanship", desc: "Step-by-step Jaipur karigar gouache, ghaat, and kundan setting process.", cat: "Recommended Pages" },
-      { id: "s8-7", code: "S8·07", name: "Bridal", desc: "Dedicated wedding ceremony suite: Mehndi, Sangeet, Pheras & Reception.", cat: "Recommended Pages" },
-      { id: "s8-8", code: "S8·08", name: "Custom jewelry", desc: "Bespoke commission intake and design consultation.", cat: "Recommended Pages" },
-      { id: "s8-9", code: "S8·09", name: "Book appointment", desc: "Private boutique or virtual gemologist scheduling.", cat: "Recommended Pages" },
-      { id: "s8-10", code: "S8·10", name: "Journal and blog", desc: "Interactive editorial essays on Polki heritage, emeralds, and styling.", cat: "Recommended Pages" },
-      { id: "s8-11", code: "S8·11", name: "Contact", desc: "Concierge desk, flagship addresses, and direct inquiry channel.", cat: "Recommended Pages" },
-      { id: "s8-12", code: "S8·12", name: "FAQ", desc: "Interactive searchable Q&A on hallmarking, armored transit & buyback.", cat: "Recommended Pages" },
-      { id: "s8-13", code: "S8·13", name: "Shipping and returns", desc: "Armored transit timelines and 15-day exchange policy.", cat: "Recommended Pages" },
-      { id: "s8-14", code: "S8·14", name: "Privacy policy", desc: "Patron data protection, discreet billing, and privacy commitments.", cat: "Recommended Pages" },
-      { id: "s8-15", code: "S8·15", name: "Terms", desc: "Terms of sale, bespoke commissions, and lifetime warranty.", cat: "Recommended Pages" },
-      { id: "s8-16", code: "S8·16", name: "Cart", desc: "Jewel bag summary with gift packaging and promo codes.", cat: "Recommended Pages" },
-      { id: "s8-17", code: "S8·17", name: "Checkout", desc: "Secure multi-step payment and insured armored delivery.", cat: "Recommended Pages" },
-      { id: "s8-18", code: "S8·18", name: "Login", desc: "OTP and passwordless patron account access.", cat: "Recommended Pages" },
-      { id: "s8-19", code: "S8·19", name: "Wishlist", desc: "Saved heirlooms and shareable bridal wishlists.", cat: "Recommended Pages" },
-      { id: "s8-20", code: "S8·20", name: "Order tracking", desc: "Live crafting and armored courier status tracker.", cat: "Recommended Pages" }
+      { id: "s8-1", code: "S8·01", icon: "home", name: "Home", desc: "Primary editorial storefront and brand campaign showcase.", cat: "Recommended Pages" },
+      { id: "s8-2", code: "S8·02", icon: "shopping_basket", name: "Shop", desc: "Complete catalog with multi-faceted gemstone and metal filters.", cat: "Recommended Pages" },
+      { id: "s8-3", code: "S8·03", icon: "grid_view", name: "Collections", desc: "Curated capsules including Bridal, Polki, and Solitaire.", cat: "Recommended Pages" },
+      { id: "s8-4", code: "S8·04", icon: "pageview", name: "Product details", desc: "Immersive product page with 360° view, purity breakdown, and sizing.", cat: "Recommended Pages" },
+      { id: "s8-5", code: "S8·05", icon: "groups", name: "About us", desc: "Brand heritage since 1998, ethos, and atelier leadership.", cat: "Recommended Pages" },
+      { id: "s8-6", code: "S8·06", icon: "architecture", name: "Our craftsmanship", desc: "Step-by-step Jaipur karigar gouache, ghaat, and kundan setting process.", cat: "Recommended Pages" },
+      { id: "s8-7", code: "S8·07", icon: "diamond", name: "Bridal", desc: "Dedicated wedding ceremony suite: Mehndi, Sangeet, Pheras & Reception.", cat: "Recommended Pages" },
+      { id: "s8-8", code: "S8·08", icon: "design_services", name: "Custom jewelry", desc: "Bespoke commission intake and design consultation.", cat: "Recommended Pages" },
+      { id: "s8-9", code: "S8·09", icon: "calendar_today", name: "Book appointment", desc: "Private boutique or virtual gemologist scheduling.", cat: "Recommended Pages" },
+      { id: "s8-10", code: "S8·10", icon: "menu_book", name: "Journal and blog", desc: "Interactive editorial essays on Polki heritage, emeralds, and styling.", cat: "Recommended Pages" },
+      { id: "s8-11", code: "S8·11", icon: "call", name: "Contact", desc: "Concierge desk, flagship addresses, and direct inquiry channel.", cat: "Recommended Pages" },
+      { id: "s8-12", code: "S8·12", icon: "quiz", name: "FAQ", desc: "Interactive searchable Q&A on hallmarking, armored transit & buyback.", cat: "Recommended Pages" },
+      { id: "s8-13", code: "S8·13", icon: "local_mall", name: "Shipping and returns", desc: "Armored transit timelines and 15-day exchange policy.", cat: "Recommended Pages" },
+      { id: "s8-14", code: "S8·14", icon: "privacy_tip", name: "Privacy policy", desc: "Patron data protection, discreet billing, and privacy commitments.", cat: "Recommended Pages" },
+      { id: "s8-15", code: "S8·15", icon: "gavel", name: "Terms", desc: "Terms of sale, bespoke commissions, and lifetime warranty.", cat: "Recommended Pages" },
+      { id: "s8-16", code: "S8·16", icon: "shopping_cart", name: "Cart", desc: "Jewel bag summary with gift packaging and promo codes.", cat: "Recommended Pages" },
+      { id: "s8-17", code: "S8·17", icon: "payments", name: "Checkout", desc: "Secure multi-step payment and insured armored delivery.", cat: "Recommended Pages" },
+      { id: "s8-18", code: "S8·18", icon: "login", name: "Login", desc: "OTP and passwordless patron account access.", cat: "Recommended Pages" },
+      { id: "s8-19", code: "S8·19", icon: "bookmarks", name: "Wishlist", desc: "Saved heirlooms and shareable bridal wishlists.", cat: "Recommended Pages" },
+      { id: "s8-20", code: "S8·20", icon: "route", name: "Order tracking", desc: "Live crafting and armored courier status tracker.", cat: "Recommended Pages" }
     ]
   },
   {
@@ -490,12 +490,12 @@ const SECTIONS = [
     title: "SECTION 9 — NEXT-GEN ATELIER & AI INNOVATIONS (NEW ADDITIONS)",
     filterGroup: "Innovations",
     features: [
-      { id: "s9-1", code: "S9·01", name: "Virtual AR Try-On Studio", desc: "Live wrist, finger & neckline jewelry placement with scale and skin-tone lighting.", cat: "Innovations", isNew: true },
-      { id: "s9-2", code: "S9·02", name: "48-Hour Gold Rate Price Lock", desc: "Freeze today's 22K gold rate with a 10% refundable reservation before wedding shopping.", cat: "Innovations", isNew: true },
-      { id: "s9-3", code: "S9·03", name: "Old Gold Exchange & Purity Estimator", desc: "Instant meltdown valuation calculator for upgrading heirloom gold into new pieces.", cat: "Innovations", isNew: true },
-      { id: "s9-4", code: "S9·04", name: "Heirloom Provenance Digital Passport", desc: "Tamper-proof certificate tracking mine origin, karigar sign-off, HUID & ownership.", cat: "Innovations", isNew: true },
-      { id: "s9-5", code: "S9·05", name: "AI Bridal Ensemble & Trousseau Stylist", desc: "Matches lehenga hue and blouse neckline to tailored Polki, Jadau, and Solitaire suites.", cat: "Innovations", isNew: true },
-      { id: "s9-6", code: "S9·06", name: "Live Vault Macro Video Concierge", desc: "Private encrypted vault stream with daylight/candlelight toggles for remote NRI buyers.", cat: "Innovations", isNew: true }
+      { id: "s9-1", code: "S9·01", icon: "view_in_ar", name: "Virtual AR Try-On Studio", desc: "Live wrist, finger & neckline jewelry placement with scale and skin-tone lighting.", cat: "Innovations", isNew: true },
+      { id: "s9-2", code: "S9·02", icon: "lock_clock", name: "48-Hour Gold Rate Price Lock", desc: "Freeze today's 22K gold rate with a 10% refundable reservation before wedding shopping.", cat: "Innovations", isNew: true },
+      { id: "s9-3", code: "S9·03", icon: "balance", name: "Old Gold Exchange & Purity Estimator", desc: "Instant meltdown valuation calculator for upgrading heirloom gold into new pieces.", cat: "Innovations", isNew: true },
+      { id: "s9-4", code: "S9·04", icon: "qr_code_2", name: "Heirloom Provenance Digital Passport", desc: "Tamper-proof certificate tracking mine origin, karigar sign-off, HUID & ownership.", cat: "Innovations", isNew: true },
+      { id: "s9-5", code: "S9·05", icon: "auto_awesome", name: "AI Bridal Ensemble & Trousseau Stylist", desc: "Matches lehenga hue and blouse neckline to tailored Polki, Jadau, and Solitaire suites.", cat: "Innovations", isNew: true },
+      { id: "s9-6", code: "S9·06", icon: "videocam", name: "Live Vault Macro Video Concierge", desc: "Private encrypted vault stream with daylight/candlelight toggles for remote NRI buyers.", cat: "Innovations", isNew: true }
     ]
   }
 ];

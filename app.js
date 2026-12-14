@@ -239,7 +239,12 @@ function renderExplorer() {
                     </button>
                   </div>
                 </div>
-                <h3 class="font-headline-sm text-[20px] leading-[27px] font-semibold text-[#181715] mb-2 group-hover:underline decoration-1 underline-offset-4">${f.name}</h3>
+                <div class="flex items-start gap-3 mb-2.5">
+                  <div style="background:${ft.badgeBg}; color:${ft.badgeText}; border-color:${ft.badgeBorder};" class="w-11 h-11 rounded-xl border flex items-center justify-center shrink-0 shadow-sm group-hover:scale-105 transition-transform">
+                    <span class="material-symbols-outlined text-[24px]">${f.icon || ft.icon}</span>
+                  </div>
+                  <h3 class="font-headline-sm text-[19px] leading-[25px] font-semibold text-[#181715] group-hover:underline decoration-1 underline-offset-4">${f.name}</h3>
+                </div>
                 <p class="font-body-sm text-[13.5px] leading-[21px] text-[#4C453B] mb-5">${f.desc}</p>
               </div>
               <div class="pt-3 border-t border-[#EFEAE0] flex items-center justify-between">
@@ -297,6 +302,14 @@ window.openPreviewById = function (id) {
   badge.style.background = theme.badgeBg;
   badge.style.color = theme.badgeText;
   badge.style.borderColor = theme.badgeBorder;
+  const iconWrap = document.getElementById("modal-feature-icon-wrap");
+  const iconEl = document.getElementById("modal-feature-icon");
+  if (iconWrap && iconEl) {
+    iconWrap.style.background = theme.badgeBg;
+    iconWrap.style.color = theme.badgeText;
+    iconWrap.style.borderColor = theme.badgeBorder;
+    iconEl.textContent = feature.icon || theme.icon;
+  }
   document.getElementById("modal-feature-code").textContent = feature.code;
   document.getElementById("modal-title").textContent = feature.name;
   document.getElementById("modal-step-counter").textContent = `${idx + 1} / ${ALL_FEATURES.length}`;
