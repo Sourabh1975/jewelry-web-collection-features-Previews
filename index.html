@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>AURELIA · Digital Blueprint &amp; Feature Explorer</title>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "secondary": "#655c5a",
+            "surface-variant": "#e4e2df",
+            "on-error-container": "#93000a",
+            "secondary-fixed": "#ede0dc",
+            "on-secondary": "#ffffff",
+            "tertiary-fixed-dim": "#b9cbbc",
+            "on-secondary-fixed-variant": "#4d4542",
+            "tertiary-fixed": "#d5e7d8",
+            "primary-fixed-dim": "#e5c281",
+            "error-container": "#ffdad6",
+            "on-secondary-container": "#6a615e",
+            "surface-container": "#efeeeb",
+            "on-tertiary": "#ffffff",
+            "surface": "#fbf9f6",
+            "on-background": "#1b1c1a",
+            "on-surface-variant": "#4d463a",
+            "on-surface": "#1b1c1a",
+            "secondary-fixed-dim": "#d0c4c0",
+            "inverse-surface": "#30312f",
+            "outline-variant": "#d0c5b5",
+            "tertiary-container": "#9fb1a3",
+            "on-secondary-fixed": "#201a18",
+            "tertiary": "#526256",
+            "surface-container-high": "#eae8e5",
+            "inverse-primary": "#e5c281",
+            "on-primary": "#ffffff",
+            "on-tertiary-fixed": "#101f15",
+            "secondary-container": "#eaddd9",
+            "on-error": "#ffffff",
+            "background": "#fbf9f6",
+            "outline": "#7f7668",
+            "surface-container-low": "#f5f3f0",
+            "surface-bright": "#fbf9f6",
+            "primary-container": "#c9a86a",
+            "primary": "#755a24",
+            "on-primary-fixed": "#261900",
+            "on-tertiary-fixed-variant": "#3b4a3f",
+            "surface-dim": "#dbdad7",
+            "on-primary-fixed-variant": "#5b430e",
+            "on-tertiary-container": "#344439",
+            "surface-tint": "#755a24",
+            "error": "#ba1a1a",
+            "surface-container-lowest": "#ffffff",
+            "on-primary-container": "#543d08",
+            "surface-container-highest": "#e4e2df",
+            "primary-fixed": "#ffdea4",
+            "inverse-on-surface": "#f2f0ed"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "gutter": "1.5rem",
+            "gutter-mobile": "1rem",
+            "margin": "3rem",
+            "space-lg": "2.5rem",
+            "margin-tablet": "2rem",
+            "space-xs": "0.5rem",
+            "space-sm": "1rem",
+            "space-xl": "4rem",
+            "space-md": "1.5rem",
+            "margin-mobile": "1.25rem"
+          },
+          "fontFamily": {
+            "body-md": ["Plus Jakarta Sans", "sans-serif"],
+            "label-sm": ["Plus Jakarta Sans", "sans-serif"],
+            "label-md": ["Plus Jakarta Sans", "sans-serif"],
+            "display-lg": ["Playfair Display", "serif"],
+            "headline-lg-mobile": ["Playfair Display", "serif"],
+            "headline-lg": ["Playfair Display", "serif"],
+            "label-lg": ["Plus Jakarta Sans", "sans-serif"],
+            "headline-sm": ["Playfair Display", "serif"],
+            "headline-md": ["Playfair Display", "serif"],
+            "body-sm": ["Plus Jakarta Sans", "sans-serif"],
+            "body-lg": ["Plus Jakarta Sans", "sans-serif"],
+            "display-lg-mobile": ["Playfair Display", "serif"]
+          },
+          "fontSize": {
+            "body-md": ["16px", { "lineHeight": "26px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.12em", "fontWeight": "600" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "500" }],
+            "display-lg": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+            "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.015em", "fontWeight": "400" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.08em", "fontWeight": "500" }],
+            "headline-sm": ["22px", { "lineHeight": "30px", "letterSpacing": "0em", "fontWeight": "500" }],
+            "headline-md": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "body-sm": ["14px", { "lineHeight": "22px", "letterSpacing": "0.01em", "fontWeight": "400" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "display-lg-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "400" }]
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+    }
+    .material-symbols-filled {
+      font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .ambient-shadow {
+      box-shadow: 0 12px 32px rgba(26, 20, 18, 0.06);
+    }
+    .card-hover {
+      transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .card-hover:hover {
+      border-color: #c9a86a;
+      box-shadow: 0 14px 36px rgba(26, 20, 18, 0.07);
+      transform: translateY(-2px);
+    }
+    .custom-scrollbar::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-track {
+      background: #f5f3f0;
+    }
+    .custom-scrollbar::-webkit-scrollbar-thumb {
+      background: #d0c5b5;
+      border-radius: 3px;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    @keyframes modalReveal {
+      from { opacity: 0; transform: translateY(10px) scale(0.99); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    .modal-animate {
+      animation: modalReveal 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    @keyframes diamondPulse {
+      0%, 100% { opacity: 0.7; transform: scale(1); }
+      50% { opacity: 1; transform: scale(1.15); }
+    }
+    .sparkle-pulse {
+      animation: diamondPulse 2.4s ease-in-out infinite;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md text-body-md antialiased selection:bg-primary-fixed selection:text-on-primary-fixed">
+
+  <!-- Top Announcement & Live Gold Rate Bar -->
+  <div class="w-full bg-on-surface text-surface py-2 px-margin-mobile md:px-margin-tablet lg:px-margin border-b border-primary-container/20">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-1 text-center md:text-left">
+      <p class="font-label-sm text-label-sm tracking-widest text-surface/90">
+        AURELIA DIGITAL BLUEPRINT · BESPOKE LUXURY COMMERCE ARCHITECTURE
+      </p>
+      <button onclick="openPreviewById('s6-4')" class="inline-flex items-center gap-2 font-label-sm text-label-sm text-primary-fixed hover:text-primary-fixed-dim transition-colors whitespace-nowrap shrink-0" title="Click to adjust live gold rates">
+        <span class="w-1.5 h-1.5 rounded-full bg-primary-fixed inline-block sparkle-pulse"></span>
+        <span id="header-gold-ticker">24K: ₹7,840/g · 22K: ₹7,185/g · 18K: ₹5,880/g</span>
+        <span class="underline text-[10px] opacity-80">Live Rate</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Shared TopNavBar -->
+  <header class="sticky top-0 z-40 w-full bg-surface/95 backdrop-blur-md border-b border-outline-variant">
+    <div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-tablet lg:px-margin max-w-7xl mx-auto py-3.5">
+      <a class="flex flex-col leading-none group" href="#">
+        <span class="font-headline-lg text-[28px] md:text-[34px] tracking-[0.22em] text-on-surface group-hover:text-primary transition-colors">AURELIA</span>
+        <span class="font-label-sm text-[9px] tracking-[0.28em] text-outline mt-0.5">MAISON DE HAUTE JOAILLERIE</span>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-7">
+        <a class="font-label-md text-label-md text-primary border-b border-primary pb-1 hover:text-primary transition-colors" href="#section-1">Storefront</a>
+        <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="#section-5">Luxury Brand</a>
+        <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="#section-6">Admin Panel</a>
+        <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="#section-8">Pages</a>
+        <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors inline-flex items-center gap-1.5" href="#section-9">
+          Innovations
+          <span class="px-1.5 py-0.5 text-[9px] bg-primary-fixed text-on-primary-fixed rounded font-semibold">NEW</span>
+        </a>
+      </nav>
+
+      <div class="flex items-center gap-1.5 sm:gap-2.5">
+        <button aria-label="Search features" title="Search features" class="p-2 text-on-surface-variant hover:text-primary hover:bg-surface-container-low rounded-lg transition-colors" onclick="document.getElementById('feature-search').focus()">
+          <span class="material-symbols-outlined">search</span>
+        </button>
+        <button aria-label="Blueprint Scope Shortlist" title="Open Scope Planner" class="relative p-2 text-on-surface-variant hover:text-primary hover:bg-surface-container-low rounded-lg transition-colors inline-flex items-center gap-1.5" onclick="openScopeDrawer()">
+          <span class="material-symbols-outlined">fact_check</span>
+          <span class="hidden sm:inline font-label-sm text-label-sm">Scope</span>
+          <span id="scope-count" class="px-1.5 py-0.5 min-w-[20px] text-center rounded-full bg-surface-container-highest text-on-surface font-label-sm text-[10px]">0</span>
+        </button>
+        <button aria-label="Wishlist" title="Open Bridal Wishlist" class="relative p-2 text-on-surface-variant hover:text-primary hover:bg-surface-container-low rounded-lg transition-colors" onclick="openPreviewById('s2-6')">
+          <span class="material-symbols-outlined">favorite</span>
+          <span id="wishlist-count" class="absolute -top-0.5 -right-0.5 min-w-[18px] h-[18px] px-1 flex items-center justify-center rounded-full bg-primary text-on-primary font-label-sm text-[10px]">2</span>
+        </button>
+        <button aria-label="Patron Account" title="Patron Access" class="p-2 text-on-surface-variant hover:text-primary hover:bg-surface-container-low rounded-lg transition-colors" onclick="openPreviewById('s3-3')">
+          <span class="material-symbols-outlined">person</span>
+        </button>
+        <button aria-label="Jewel Bag" title="Open Jewel Bag" class="relative p-2 text-on-surface-variant hover:text-primary hover:bg-surface-container-low rounded-lg transition-colors" onclick="openPreviewById('s3-1')">
+          <span class="material-symbols-outlined">shopping_bag</span>
+          <span id="bag-count" class="absolute -top-0.5 -right-0.5 min-w-[18px] h-[18px] px-1 flex items-center justify-center rounded-full bg-on-surface text-surface font-label-sm text-[10px]">1</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero & Controls -->
+  <section class="w-full border-b border-outline-variant bg-surface-container-low">
+    <div class="max-w-7xl mx-auto px-margin-mobile md:px-margin-tablet lg:px-margin py-10 md:py-14">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-space-lg">
+        <div class="max-w-2xl">
+          <div class="flex flex-wrap items-center gap-2 mb-space-sm">
+            <div class="inline-flex items-center gap-2 px-3 py-1 border border-outline-variant bg-surface rounded">
+              <span class="w-1.5 h-1.5 rounded-full bg-primary-container sparkle-pulse"></span>
+              <span class="font-label-sm text-label-sm text-primary">85 planned features</span>
+            </div>
+            <div class="inline-flex items-center gap-1.5 px-3 py-1 border border-primary-container/40 bg-primary-fixed/25 rounded">
+              <span class="font-label-sm text-label-sm text-on-primary-fixed">79 Core Blueprint + 6 AI &amp; Atelier Innovations</span>
+            </div>
+          </div>
+
+          <h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface mb-3">
+            Every feature. One clear preview.
+          </h1>
+          <p class="font-body-lg text-body-lg text-on-surface-variant">
+            Explore the complete blueprint for a premium jewelry store — inspect interactive UI flows, live gold-rate pricing, bespoke customizers, and admin operations.
+          </p>
+        </div>
+
+        <!-- Search, Filter & Presentation Controls -->
+        <div class="flex flex-col gap-3 w-full lg:w-auto lg:min-w-[510px]">
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+            <div class="relative flex-1">
+              <span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-[20px]">search</span>
+              <input class="w-full pl-10 pr-9 py-2.5 bg-surface border border-outline-variant rounded-lg font-body-sm text-body-sm text-on-surface placeholder:text-outline focus:outline-none focus:border-primary-container focus:ring-1 focus:ring-primary-container transition-colors" id="feature-search" placeholder="Search 85 features…" type="text"/>
+              <button id="clear-search-btn" onclick="clearSearchInput()" class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 text-outline hover:text-on-surface p-0.5" aria-label="Clear search">
+                <span class="material-symbols-outlined text-[18px]">close</span>
+              </button>
+            </div>
+            <div class="relative sm:w-56">
+              <select class="w-full px-4 py-2.5 bg-surface border border-outline-variant rounded-lg font-body-sm text-body-sm text-on-surface focus:outline-none focus:border-primary-container focus:ring-1 focus:ring-primary-container transition-colors cursor-pointer" id="category-filter">
+                <option value="All">All Categories (85)</option>
+                <option value="Storefront">Storefront (34)</option>
+                <option value="Luxury Brand">Luxury Brand (11)</option>
+                <option value="Admin Panel">Admin Panel (14)</option>
+                <option value="Recommended Pages">Recommended Pages (20)</option>
+                <option value="Innovations">AI &amp; Atelier Innovations (6)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <button onclick="openPreviewById('s1-1')" class="px-4 py-2 bg-on-surface text-surface font-label-sm text-label-sm rounded-lg hover:bg-primary-container hover:text-on-primary-fixed transition-colors inline-flex items-center gap-1.5">
+              <span class="material-symbols-outlined text-[16px]">play_arrow</span>
+              Guided Tour
+            </button>
+            <div class="flex items-center gap-2">
+              <button id="shortlist-filter-btn" onclick="toggleShortlistOnly()" class="px-3.5 py-2 border border-outline-variant bg-surface text-on-surface-variant font-label-sm text-label-sm rounded-lg hover:border-primary-container transition-colors inline-flex items-center gap-1.5">
+                <span class="material-symbols-outlined text-[16px]">bookmark</span>
+                <span>Shortlisted Only</span>
+              </button>
+              <button onclick="openScopeDrawer()" class="px-3.5 py-2 border border-primary-container/60 bg-surface text-primary font-label-sm text-label-sm rounded-lg hover:bg-primary-fixed/20 transition-colors inline-flex items-center gap-1.5">
+                <span class="material-symbols-outlined text-[16px]">download</span>
+                <span>Export Spec</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Category Pill Filter & Section Quick-Jump Rail -->
+      <div class="mt-8 pt-6 border-t border-outline-variant/80 flex flex-col gap-3">
+        <div class="flex sm:flex-wrap items-center gap-2 overflow-x-auto no-scrollbar pb-1" id="category-pills">
+          <!-- Dynamically populated category pills -->
+        </div>
+        <div class="flex sm:flex-wrap items-center gap-2 overflow-x-auto no-scrollbar" id="section-jump-rail">
+          <span class="font-label-sm text-[10px] text-outline shrink-0 mr-1">JUMP TO:</span>
+          <!-- Dynamically populated section jump links -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Feature Explorer Grid -->
+  <main class="max-w-7xl mx-auto px-margin-mobile md:px-margin-tablet lg:px-margin py-12">
+    <div class="space-y-14" id="sections-container"></div>
+
+    <!-- Empty State -->
+    <div class="hidden py-space-xl text-center border border-outline-variant bg-surface-container-low rounded-lg" id="empty-state">
+      <span class="material-symbols-outlined text-outline text-[40px] mb-space-xs">diamond</span>
+      <h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">No matching features found</h3>
+      <p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md">Try adjusting your search query or clearing your active category / shortlist filters.</p>
+      <button class="px-5 py-2.5 bg-on-surface text-surface font-label-md text-label-md rounded-lg hover:bg-primary-container hover:text-on-primary-fixed transition-colors" onclick="resetExplorerFilters()">
+        Reset filters
+      </button>
+    </div>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="w-full border-t border-outline-variant bg-surface-container-low mt-space-xl">
+    <div class="flex flex-col md:flex-row justify-between items-center w-full px-margin-mobile md:px-margin-tablet lg:px-margin max-w-7xl mx-auto py-space-lg gap-space-sm">
+      <div class="flex flex-col md:flex-row items-center gap-space-sm">
+        <span class="font-headline-md text-headline-md tracking-widest text-on-surface">AURELIA</span>
+        <span class="font-body-sm text-body-sm text-on-surface-variant">© 2026 AURELIA Fine Jewelry · Interactive Digital Architecture Blueprint</span>
+      </div>
+      <div class="flex flex-wrap justify-center items-center gap-space-md">
+        <a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors" href="#" onclick="event.preventDefault(); openPreviewById('s4-1')">Bespoke Commissions</a>
+        <a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors" href="#" onclick="event.preventDefault(); openPreviewById('s2-3')">Care &amp; Provenance</a>
+        <a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors" href="#" onclick="event.preventDefault(); openPreviewById('s9-1')">Virtual Try-On</a>
+        <a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors" href="#" onclick="event.preventDefault(); openPreviewById('s4-2')">Private Appointments</a>
+        <a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors" href="#" onclick="event.preventDefault(); openPreviewById('s8-14')">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Preview Modal -->
+  <div class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-4 md:p-6 bg-on-surface/45 backdrop-blur-sm" id="preview-modal">
+    <div class="modal-animate relative w-full max-w-5xl max-h-[92vh] bg-surface border border-outline-variant rounded-xl ambient-shadow flex flex-col overflow-hidden">
+      <!-- Modal Header -->
+      <div class="flex flex-wrap sm:flex-nowrap items-center justify-between gap-3 px-5 md:px-6 py-4 border-b border-outline-variant bg-surface-container-low">
+        <div class="flex items-center gap-2.5 min-w-0 flex-1">
+          <span class="px-2.5 py-1 border border-outline-variant bg-surface font-label-sm text-label-sm text-primary rounded shrink-0" id="modal-category-badge">Storefront</span>
+          <span class="font-label-sm text-label-sm text-outline shrink-0" id="modal-feature-code">S1·01</span>
+          <h2 class="font-headline-sm text-headline-sm text-on-surface truncate" id="modal-title">Feature Preview</h2>
+        </div>
+        <div class="flex items-center gap-2 shrink-0">
+          <button id="modal-scope-btn" onclick="toggleCurrentFeatureScope()" class="px-3 py-1.5 border border-outline-variant bg-surface hover:border-primary-container rounded-lg font-label-sm text-label-sm text-on-surface inline-flex items-center gap-1.5 transition-colors">
+            <span class="material-symbols-outlined text-[16px]">bookmark_add</span>
+            <span>Add to Scope</span>
+          </button>
+          <div class="hidden sm:flex items-center border border-outline-variant rounded-lg overflow-hidden bg-surface">
+            <button id="modal-prev-btn" onclick="navigateModal(-1)" class="px-2.5 py-1.5 text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors inline-flex items-center" title="Previous feature (←)">
+              <span class="material-symbols-outlined text-[18px]">chevron_left</span>
+            </button>
+            <span id="modal-step-counter" class="px-2 font-label-sm text-[10px] text-outline border-x border-outline-variant">1 / 85</span>
+            <button id="modal-next-btn" onclick="navigateModal(1)" class="px-2.5 py-1.5 text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors inline-flex items-center" title="Next feature (→)">
+              <span class="material-symbols-outlined text-[18px]">chevron_right</span>
+            </button>
+          </div>
+          <button aria-label="Close preview" class="p-1.5 text-on-surface-variant hover:text-on-surface rounded-lg hover:bg-surface-container transition-colors" onclick="closeModal()">
+            <span class="material-symbols-outlined">close</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Modal Body -->
+      <div class="p-5 md:p-8 overflow-y-auto custom-scrollbar flex-1 bg-surface" id="modal-body">
+        <!-- Dynamic interactive UI preview injected here -->
+      </div>
+
+      <!-- Modal Footer -->
+      <div class="px-5 md:px-6 py-3 border-t border-outline-variant bg-surface-container-low flex flex-wrap items-center justify-between gap-2 text-on-surface-variant font-body-sm text-[12px]">
+        <div class="flex items-center gap-2">
+          <span class="w-2 h-2 rounded-full bg-tertiary"></span>
+          <span>Live interactive prototype · Syncs with Jewel Bag, Gold Rate &amp; Wishlist</span>
+        </div>
+        <div class="flex items-center gap-3">
+          <button onclick="navigateModal(-1)" class="sm:hidden font-label-sm text-label-sm text-primary">← Prev</button>
+          <button onclick="navigateModal(1)" class="sm:hidden font-label-sm text-label-sm text-primary">Next →</button>
+          <span class="hidden md:inline font-label-sm text-[10px] text-outline">TIP: USE ← / → KEYS TO STEP THROUGH FEATURES · ESC TO CLOSE</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Slide-Over Scope & Blueprint Spec Drawer -->
+  <div class="fixed inset-0 z-50 hidden justify-end bg-on-surface/40 backdrop-blur-sm" id="scope-drawer">
+    <div class="w-full max-w-md bg-surface h-full border-l border-outline-variant ambient-shadow flex flex-col">
+      <div class="px-6 py-4 border-b border-outline-variant bg-surface-container-low flex items-center justify-between">
+        <div>
+          <span class="font-label-sm text-label-sm text-primary">BUILD SCOPE PLANNER</span>
+          <h3 class="font-headline-sm text-headline-sm text-on-surface">Shortlisted Features</h3>
+        </div>
+        <button onclick="closeScopeDrawer()" class="p-1.5 rounded-lg hover:bg-surface-container text-on-surface-variant">
+          <span class="material-symbols-outlined">close</span>
+        </button>
+      </div>
+      <div class="p-6 flex-1 overflow-y-auto custom-scrollbar space-y-5" id="scope-drawer-body">
+        <!-- Dynamically populated -->
+      </div>
+      <div class="p-5 border-t border-outline-variant bg-surface-container-low space-y-2.5">
+        <div class="flex gap-2">
+          <button onclick="copyScopeMarkdown()" class="flex-1 py-2.5 bg-on-surface text-surface font-label-sm text-label-sm rounded-lg hover:bg-primary-container hover:text-on-primary-fixed transition-colors inline-flex items-center justify-center gap-1.5">
+            <span class="material-symbols-outlined text-[16px]">content_copy</span>
+            Copy Spec (.md)
+          </button>
+          <button onclick="downloadScopeSpec()" class="flex-1 py-2.5 border border-on-surface text-on-surface font-label-sm text-label-sm rounded-lg hover:bg-surface-container transition-colors inline-flex items-center justify-center gap-1.5">
+            <span class="material-symbols-outlined text-[16px]">download</span>
+            Download JSON
+          </button>
+        </div>
+        <button onclick="clearScope()" class="w-full py-2 text-outline hover:text-error font-label-sm text-[11px] transition-colors">Clear all shortlisted items</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="fixed bottom-6 right-6 z-[60] hidden items-center gap-3 px-5 py-3.5 bg-on-surface text-surface rounded-lg ambient-shadow border border-primary-container/40 transition-all duration-300" id="toast">
+    <span class="material-symbols-outlined text-primary-fixed-dim text-[20px]">check_circle</span>
+    <span class="font-body-sm text-body-sm" id="toast-message">Action completed successfully.</span>
+  </div>
+
+  <script src="./data.js"></script>
+  <script src="./previews.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
