@@ -435,7 +435,7 @@ function getPreviewHTML(feature) {
     return `
       <div class="flex flex-col items-center space-y-4">
         <p class="font-body-sm text-body-sm text-on-surface-variant">Interactive 390px mobile storefront — tap tabs or add straight to your Jewel Bag</p>
-        <div class="w-[330px] border-[5px] border-on-surface rounded-[2.2rem] overflow-hidden bg-surface ambient-shadow">
+        <div class="w-full max-w-[330px] border-[5px] border-on-surface rounded-[2.2rem] overflow-hidden bg-surface ambient-shadow">
           <div class="bg-on-surface text-surface text-center py-1.5 font-label-sm text-[10px] tracking-widest">9:41 · AURELIA MOBILE APP</div>
           <div class="px-4 py-3 flex justify-between items-center border-b border-outline-variant">
             <span class="material-symbols-outlined text-[20px]">menu</span>
@@ -1655,7 +1655,7 @@ function getPreviewHTML(feature) {
               <path d="M90 190 Q200 265 310 190 L360 300 L40 300 Z" fill="#5e1724"/>
             `}
           </svg>
-          <div style="transform: translate(-50%, 0) scale(${MODAL_UI.arScale / 100});" class="absolute ${isRing ? "top-[40%] left-[59.2%] w-16 h-16" : "top-[32%] left-1/2 w-56 h-40"} pointer-events-none transition-transform">
+          <div style="transform: translate(-50%, 0) scale(${MODAL_UI.arScale / 100});" class="absolute ${isRing ? "top-[40%] left-[59.2%] w-16 h-16" : "top-[32%] left-1/2 w-44 sm:w-56 h-36 sm:h-40"} pointer-events-none transition-transform">
             ${getJewelryArtworkSVG(isRing ? "ring" : "choker", "22k", "w-full h-full drop-shadow-md", true)}
           </div>
           <span class="absolute top-3 left-3 px-2.5 py-1 bg-on-surface/85 text-surface font-label-sm text-[10px] rounded">AR TRY-ON ACTIVE</span>

@@ -171,8 +171,8 @@ function syncModalScopeButton() {
   if (!btn || !AURELIA_STATE.activeModalId) return;
   const saved = AURELIA_STATE.shortlist.has(AURELIA_STATE.activeModalId);
   btn.innerHTML = saved
-    ? `<span class="material-symbols-outlined material-symbols-filled text-[16px] text-primary">bookmark_added</span><span>Shortlisted</span>`
-    : `<span class="material-symbols-outlined text-[16px]">bookmark_add</span><span>Add to Scope</span>`;
+    ? `<span class="material-symbols-outlined material-symbols-filled text-[16px] text-primary">bookmark_added</span><span class="hidden sm:inline">Shortlisted</span>`
+    : `<span class="material-symbols-outlined text-[16px]">bookmark_add</span><span class="hidden sm:inline">Add to Scope</span>`;
 }
 
 function renderExplorer() {

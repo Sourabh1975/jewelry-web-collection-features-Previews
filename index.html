@@ -163,17 +163,20 @@
     .sparkle-pulse {
       animation: diamondPulse 2.4s ease-in-out infinite;
     }
+    html, body {
+      overflow-x: clip;
+    }
   </style>
 </head>
-<body class="bg-[#F2EDE4] text-on-surface font-body-md text-body-md antialiased selection:bg-primary-fixed selection:text-on-primary-fixed">
+<body class="bg-[#F2EDE4] text-on-surface font-body-md text-body-md antialiased selection:bg-primary-fixed selection:text-on-primary-fixed overflow-x-clip">
 
   <!-- Top Announcement & Live Gold Rate Bar -->
-  <div class="w-full bg-on-surface text-surface py-2 px-margin-mobile md:px-margin-tablet lg:px-margin border-b border-primary-container/20">
+  <div class="w-full bg-on-surface text-surface py-2 px-3 sm:px-margin-tablet lg:px-margin border-b border-primary-container/20">
     <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-1 text-center md:text-left">
-      <p class="font-label-sm text-label-sm tracking-widest text-surface/90">
+      <p class="font-label-sm text-[9.5px] sm:text-[11px] tracking-[0.08em] sm:tracking-[0.12em] leading-snug text-surface/90">
         AURELIA DIGITAL BLUEPRINT · BESPOKE LUXURY COMMERCE ARCHITECTURE
       </p>
-      <button onclick="openPreviewById('s6-4')" class="inline-flex items-center gap-2 font-label-sm text-label-sm text-primary-fixed hover:text-primary-fixed-dim transition-colors whitespace-nowrap shrink-0" title="Click to adjust live gold rates">
+      <button onclick="openPreviewById('s6-4')" class="inline-flex flex-wrap items-center justify-center gap-x-1.5 gap-y-0.5 font-label-sm text-[10px] sm:text-[11px] tracking-[0.04em] sm:tracking-[0.1em] text-primary-fixed hover:text-primary-fixed-dim transition-colors whitespace-normal sm:whitespace-nowrap shrink-0" title="Click to adjust live gold rates">
         <span class="w-1.5 h-1.5 rounded-full bg-primary-fixed inline-block sparkle-pulse"></span>
         <span id="header-gold-ticker">24K: ₹7,840/g · 22K: ₹7,185/g · 18K: ₹5,880/g</span>
         <span class="underline text-[10px] opacity-80">Live Rate</span>
@@ -183,10 +186,10 @@
 
   <!-- Shared TopNavBar -->
   <header class="sticky top-0 z-40 w-full bg-surface/95 backdrop-blur-md border-b border-outline-variant">
-    <div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-tablet lg:px-margin max-w-7xl mx-auto py-3.5">
-      <a class="flex flex-col leading-none group" href="#">
-        <span class="font-headline-lg text-[28px] md:text-[34px] tracking-[0.22em] text-on-surface group-hover:text-primary transition-colors">AURELIA</span>
-        <span class="font-label-sm text-[9px] tracking-[0.28em] text-outline mt-0.5">MAISON DE HAUTE JOAILLERIE</span>
+    <div class="flex justify-between items-center gap-2 w-full px-3.5 sm:px-margin-tablet lg:px-margin max-w-7xl mx-auto py-3 sm:py-3.5">
+      <a class="flex flex-col leading-none group min-w-0 shrink" href="#">
+        <span class="font-headline-lg text-[19px] sm:text-[28px] md:text-[34px] tracking-[0.14em] sm:tracking-[0.22em] text-on-surface group-hover:text-primary transition-colors">AURELIA</span>
+        <span class="font-label-sm text-[7.5px] sm:text-[9px] tracking-[0.14em] sm:tracking-[0.28em] text-outline mt-0.5 whitespace-nowrap">MAISON DE HAUTE JOAILLERIE</span>
       </a>
 
       <nav class="hidden lg:flex items-center gap-7">
@@ -200,25 +203,25 @@
         </a>
       </nav>
 
-      <div class="flex items-center gap-1.5 sm:gap-2.5">
-        <button aria-label="Search features" title="Search features" class="p-2 text-on-surface-variant hover:text-primary hover:bg-surface-container-low rounded-lg transition-colors" onclick="document.getElementById('feature-search').focus()">
-          <span class="material-symbols-outlined">search</span>
+      <div class="flex items-center gap-0.5 sm:gap-2 shrink-0">
+        <button aria-label="Search features" title="Search features" class="p-1.5 sm:p-2 text-on-surface-variant hover:text-primary hover:bg-surface-container-low rounded-lg transition-colors" onclick="document.getElementById('feature-search').focus()">
+          <span class="material-symbols-outlined text-[20px] sm:text-[24px]">search</span>
         </button>
-        <button aria-label="Blueprint Scope Shortlist" title="Open Scope Planner" class="relative p-2 text-on-surface-variant hover:text-primary hover:bg-surface-container-low rounded-lg transition-colors inline-flex items-center gap-1.5" onclick="openScopeDrawer()">
-          <span class="material-symbols-outlined">fact_check</span>
-          <span class="hidden sm:inline font-label-sm text-label-sm">Scope</span>
-          <span id="scope-count" class="px-1.5 py-0.5 min-w-[20px] text-center rounded-full bg-surface-container-highest text-on-surface font-label-sm text-[10px]">0</span>
+        <button aria-label="Blueprint Scope Shortlist" title="Open Scope Planner" class="relative p-1.5 sm:p-2 text-on-surface-variant hover:text-primary hover:bg-surface-container-low rounded-lg transition-colors inline-flex items-center gap-1" onclick="openScopeDrawer()">
+          <span class="material-symbols-outlined text-[20px] sm:text-[24px]">fact_check</span>
+          <span class="hidden md:inline font-label-sm text-label-sm">Scope</span>
+          <span id="scope-count" class="px-1.5 py-0.5 min-w-[18px] text-center rounded-full bg-surface-container-highest text-on-surface font-label-sm text-[9px] sm:text-[10px]">0</span>
         </button>
-        <button aria-label="Wishlist" title="Open Bridal Wishlist" class="relative p-2 text-on-surface-variant hover:text-primary hover:bg-surface-container-low rounded-lg transition-colors" onclick="openPreviewById('s2-6')">
-          <span class="material-symbols-outlined">favorite</span>
-          <span id="wishlist-count" class="absolute -top-0.5 -right-0.5 min-w-[18px] h-[18px] px-1 flex items-center justify-center rounded-full bg-primary text-on-primary font-label-sm text-[10px]">2</span>
+        <button aria-label="Wishlist" title="Open Bridal Wishlist" class="relative p-1.5 sm:p-2 text-on-surface-variant hover:text-primary hover:bg-surface-container-low rounded-lg transition-colors" onclick="openPreviewById('s2-6')">
+          <span class="material-symbols-outlined text-[20px] sm:text-[24px]">favorite</span>
+          <span id="wishlist-count" class="absolute -top-0.5 -right-0.5 min-w-[16px] sm:min-w-[18px] h-[16px] sm:h-[18px] px-1 flex items-center justify-center rounded-full bg-primary text-on-primary font-label-sm text-[9px] sm:text-[10px]">2</span>
         </button>
-        <button aria-label="Patron Account" title="Patron Access" class="p-2 text-on-surface-variant hover:text-primary hover:bg-surface-container-low rounded-lg transition-colors" onclick="openPreviewById('s3-3')">
-          <span class="material-symbols-outlined">person</span>
+        <button aria-label="Patron Account" title="Patron Access" class="p-1.5 sm:p-2 text-on-surface-variant hover:text-primary hover:bg-surface-container-low rounded-lg transition-colors" onclick="openPreviewById('s3-3')">
+          <span class="material-symbols-outlined text-[20px] sm:text-[24px]">person</span>
         </button>
-        <button aria-label="Jewel Bag" title="Open Jewel Bag" class="relative p-2 text-on-surface-variant hover:text-primary hover:bg-surface-container-low rounded-lg transition-colors" onclick="openPreviewById('s3-1')">
-          <span class="material-symbols-outlined">shopping_bag</span>
-          <span id="bag-count" class="absolute -top-0.5 -right-0.5 min-w-[18px] h-[18px] px-1 flex items-center justify-center rounded-full bg-on-surface text-surface font-label-sm text-[10px]">1</span>
+        <button aria-label="Jewel Bag" title="Open Jewel Bag" class="relative p-1.5 sm:p-2 text-on-surface-variant hover:text-primary hover:bg-surface-container-low rounded-lg transition-colors" onclick="openPreviewById('s3-1')">
+          <span class="material-symbols-outlined text-[20px] sm:text-[24px]">shopping_bag</span>
+          <span id="bag-count" class="absolute -top-0.5 -right-0.5 min-w-[16px] sm:min-w-[18px] h-[16px] sm:h-[18px] px-1 flex items-center justify-center rounded-full bg-on-surface text-surface font-label-sm text-[9px] sm:text-[10px]">1</span>
         </button>
       </div>
     </div>
@@ -226,31 +229,31 @@
 
   <!-- Hero & Controls -->
   <section class="w-full border-b border-[#DCD3C4] bg-[#FBF9F5]">
-    <div class="max-w-7xl mx-auto px-margin-mobile md:px-margin-tablet lg:px-margin py-10 md:py-14">
-      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-space-lg">
-        <div class="max-w-2xl">
+    <div class="max-w-7xl mx-auto px-4 sm:px-margin-tablet lg:px-margin py-8 sm:py-12 md:py-14">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 lg:gap-space-lg">
+        <div class="max-w-2xl min-w-0">
           <div class="flex flex-wrap items-center gap-2 mb-space-sm">
             <div class="inline-flex items-center gap-2 px-3 py-1 border border-outline-variant bg-surface rounded">
               <span class="w-1.5 h-1.5 rounded-full bg-primary-container sparkle-pulse"></span>
               <span class="font-label-sm text-label-sm text-primary">85 planned features</span>
             </div>
             <div class="inline-flex items-center gap-1.5 px-3 py-1 border border-primary-container/40 bg-primary-fixed/25 rounded">
-              <span class="font-label-sm text-label-sm text-on-primary-fixed">79 Core Blueprint + 6 AI &amp; Atelier Innovations</span>
+              <span class="font-label-sm text-[10px] sm:text-label-sm text-on-primary-fixed">79 Core Blueprint + 6 AI &amp; Atelier Innovations</span>
             </div>
           </div>
 
-          <h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface mb-3">
+          <h1 class="font-display-lg-mobile md:font-display-lg text-[32px] leading-[40px] sm:text-display-lg-mobile md:text-display-lg text-on-surface mb-3">
             Every feature. One clear preview.
           </h1>
-          <p class="font-body-lg text-body-lg text-on-surface-variant">
+          <p class="font-body-md sm:font-body-lg text-[15px] sm:text-body-lg text-on-surface-variant">
             Explore the complete blueprint for a premium jewelry store — inspect interactive UI flows, live gold-rate pricing, bespoke customizers, and admin operations.
           </p>
         </div>
 
         <!-- Search, Filter & Presentation Controls -->
-        <div class="flex flex-col gap-3 w-full lg:w-auto lg:min-w-[510px]">
+        <div class="flex flex-col gap-3 w-full min-w-0 lg:w-auto lg:min-w-[510px]">
           <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
-            <div class="relative flex-1">
+            <div class="relative flex-1 min-w-0">
               <span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-[20px]">search</span>
               <input class="w-full pl-10 pr-9 py-2.5 bg-surface border border-outline-variant rounded-lg font-body-sm text-body-sm text-on-surface placeholder:text-outline focus:outline-none focus:border-primary-container focus:ring-1 focus:ring-primary-container transition-colors" id="feature-search" placeholder="Search 85 features…" type="text"/>
               <button id="clear-search-btn" onclick="clearSearchInput()" class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 text-outline hover:text-on-surface p-0.5" aria-label="Clear search">
@@ -270,16 +273,16 @@
           </div>
 
           <div class="flex flex-wrap items-center justify-between gap-2">
-            <button onclick="openPreviewById('s1-1')" class="px-4 py-2 bg-on-surface text-surface font-label-sm text-label-sm rounded-lg hover:bg-primary-container hover:text-on-primary-fixed transition-colors inline-flex items-center gap-1.5">
+            <button onclick="openPreviewById('s1-1')" class="px-3.5 sm:px-4 py-2 bg-on-surface text-surface font-label-sm text-[11px] rounded-lg hover:bg-primary-container hover:text-on-primary-fixed transition-colors inline-flex items-center gap-1.5">
               <span class="material-symbols-outlined text-[16px]">play_arrow</span>
               Guided Tour
             </button>
-            <div class="flex items-center gap-2">
-              <button id="shortlist-filter-btn" onclick="toggleShortlistOnly()" class="px-3.5 py-2 border border-outline-variant bg-surface text-on-surface-variant font-label-sm text-label-sm rounded-lg hover:border-primary-container transition-colors inline-flex items-center gap-1.5">
+            <div class="flex flex-wrap items-center gap-2">
+              <button id="shortlist-filter-btn" onclick="toggleShortlistOnly()" class="px-3 py-2 border border-outline-variant bg-surface text-on-surface-variant font-label-sm text-[11px] rounded-lg hover:border-primary-container transition-colors inline-flex items-center gap-1.5">
                 <span class="material-symbols-outlined text-[16px]">bookmark</span>
-                <span>Shortlisted Only</span>
+                <span>Shortlisted</span>
               </button>
-              <button onclick="openScopeDrawer()" class="px-3.5 py-2 border border-primary-container/60 bg-surface text-primary font-label-sm text-label-sm rounded-lg hover:bg-primary-fixed/20 transition-colors inline-flex items-center gap-1.5">
+              <button onclick="openScopeDrawer()" class="px-3 py-2 border border-primary-container/60 bg-surface text-primary font-label-sm text-[11px] rounded-lg hover:bg-primary-fixed/20 transition-colors inline-flex items-center gap-1.5">
                 <span class="material-symbols-outlined text-[16px]">download</span>
                 <span>Export Spec</span>
               </button>
@@ -289,11 +292,11 @@
       </div>
 
       <!-- Category Pill Filter & Section Quick-Jump Rail -->
-      <div class="mt-8 pt-6 border-t border-outline-variant/80 flex flex-col gap-3">
-        <div class="flex sm:flex-wrap items-center gap-2 overflow-x-auto no-scrollbar pb-1" id="category-pills">
+      <div class="mt-6 sm:mt-8 pt-5 sm:pt-6 border-t border-outline-variant/80 flex flex-col gap-3 min-w-0">
+        <div class="flex flex-wrap items-center gap-2" id="category-pills">
           <!-- Dynamically populated category pills -->
         </div>
-        <div class="flex sm:flex-wrap items-center gap-2 overflow-x-auto no-scrollbar" id="section-jump-rail">
+        <div class="flex items-center gap-2 overflow-x-auto no-scrollbar max-w-full pb-0.5" id="section-jump-rail">
           <span class="font-label-sm text-[10px] text-outline shrink-0 mr-1">JUMP TO:</span>
           <!-- Dynamically populated section jump links -->
         </div>
@@ -302,7 +305,7 @@
   </section>
 
   <!-- Main Feature Explorer Grid -->
-  <main class="max-w-7xl mx-auto px-margin-mobile md:px-margin-tablet lg:px-margin py-12">
+  <main class="max-w-7xl mx-auto px-4 sm:px-margin-tablet lg:px-margin py-8 sm:py-12">
     <div class="space-y-14" id="sections-container"></div>
 
     <!-- Empty State -->
@@ -334,19 +337,19 @@
   </footer>
 
   <!-- Interactive Preview Modal -->
-  <div class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-4 md:p-6 bg-on-surface/45 backdrop-blur-sm" id="preview-modal">
+  <div class="fixed inset-0 z-50 hidden items-center justify-center p-2.5 sm:p-4 md:p-6 bg-on-surface/45 backdrop-blur-sm" id="preview-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
     <div class="modal-animate relative w-full max-w-5xl max-h-[92vh] bg-surface border border-outline-variant rounded-xl ambient-shadow flex flex-col overflow-hidden">
       <!-- Modal Header -->
-      <div class="flex flex-wrap sm:flex-nowrap items-center justify-between gap-3 px-5 md:px-6 py-4 border-b border-outline-variant bg-surface-container-low">
-        <div class="flex items-center gap-2.5 min-w-0 flex-1">
-          <span class="px-2.5 py-1 border border-outline-variant bg-surface font-label-sm text-label-sm text-primary rounded shrink-0" id="modal-category-badge">Storefront</span>
-          <span class="font-label-sm text-label-sm text-outline shrink-0" id="modal-feature-code">S1·01</span>
-          <h2 class="font-headline-sm text-headline-sm text-on-surface truncate" id="modal-title">Feature Preview</h2>
+      <div class="flex items-center justify-between gap-2 sm:gap-3 px-4 sm:px-6 py-3.5 sm:py-4 border-b border-outline-variant bg-surface-container-low">
+        <div class="flex items-center gap-2 sm:gap-2.5 min-w-0 flex-1">
+          <span class="px-2 sm:px-2.5 py-0.5 sm:py-1 border border-outline-variant bg-surface font-label-sm text-[10px] sm:text-label-sm text-primary rounded shrink-0" id="modal-category-badge">Storefront</span>
+          <span class="hidden xs:inline sm:inline font-label-sm text-[10px] sm:text-label-sm text-outline shrink-0" id="modal-feature-code">S1·01</span>
+          <h2 class="font-headline-sm text-[17px] sm:text-headline-sm text-on-surface truncate" id="modal-title">Feature Preview</h2>
         </div>
-        <div class="flex items-center gap-2 shrink-0">
-          <button id="modal-scope-btn" onclick="toggleCurrentFeatureScope()" class="px-3 py-1.5 border border-outline-variant bg-surface hover:border-primary-container rounded-lg font-label-sm text-label-sm text-on-surface inline-flex items-center gap-1.5 transition-colors">
+        <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+          <button id="modal-scope-btn" onclick="toggleCurrentFeatureScope()" class="px-2.5 sm:px-3 py-1.5 border border-outline-variant bg-surface hover:border-primary-container rounded-lg font-label-sm text-[10px] sm:text-label-sm text-on-surface inline-flex items-center gap-1.5 transition-colors">
             <span class="material-symbols-outlined text-[16px]">bookmark_add</span>
-            <span>Add to Scope</span>
+            <span class="hidden sm:inline">Add to Scope</span>
           </button>
           <div class="hidden sm:flex items-center border border-outline-variant rounded-lg overflow-hidden bg-surface">
             <button id="modal-prev-btn" onclick="navigateModal(-1)" class="px-2.5 py-1.5 text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors inline-flex items-center" title="Previous feature (←)">
@@ -364,14 +367,14 @@
       </div>
 
       <!-- Modal Body -->
-      <div class="p-5 md:p-8 overflow-y-auto custom-scrollbar flex-1 bg-surface" id="modal-body">
+      <div class="p-4 sm:p-6 md:p-8 overflow-y-auto overflow-x-hidden custom-scrollbar flex-1 bg-surface" id="modal-body">
         <!-- Dynamic interactive UI preview injected here -->
       </div>
 
       <!-- Modal Footer -->
       <div class="px-5 md:px-6 py-3 border-t border-outline-variant bg-surface-container-low flex flex-wrap items-center justify-between gap-2 text-on-surface-variant font-body-sm text-[12px]">
         <div class="flex items-center gap-2">
-          <span class="w-2 h-2 rounded-full bg-tertiary"></span>
+          <span class="w-2 h-2 rounded-full bg-tertiary shrink-0"></span>
           <span>Live interactive prototype · Syncs with Jewel Bag, Gold Rate &amp; Wishlist</span>
         </div>
         <div class="flex items-center gap-3">
