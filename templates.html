@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>AURELIA · Readymade Template Pages &amp; Live Store Examples</title>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      theme: {
+        extend: {
+          "colors": {
+            "surface": "#fbf9f6",
+            "on-surface": "#1b1c1a",
+            "on-surface-variant": "#4d463a",
+            "outline": "#7f7668",
+            "outline-variant": "#d0c5b5",
+            "surface-container-low": "#f5f3f0",
+            "surface-container": "#efeeeb",
+            "surface-container-highest": "#e4e2df",
+            "primary": "#755a24",
+            "primary-container": "#c9a86a",
+            "on-primary": "#ffffff",
+            "on-primary-fixed": "#261900",
+            "primary-fixed": "#ffdea4",
+            "primary-fixed-dim": "#e5c281",
+            "tertiary": "#526256",
+            "tertiary-fixed": "#d5e7d8",
+            "on-tertiary-fixed": "#101f15"
+          },
+          "fontFamily": {
+            "headline": ["Playfair Display", "serif"],
+            "body": ["Plus Jakarta Sans", "sans-serif"]
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html, body { overflow-x: clip; }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 350, 'GRAD' 0, 'opsz' 24;
+    }
+    .ambient-shadow {
+      box-shadow: 0 14px 36px rgba(26, 20, 18, 0.08);
+    }
+    .template-card {
+      transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .template-card:hover {
+      border-color: #c9a86a;
+      box-shadow: 0 16px 40px rgba(26, 20, 18, 0.11);
+      transform: translateY(-2px);
+    }
+  </style>
+</head>
+<body class="bg-[#F2EDE4] text-on-surface font-body antialiased selection:bg-primary-fixed selection:text-on-primary-fixed overflow-x-clip">
+
+  <!-- Top Bar -->
+  <div class="w-full bg-on-surface text-surface py-2 px-3 sm:px-8 border-b border-primary-container/20">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-1 text-center sm:text-left">
+      <p class="text-[10px] sm:text-[11px] font-semibold tracking-[0.12em] text-surface/90 uppercase">
+        AURELIA · READYMADE WEBSITE TEMPLATE GALLERY
+      </p>
+      <a href="./index.html" class="text-[10px] sm:text-[11px] font-semibold tracking-[0.08em] text-primary-fixed hover:text-primary-fixed-dim underline">
+        ← Back to 85-Feature Blueprint Explorer
+      </a>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="sticky top-0 z-40 w-full bg-surface/95 backdrop-blur-md border-b border-outline-variant">
+    <div class="flex justify-between items-center gap-3 w-full px-4 sm:px-8 max-w-7xl mx-auto py-3.5">
+      <a class="flex flex-col leading-none group min-w-0" href="./index.html">
+        <span class="font-headline text-[20px] sm:text-[28px] tracking-[0.18em] text-on-surface group-hover:text-primary transition-colors">AURELIA</span>
+        <span class="text-[8px] sm:text-[9px] font-semibold tracking-[0.2em] text-outline mt-0.5 uppercase">Template Pages &amp; Store Examples</span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6">
+        <a href="./index.html" class="text-[12px] font-medium tracking-[0.08em] text-on-surface-variant hover:text-primary transition-colors">Feature Explorer (85)</a>
+        <a href="./templates.html" class="text-[12px] font-semibold tracking-[0.08em] text-primary border-b border-primary pb-1">Template Pages</a>
+        <a href="#live-studio" class="text-[12px] font-medium tracking-[0.08em] text-on-surface-variant hover:text-primary transition-colors">Live Website Studio</a>
+      </nav>
+
+      <div class="flex items-center gap-2 shrink-0">
+        <a href="./index.html" class="px-3 py-2 border border-outline-variant bg-white rounded-lg text-[11px] font-semibold text-on-surface hover:border-primary transition-colors inline-flex items-center gap-1.5">
+          <span class="material-symbols-outlined text-[16px]">grid_view</span>
+          <span class="hidden sm:inline">Feature Blueprint</span>
+        </a>
+        <a href="#live-studio" class="px-3.5 py-2 bg-on-surface text-surface rounded-lg text-[11px] font-semibold hover:bg-primary-container hover:text-on-primary-fixed transition-colors inline-flex items-center gap-1.5">
+          <span class="material-symbols-outlined text-[16px]">desktop_windows</span>
+          <span>Live Studio</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="w-full border-b border-[#DCD3C4] bg-[#FBF9F5]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8 py-10 sm:py-14">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+        <div class="max-w-2xl">
+          <div class="flex flex-wrap items-center gap-2 mb-3">
+            <span class="inline-flex items-center gap-2 px-3 py-1 rounded border border-[#9AD1BC] bg-[#E6F5EE] text-[#105039] text-[11px] font-semibold tracking-wider uppercase">
+              <span class="w-1.5 h-1.5 rounded-full bg-[#1E7A58]"></span>
+              <span id="template-total-badge">1 Ready Storefront Template</span>
+            </span>
+            <span class="px-3 py-1 rounded border border-primary-container/50 bg-primary-fixed/30 text-on-primary-fixed text-[11px] font-semibold tracking-wider uppercase">
+              Interactive Full-Website Examples
+            </span>
+          </div>
+          <h1 class="font-headline text-[32px] leading-[40px] sm:text-[46px] sm:leading-[54px] text-on-surface mb-3">
+            Visit our readymade template examples.
+          </h1>
+          <p class="text-[15px] sm:text-[17px] leading-[26px] text-on-surface-variant">
+            Explore complete, working jewelry storefront websites ready to present to clients — test live filters, shopping bag, multi-language switching, and virtual try-on right here or in full screen.
+          </p>
+        </div>
+
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 w-full lg:w-auto lg:min-w-[400px]">
+          <div class="relative flex-1">
+            <span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-[20px]">search</span>
+            <input id="template-search" type="text" placeholder="Search template examples…" class="w-full pl-10 pr-4 py-2.5 bg-white border border-outline-variant rounded-lg text-[14px] focus:outline-none focus:border-primary-container focus:ring-1 focus:ring-primary-container"/>
+          </div>
+          <select id="template-category-filter" class="px-4 py-2.5 bg-white border border-outline-variant rounded-lg text-[14px] focus:outline-none focus:border-primary-container">
+            <option value="All">All Templates</option>
+          </select>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Readymade Template Cards Grid -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-8 py-10 space-y-14">
+    <section class="space-y-6">
+      <div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b-2 border-[#E8C782]">
+        <div class="flex items-center gap-3">
+          <span class="w-1.5 h-6 rounded-full bg-[#C8922A]"></span>
+          <h2 class="text-[12px] sm:text-[13px] font-semibold tracking-[0.14em] uppercase text-on-surface">
+            READYMADE WEBSITE TEMPLATES
+          </h2>
+        </div>
+        <span id="visible-template-count" class="px-2.5 py-1 rounded-full text-[11px] font-semibold bg-[#FFF5DF] text-[#78510B] border border-[#E8C782]">
+          1 template ready
+        </span>
+      </div>
+
+      <div id="templates-grid" class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <!-- Populated by script -->
+      </div>
+    </section>
+
+    <!-- Live Interactive Full-Website Studio Viewer -->
+    <section id="live-studio" class="scroll-mt-24 space-y-4">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-3 pb-3 border-b-2 border-[#9AD1BC]">
+        <div class="flex items-center gap-3">
+          <span class="w-1.5 h-6 rounded-full bg-[#1E7A58]"></span>
+          <div>
+            <span class="text-[10px] font-semibold tracking-[0.14em] uppercase text-[#105039]">INTERACTIVE LIVE WEBSITE VIEWER</span>
+            <h2 id="studio-active-title" class="font-headline text-[24px] sm:text-[28px] text-on-surface leading-tight">
+              Ahilya Saaj — Full Storefront Preview
+            </h2>
+          </div>
+        </div>
+
+        <!-- Studio Device & Action Controls -->
+        <div class="flex flex-wrap items-center gap-2">
+          <div class="inline-flex items-center rounded-lg border border-outline-variant bg-white p-0.5">
+            <button type="button" onclick="setStudioDevice('desktop')" id="dev-desktop" class="px-3 py-1.5 rounded-md text-[11px] font-semibold bg-on-surface text-surface inline-flex items-center gap-1 transition-colors">
+              <span class="material-symbols-outlined text-[15px]">desktop_windows</span>
+              <span class="hidden sm:inline">Desktop</span>
+            </button>
+            <button type="button" onclick="setStudioDevice('tablet')" id="dev-tablet" class="px-3 py-1.5 rounded-md text-[11px] font-semibold text-on-surface-variant hover:text-on-surface inline-flex items-center gap-1 transition-colors">
+              <span class="material-symbols-outlined text-[15px]">tablet_mac</span>
+              <span class="hidden sm:inline">Tablet</span>
+            </button>
+            <button type="button" onclick="setStudioDevice('mobile')" id="dev-mobile" class="px-3 py-1.5 rounded-md text-[11px] font-semibold text-on-surface-variant hover:text-on-surface inline-flex items-center gap-1 transition-colors">
+              <span class="material-symbols-outlined text-[15px]">smartphone</span>
+              <span class="hidden sm:inline">Mobile</span>
+            </button>
+          </div>
+
+          <button type="button" onclick="reloadStudioFrame()" class="p-2 rounded-lg border border-outline-variant bg-white text-on-surface-variant hover:text-primary" title="Reload template preview">
+            <span class="material-symbols-outlined text-[18px]">refresh</span>
+          </button>
+
+          <button type="button" onclick="copyTemplateDirectLink()" class="px-3 py-2 rounded-lg border border-outline-variant bg-white text-[11px] font-semibold text-on-surface hover:border-primary inline-flex items-center gap-1.5">
+            <span class="material-symbols-outlined text-[15px]">link</span>
+            <span>Copy Link</span>
+          </button>
+
+          <a id="studio-fullscreen-link" href="./templates/ahilya-saaj/index.html" target="_blank" rel="noopener" class="px-4 py-2 rounded-lg bg-[#5a1f2b] text-white text-[11px] font-semibold hover:bg-[#762c3b] inline-flex items-center gap-1.5 transition-colors">
+            <span>Open Full Website</span>
+            <span class="material-symbols-outlined text-[15px]">open_in_new</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Browser Chrome + Iframe Viewport -->
+      <div class="rounded-2xl border border-[#DCD3C4] bg-[#E8E2D6] p-2 sm:p-4 ambient-shadow">
+        <div class="bg-white rounded-xl border border-[#DCD3C4] overflow-hidden mx-auto transition-all duration-300" id="studio-frame-shell" style="width:100%;">
+          <div class="px-4 py-2.5 bg-[#F5F2EB] border-b border-[#E5DEC9] flex items-center justify-between gap-3">
+            <div class="flex items-center gap-1.5 shrink-0">
+              <span class="w-2.5 h-2.5 rounded-full bg-[#D97A6C]"></span>
+              <span class="w-2.5 h-2.5 rounded-full bg-[#E0B566]"></span>
+              <span class="w-2.5 h-2.5 rounded-full bg-[#6FA67B]"></span>
+            </div>
+            <div id="studio-url-bar" class="flex-1 max-w-md mx-auto px-3 py-1 rounded bg-white border border-[#E2DACB] text-[11px] text-outline truncate text-center">
+              templates/ahilya-saaj/index.html
+            </div>
+            <span id="studio-device-label" class="text-[10px] font-semibold tracking-wider uppercase text-outline shrink-0">100% Desktop</span>
+          </div>
+          <iframe id="studio-iframe" src="./templates/ahilya-saaj/index.html" title="Live Readymade Template Preview" class="w-full h-[640px] sm:h-[760px] bg-white border-0 block"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="w-full border-t border-outline-variant bg-surface-container-low mt-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8 py-8 flex flex-col sm:flex-row justify-between items-center gap-4">
+      <div class="flex flex-col sm:flex-row items-center gap-2 text-center sm:text-left">
+        <span class="font-headline text-[20px] tracking-[0.2em] text-on-surface">AURELIA</span>
+        <span class="text-[13px] text-on-surface-variant">· Readymade Jewellery Website Templates</span>
+      </div>
+      <div class="flex items-center gap-4 text-[12px] font-medium">
+        <a href="./index.html" class="text-primary hover:underline">85-Feature Explorer</a>
+        <a href="./templates/ahilya-saaj/index.html" target="_blank" rel="noopener" class="text-on-surface-variant hover:text-primary">Ahilya Saaj Standalone ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast -->
+  <div class="fixed bottom-6 right-6 z-50 hidden items-center gap-2.5 px-4 py-3 bg-on-surface text-surface rounded-lg ambient-shadow border border-primary-container/40 text-[13px]" id="toast">
+    <span class="material-symbols-outlined text-primary-fixed text-[18px]">check_circle</span>
+    <span id="toast-msg">Copied!</span>
+  </div>
+
+  <script src="./templates-data.js"></script>
+  <script>
+    let activeTemplateId = READYMADE_TEMPLATES[0]?.id || "";
+    let activeDevice = "desktop";
+
+    function showToast(msg) {
+      const t = document.getElementById("toast");
+      document.getElementById("toast-msg").textContent = msg;
+      t.classList.remove("hidden");
+      t.classList.add("flex");
+      clearTimeout(window._tplToast);
+      window._tplToast = setTimeout(() => {
+        t.classList.add("hidden");
+        t.classList.remove("flex");
+      }, 2800);
+    }
+
+    function populateCategoryDropdown() {
+      const select = document.getElementById("template-category-filter");
+      const cats = [...new Set(READYMADE_TEMPLATES.map(t => t.category))];
+      select.innerHTML = `<option value="All">All Templates (${READYMADE_TEMPLATES.length})</option>` +
+        cats.map(c => `<option value="${c}">${c}</option>`).join("");
+    }
+
+    function selectTemplate(id, scrollToStudio = true) {
+      const tpl = READYMADE_TEMPLATES.find(t => t.id === id) || READYMADE_TEMPLATES[0];
+      if (!tpl) return;
+      activeTemplateId = tpl.id;
+      document.getElementById("studio-active-title").textContent = `${tpl.name} — Full Storefront Preview`;
+      document.getElementById("studio-iframe").src = tpl.liveUrl;
+      document.getElementById("studio-url-bar").textContent = tpl.liveUrl.replace("./", "");
+      document.getElementById("studio-fullscreen-link").href = tpl.liveUrl;
+      renderTemplateCards();
+      if (scrollToStudio) {
+        document.getElementById("live-studio").scrollIntoView({ behavior: "smooth" });
+      }
+    }
+
+    function setStudioDevice(device) {
+      activeDevice = device;
+      const shell = document.getElementById("studio-frame-shell");
+      const label = document.getElementById("studio-device-label");
+      const btns = { desktop: "dev-desktop", tablet: "dev-tablet", mobile: "dev-mobile" };
+
+      Object.entries(btns).forEach(([key, btnId]) => {
+        const b = document.getElementById(btnId);
+        if (!b) return;
+        if (key === device) {
+          b.className = "px-3 py-1.5 rounded-md text-[11px] font-semibold bg-on-surface text-surface inline-flex items-center gap-1 transition-colors";
+        } else {
+          b.className = "px-3 py-1.5 rounded-md text-[11px] font-semibold text-on-surface-variant hover:text-on-surface inline-flex items-center gap-1 transition-colors";
+        }
+      });
+
+      if (device === "desktop") {
+        shell.style.width = "100%";
+        label.textContent = "100% Desktop";
+      } else if (device === "tablet") {
+        shell.style.width = "min(100%, 768px)";
+        label.textContent = "768px Tablet";
+      } else {
+        shell.style.width = "min(100%, 390px)";
+        label.textContent = "390px Mobile";
+      }
+    }
+
+    function reloadStudioFrame() {
+      const iframe = document.getElementById("studio-iframe");
+      iframe.src = iframe.src;
+      showToast("Reloaded live storefront preview");
+    }
+
+    function copyTemplateDirectLink() {
+      const tpl = READYMADE_TEMPLATES.find(t => t.id === activeTemplateId) || READYMADE_TEMPLATES[0];
+      if (!tpl) return;
+      const absUrl = new URL(tpl.liveUrl, window.location.href).href;
+      navigator.clipboard?.writeText(absUrl);
+      showToast(`Copied direct URL for ${tpl.name}`);
+    }
+
+    function renderTemplateCards() {
+      const q = document.getElementById("template-search").value.trim().toLowerCase();
+      const cat = document.getElementById("template-category-filter").value;
+      const grid = document.getElementById("templates-grid");
+
+      const matched = READYMADE_TEMPLATES.filter(t => {
+        if (cat !== "All" && t.category !== cat) return false;
+        if (!q) return true;
+        return t.name.toLowerCase().includes(q) ||
+          t.subtitle.toLowerCase().includes(q) ||
+          t.category.toLowerCase().includes(q) ||
+          t.description.toLowerCase().includes(q) ||
+          t.pagesIncluded.join(" ").toLowerCase().includes(q);
+      });
+
+      document.getElementById("template-total-badge").textContent =
+        `${READYMADE_TEMPLATES.length} Ready Storefront ${READYMADE_TEMPLATES.length === 1 ? "Template" : "Templates"}`;
+      document.getElementById("visible-template-count").textContent =
+        `${matched.length} ${matched.length === 1 ? "template" : "templates"} ready`;
+
+      const cardsHtml = matched.map(t => {
+        const isSelected = t.id === activeTemplateId;
+        return `
+          <article class="template-card bg-white rounded-2xl border ${isSelected ? "border-2 border-[#C8922A]" : "border-[#DCD3C4]"} overflow-hidden flex flex-col justify-between">
+            <div>
+              <!-- Hero Thumbnail & Swatches -->
+              <div class="relative aspect-[16/9] bg-[#240b11] overflow-hidden border-b border-[#DCD3C4]">
+                <img src="${t.previewImage}" alt="${t.name} Storefront Preview" class="w-full h-full object-cover object-center"/>
+                <div class="absolute inset-0 bg-gradient-to-t from-[#1f0a10]/85 via-[#1f0a10]/20 to-transparent"></div>
+                <div class="absolute top-3 left-3 flex flex-wrap gap-1.5">
+                  <span class="px-2.5 py-1 rounded-md bg-[#E6F5EE] text-[#105039] border border-[#9AD1BC] text-[10px] font-bold tracking-wider uppercase">${t.status}</span>
+                  <span class="px-2.5 py-1 rounded-md bg-white/95 text-[#181715] text-[10px] font-semibold">${t.category}</span>
+                </div>
+                <div class="absolute bottom-3 left-4 right-4 flex items-end justify-between gap-2 text-white">
+                  <div>
+                    <p class="text-[11px] text-[#FFDEA4] font-semibold tracking-wider uppercase">${t.styleBadge}</p>
+                    <h3 class="font-headline text-[26px] sm:text-[30px] leading-tight">${t.name}</h3>
+                  </div>
+                  <div class="flex items-center gap-1 bg-black/40 backdrop-blur px-2 py-1 rounded-full shrink-0" title="Brand Color Palette">
+                    ${t.palette.map(hex => `<span class="w-3.5 h-3.5 rounded-full border border-white/60" style="background:${hex}"></span>`).join("")}
+                  </div>
+                </div>
+              </div>
+
+              <!-- Details -->
+              <div class="p-5 sm:p-6 space-y-4">
+                <div class="flex flex-wrap items-center justify-between gap-2 text-[12px] text-on-surface-variant">
+                  <span class="font-semibold text-primary">${t.subtitle}</span>
+                  <span class="px-2 py-0.5 rounded bg-[#F5F2EB] border border-[#E2DACB] text-[11px]">${t.languages}</span>
+                </div>
+
+                <p class="text-[14px] leading-[22px] text-[#4C453B]">${t.description}</p>
+
+                <!-- Mini Product Strip -->
+                <div class="grid grid-cols-3 gap-2.5">
+                  ${t.galleryImages.map((img, i) => `
+                    <div class="aspect-[4/3] rounded-lg overflow-hidden border border-[#E5DEC9] bg-[#f5e3d3]">
+                      <img src="${img}" alt="${t.name} sample ${i + 1}" class="w-full h-full object-cover"/>
+                    </div>
+                  `).join("")}
+                </div>
+
+                <!-- Pages & Highlights -->
+                <div>
+                  <p class="text-[10px] font-bold tracking-[0.12em] uppercase text-outline mb-2">INCLUDED SECTIONS &amp; FLOWS (${t.catalogCount})</p>
+                  <div class="flex flex-wrap gap-1.5">
+                    ${t.pagesIncluded.map(pg => `<span class="px-2.5 py-1 rounded-md bg-[#FFFDF8] border border-[#E8C782] text-[#78510B] text-[11px] font-medium">${pg}</span>`).join("")}
+                  </div>
+                </div>
+
+                <ul class="space-y-1.5 text-[13px] text-[#4C453B]">
+                  ${t.highlights.slice(0, 3).map(h => `
+                    <li class="flex items-start gap-2">
+                      <span class="material-symbols-outlined text-[16px] text-[#1E7A58] shrink-0 mt-0.5">check_circle</span>
+                      <span>${h}</span>
+                    </li>
+                  `).join("")}
+                </ul>
+              </div>
+            </div>
+
+            <!-- Action Footer -->
+            <div class="px-5 sm:px-6 py-4 bg-[#FAF7F2] border-t border-[#E5DEC9] flex flex-wrap items-center justify-between gap-2.5">
+              <button type="button" onclick="selectTemplate('${t.id}', true)" class="flex-1 min-w-[160px] py-2.5 px-4 rounded-lg bg-on-surface text-surface text-[12px] font-semibold hover:bg-primary-container hover:text-on-primary-fixed transition-colors inline-flex items-center justify-center gap-1.5">
+                <span class="material-symbols-outlined text-[17px]">play_circle</span>
+                <span>Preview in Live Studio</span>
+              </button>
+              <a href="${t.liveUrl}" target="_blank" rel="noopener" class="py-2.5 px-4 rounded-lg border border-[#5a1f2b] text-[#5a1f2b] bg-white hover:bg-[#5a1f2b] hover:text-white text-[12px] font-semibold transition-colors inline-flex items-center gap-1.5">
+                <span>Full Website</span>
+                <span class="material-symbols-outlined text-[16px]">open_in_new</span>
+              </a>
+            </div>
+          </article>`;
+      }).join("");
+
+      const upcomingCard = `
+        <div class="rounded-2xl border-2 border-dashed border-[#D0C5B5] bg-[#FAF7F2]/75 p-8 flex flex-col items-center justify-center text-center gap-4 min-h-[360px]">
+          <div class="w-14 h-14 rounded-2xl bg-[#F3EAF9] border border-[#CBAFE0] text-[#4B206A] flex items-center justify-center">
+            <span class="material-symbols-outlined text-[28px]">library_add</span>
+          </div>
+          <div class="max-w-sm space-y-2">
+            <span class="px-2.5 py-0.5 rounded-full bg-[#F3EAF9] text-[#4B206A] text-[10px] font-bold tracking-wider uppercase">EXTENSIBLE GALLERY</span>
+            <h3 class="font-headline text-[24px] text-on-surface">Next Store Template Slot</h3>
+            <p class="text-[13.5px] leading-[21px] text-on-surface-variant">
+              Ready for your next jewelry website zip template — drop upcoming themes into <code class="px-1.5 py-0.5 rounded bg-white border border-[#DCD3C4] text-[12px]">templates/</code> and register them here for instant live preview.
+            </p>
+          </div>
+          <a href="./index.html" class="px-4 py-2 rounded-lg border border-outline-variant bg-white text-[12px] font-semibold text-on-surface hover:border-primary transition-colors">
+            Explore 85-Feature Blueprint →
+          </a>
+        </div>`;
+
+      grid.innerHTML = cardsHtml + upcomingCard;
+    }
+
+    document.getElementById("template-search").addEventListener("input", renderTemplateCards);
+    document.getElementById("template-category-filter").addEventListener("change", renderTemplateCards);
+
+    populateCategoryDropdown();
+    const urlParams = new URLSearchParams(window.location.search);
+    const requested = urlParams.get("template");
+    if (requested && READYMADE_TEMPLATES.some(t => t.id === requested)) {
+      selectTemplate(requested, false);
+    } else {
+      renderTemplateCards();
+    }
+  </script>
+</body>
+</html>

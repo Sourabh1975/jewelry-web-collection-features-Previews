@@ -1,0 +1,956 @@
+<!-- Ahilya Saaj — Home Page -->
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ahilya Saaj — साज तुमच्या सौंदर्याचा | Luxury Fashion &amp; Imitation Jewellery</title>
+<link rel="stylesheet" href="assets/fonts.css"><link rel="stylesheet" href="theme.css"><link rel="stylesheet" href="store.css">  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary selection:text-light-on-primary">
+  <div class="min-h-[1024px] flex flex-col pb-20 lg:pb-0" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Announcement Bar & Language Switcher -->
+    <div class="bg-light-primary text-light-on-primary">
+      <div class="max-w-[1440px] mx-auto px-page-margin-mobile lg:px-page-margin-desktop py-2 flex items-center justify-between gap-4">
+        <p data-design-text-token="body-sm" id="announcement-text" class="font-body text-body-sm text-light-on-primary text-center sm:text-left text-balance">
+          Free shipping above ₹999 · Use code <span class="font-mono text-mono-sm text-light-inverse-primary">SAAJ15</span> for 15% off festive sets
+        </p>
+        <div class="hidden sm:flex items-center gap-2 shrink-0" role="group" aria-label="Language switcher">
+          <button type="button" onclick="setLanguage(&#39;en&#39;)" data-lang="en" class="lang-btn px-2 py-0.5 rounded-xs font-label text-label-sm bg-light-on-primary text-light-primary transition-colors duration-state-change">EN</button>
+          <button type="button" onclick="setLanguage(&#39;hi&#39;)" data-lang="hi" class="lang-btn px-2 py-0.5 rounded-xs font-label text-label-sm text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change">हिन्दी</button>
+          <button type="button" onclick="setLanguage(&#39;mr&#39;)" data-lang="mr" class="lang-btn px-2 py-0.5 rounded-xs font-label text-label-sm text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change">मराठी</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sticky Header -->
+    <header class="sticky top-0 z-40 bg-light-surface/95 backdrop-blur-md border-b border-light-outline-variant">
+      <div class="max-w-[1440px] mx-auto px-page-margin-mobile lg:px-page-margin-desktop h-20 flex items-center justify-between gap-6">
+        <!-- Brand Logo -->
+        <a href="#top" class="flex flex-col shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne-gold rounded-xs">
+          <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-primary tracking-wide leading-none">AHILYA SAAJ</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-secondary">साज तुमच्या सौंदर्याचा</span>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex items-center gap-6" aria-label="Primary navigation">
+          <a href="#new-arrivals" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface hover:text-light-primary transition-colors duration-state-change">New Arrivals</a>
+          <a href="#shop" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface hover:text-light-primary transition-colors duration-state-change">Jewellery</a>
+          <a href="#categories" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface hover:text-light-primary transition-colors duration-state-change">Collections</a>
+          <a href="#occasions" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface hover:text-light-primary transition-colors duration-state-change">Shop by Occasion</a>
+          <a href="#festive-offers" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface hover:text-light-primary transition-colors duration-state-change">Offers</a>
+          <a href="#try-on" data-design-text-token="label-md" class="font-label text-label-md text-light-primary hover:text-light-primary-container transition-colors duration-state-change">Try On</a>
+          <a href="#visit-store" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface hover:text-light-primary transition-colors duration-state-change">Visit Store</a>
+        </nav>
+
+        <!-- Utility Actions -->
+        <div class="flex items-center gap-2 sm:gap-3">
+          <button type="button" onclick="toggleSearchBar()" aria-label="Toggle search" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface hover:bg-light-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne-gold transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[22px]">search</span>
+          </button>
+
+          <a href="#wishlist" aria-label="Wishlist" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface hover:bg-light-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne-gold transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[22px]">favorite</span>
+            <span id="wishlist-count" aria-live="polite" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="absolute -top-0.5 -right-0.5 inline-flex items-center justify-center min-w-4 h-4 px-1 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm tabular-nums">2</span>
+          </a>
+
+          <a href="#account" aria-label="Customer account" class="hidden sm:inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface hover:bg-light-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne-gold transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[22px]">person</span>
+          </a>
+
+          <a href="#bag" aria-label="Shopping bag" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface hover:bg-light-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne-gold transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[22px]">shopping_bag</span>
+            <span id="bag-count" aria-live="polite" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="absolute -top-0.5 -right-0.5 inline-flex items-center justify-center min-w-4 h-4 px-1 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm tabular-nums">1</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Expandable Search Bar -->
+      <div id="expandable-search" hidden class="border-t border-light-outline-variant bg-light-surface-container-low">
+        <div class="max-w-[1440px] mx-auto px-page-margin-mobile lg:px-page-margin-desktop py-4">
+          <div class="flex items-center gap-3 max-w-2xl mx-auto">
+            <div class="relative flex-1 flex items-center">
+              <span aria-hidden="true" class="material-symbols-outlined text-[20px] text-light-on-surface-variant absolute left-3.5 pointer-events-none">search</span>
+              <input type="search" id="inline-search" placeholder="Search Kundan chokers, pearl jhumkas, bridal sets..." class="w-full pl-11 pr-4 py-2.5 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </div>
+            <button type="button" onclick="toggleSearchBar()" class="px-4 py-2.5 rounded-sm border border-light-outline-variant text-light-on-surface font-label text-label-md hover:bg-light-surface-container">
+              <span data-design-text-token="label-md">Close</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="shop" hidden class="flex-1">
+
+      <!-- Page Header & Breadcrumbs -->
+      <section class="bg-light-surface-container-low border-b border-light-outline-variant/60">
+        <div class="max-w-[1440px] mx-auto px-page-margin-mobile lg:px-page-margin-desktop py-8">
+          <nav aria-label="Breadcrumb" class="flex items-center gap-2 font-body text-body-sm text-light-on-surface-variant mb-3">
+            <a href="#top" class="hover:text-light-primary">Home</a>
+            <span aria-hidden="true">/</span>
+            <span class="text-light-on-surface font-bold">Shop All Jewellery</span>
+          </nav>
+
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+            <div class="flex flex-col gap-1">
+              <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">
+                All Jewellery
+              </h1>
+              <p id="product-count-text" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant tabular-nums">
+                Showing 9 of 9 curated designs
+              </p>
+            </div>
+
+            <!-- Category Tabs -->
+            <div class="flex items-center gap-2 overflow-x-auto pb-1" role="tablist" aria-label="Category quick filter">
+              <button type="button" onclick="selectCategoryTab(&#39;All&#39;, this)" class="cat-tab shrink-0 px-4 py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change">All</button>
+              <button type="button" onclick="selectCategoryTab(&#39;Necklaces&#39;, this)" class="cat-tab shrink-0 px-4 py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:border-champagne-gold font-label text-label-md transition-colors duration-state-change">Necklaces</button>
+              <button type="button" onclick="selectCategoryTab(&#39;Earrings&#39;, this)" class="cat-tab shrink-0 px-4 py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:border-champagne-gold font-label text-label-md transition-colors duration-state-change">Earrings</button>
+              <button type="button" onclick="selectCategoryTab(&#39;Bangles&#39;, this)" class="cat-tab shrink-0 px-4 py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:border-champagne-gold font-label text-label-md transition-colors duration-state-change">Bangles</button>
+              <button type="button" onclick="selectCategoryTab(&#39;Rings&#39;, this)" class="cat-tab shrink-0 px-4 py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:border-champagne-gold font-label text-label-md transition-colors duration-state-change">Rings</button>
+              <button type="button" onclick="selectCategoryTab(&#39;Bracelets&#39;, this)" class="cat-tab shrink-0 px-4 py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:border-champagne-gold font-label text-label-md transition-colors duration-state-change">Bracelets</button>
+              <button type="button" onclick="selectCategoryTab(&#39;Maang Tikka&#39;, this)" class="cat-tab shrink-0 px-4 py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:border-champagne-gold font-label text-label-md transition-colors duration-state-change">Maang Tikka</button>
+              <button type="button" onclick="selectCategoryTab(&#39;Hair Accessories&#39;, this)" class="cat-tab shrink-0 px-4 py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:border-champagne-gold font-label text-label-md transition-colors duration-state-change">Hair Accessories</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Listing Workspace: Sidebar Filters + Product Grid -->
+      <section class="max-w-[1440px] mx-auto px-page-margin-mobile lg:px-page-margin-desktop py-8 lg:py-12">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+          <!-- Desktop Filter Sidebar -->
+          <aside class="hidden lg:flex lg:col-span-3 flex-col gap-6 p-6 rounded-md bg-light-surface-container-lowest border border-light-outline-variant/70" aria-label="Product filters">
+            <div class="flex items-center justify-between border-b border-light-outline-variant/60 pb-3">
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Filters</h2>
+              <button type="button" onclick="resetAllFilters()" class="font-label text-label-md text-light-primary hover:underline">Clear All</button>
+            </div>
+
+            <!-- Price Range -->
+            <div class="flex flex-col gap-2.5">
+              <h3 data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface uppercase tracking-wider">Price Range</h3>
+              <label class="flex items-center gap-2.5 font-body text-body-md text-light-on-surface cursor-pointer">
+                <input type="radio" name="price" value="all" checked onchange="applyFilters()" class="text-light-primary focus:ring-champagne-gold">
+                <span>All Prices</span>
+              </label>
+              <label class="flex items-center gap-2.5 font-body text-body-md text-light-on-surface cursor-pointer">
+                <input type="radio" name="price" value="under-1500" onchange="applyFilters()" class="text-light-primary focus:ring-champagne-gold">
+                <span>Under ₹1,500</span>
+              </label>
+              <label class="flex items-center gap-2.5 font-body text-body-md text-light-on-surface cursor-pointer">
+                <input type="radio" name="price" value="1500-3000" onchange="applyFilters()" class="text-light-primary focus:ring-champagne-gold">
+                <span>₹1,500 – ₹3,000</span>
+              </label>
+              <label class="flex items-center gap-2.5 font-body text-body-md text-light-on-surface cursor-pointer">
+                <input type="radio" name="price" value="above-3000" onchange="applyFilters()" class="text-light-primary focus:ring-champagne-gold">
+                <span>Above ₹3,000</span>
+              </label>
+            </div>
+
+            <!-- Jewellery Type -->
+            <div class="flex flex-col gap-2.5 border-t border-light-outline-variant/50 pt-4">
+              <h3 data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface uppercase tracking-wider">Jewellery Type</h3>
+              <label class="flex items-center gap-2.5 font-body text-body-md text-light-on-surface cursor-pointer">
+                <input type="checkbox" value="Kundan" onchange="applyFilters()" class="type-filter rounded-xs text-light-primary focus:ring-champagne-gold">
+                <span>Kundan &amp; Polki</span>
+              </label>
+              <label class="flex items-center gap-2.5 font-body text-body-md text-light-on-surface cursor-pointer">
+                <input type="checkbox" value="Pearl" onchange="applyFilters()" class="type-filter rounded-xs text-light-primary focus:ring-champagne-gold">
+                <span>Freshwater Pearl</span>
+              </label>
+              <label class="flex items-center gap-2.5 font-body text-body-md text-light-on-surface cursor-pointer">
+                <input type="checkbox" value="Antique Gold" onchange="applyFilters()" class="type-filter rounded-xs text-light-primary focus:ring-champagne-gold">
+                <span>Antique Gold</span>
+              </label>
+              <label class="flex items-center gap-2.5 font-body text-body-md text-light-on-surface cursor-pointer">
+                <input type="checkbox" value="Rose Gold" onchange="applyFilters()" class="type-filter rounded-xs text-light-primary focus:ring-champagne-gold">
+                <span>Rose Gold</span>
+              </label>
+            </div>
+
+            <!-- Occasion -->
+            <div class="flex flex-col gap-2.5 border-t border-light-outline-variant/50 pt-4">
+              <h3 data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface uppercase tracking-wider">Occasion</h3>
+              <label class="flex items-center gap-2.5 font-body text-body-md text-light-on-surface cursor-pointer">
+                <input type="checkbox" value="Wedding" onchange="applyFilters()" class="occasion-filter rounded-xs text-light-primary focus:ring-champagne-gold">
+                <span>Wedding &amp; Bridal</span>
+              </label>
+              <label class="flex items-center gap-2.5 font-body text-body-md text-light-on-surface cursor-pointer">
+                <input type="checkbox" value="Festive" onchange="applyFilters()" class="occasion-filter rounded-xs text-light-primary focus:ring-champagne-gold">
+                <span>Festive</span>
+              </label>
+              <label class="flex items-center gap-2.5 font-body text-body-md text-light-on-surface cursor-pointer">
+                <input type="checkbox" value="Everyday" onchange="applyFilters()" class="occasion-filter rounded-xs text-light-primary focus:ring-champagne-gold">
+                <span>Everyday &amp; Office</span>
+              </label>
+              <label class="flex items-center gap-2.5 font-body text-body-md text-light-on-surface cursor-pointer">
+                <input type="checkbox" value="Gifting" onchange="applyFilters()" class="occasion-filter rounded-xs text-light-primary focus:ring-champagne-gold">
+                <span>Gifting</span>
+              </label>
+              <label class="flex items-center gap-2.5 font-body text-body-md text-light-on-surface cursor-pointer">
+                <input type="checkbox" value="Party" onchange="applyFilters()" class="occasion-filter rounded-xs text-light-primary focus:ring-champagne-gold">
+                <span>Party</span>
+</label>              <label class="flex items-center gap-2.5 font-body text-body-md text-light-on-surface cursor-pointer">
+                <input type="checkbox" value="Office Wear" onchange="applyFilters()" class="occasion-filter rounded-xs text-light-primary focus:ring-champagne-gold">
+                <span>Office Wear</span>
+</label>
+            </div>
+
+            <!-- Quick Flags: Availability & Highlights -->
+            <div class="flex flex-col gap-2.5 border-t border-light-outline-variant/50 pt-4">
+              <h3 data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface uppercase tracking-wider">Highlights</h3>
+              <label class="flex items-center gap-2.5 font-body text-body-md text-light-on-surface cursor-pointer">
+                <input type="checkbox" id="filter-new" onchange="applyFilters()" class="rounded-xs text-light-primary focus:ring-champagne-gold">
+                <span>New Arrivals Only</span>
+              </label>
+              <label class="flex items-center gap-2.5 font-body text-body-md text-light-on-surface cursor-pointer">
+                <input type="checkbox" id="filter-bestseller" onchange="applyFilters()" class="rounded-xs text-light-primary focus:ring-champagne-gold">
+                <span>Bestsellers Only</span>
+              </label>
+              <label class="flex items-center gap-2.5 font-body text-body-md text-light-on-surface cursor-pointer">
+                <input type="checkbox" id="filter-few-left" onchange="applyFilters()" class="rounded-xs text-light-primary focus:ring-champagne-gold">
+                <span>Only Few Left</span>
+              </label>
+            </div>
+          </aside>
+
+          <!-- Main Product Area -->
+          <div class="lg:col-span-9 flex flex-col gap-6">
+
+            <!-- Toolbar: Mobile Filter Trigger, Sort, View Toggle, Skeleton Preview -->
+            <div class="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-light-outline-variant/60">
+              <div class="flex items-center gap-3">
+                <button type="button" onclick="openMobileFilterDrawer()" class="lg:hidden inline-flex items-center gap-2 px-4 py-2 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">tune</span>
+                  <span data-design-text-token="label-md">Filters</span>
+                </button>
+              </div>
+
+              <div class="flex items-center gap-3 ml-auto">
+                <label class="flex items-center gap-2">
+                  <span data-design-text-token="label-sm" class="hidden sm:inline font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider">Sort:</span>
+                  <select id="sort-select" onchange="applyFilters()" class="py-2 pl-3 pr-8 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                    <option value="recommended">Recommended</option>
+                    <option value="newest">Newest</option>
+                    <option value="price-asc">Price: Low to High</option>
+                    <option value="price-desc">Price: High to Low</option>
+                    <option value="rating">Best Rated</option>
+                  </select>
+                </label>
+
+                <div class="flex items-center rounded-sm border border-light-outline-variant bg-light-surface-container-lowest p-0.5" role="group" aria-label="View mode">
+                  <button type="button" id="btn-grid-view" onclick="setViewMode(&#39;grid&#39;)" aria-label="Grid view" class="p-1.5 rounded-xs bg-light-primary text-light-on-primary transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-[18px]">grid_view</span>
+                  </button>
+                  <button type="button" id="btn-list-view" onclick="setViewMode(&#39;list&#39;)" aria-label="List view" class="p-1.5 rounded-xs text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-[18px]">view_list</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Loading Skeleton State (Hidden by default) -->
+            <div id="empty-state" hidden class="rounded-lg border border-light-outline-variant bg-light-surface-container-low p-10 text-center flex flex-col items-center gap-4">
+              <span class="material-symbols-outlined text-[42px] text-light-secondary">search_off</span>
+              <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">No Jewellery Matched Your Filters</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-md">
+                Try clearing a price or occasion filter, or explore our most-loved Kundan and Pearl pieces below.
+              </p>
+              <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
+                <button type="button" onclick="resetAllFilters()" class="px-5 py-2.5 rounded-sm bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container">
+                  <span data-design-text-token="label-lg">Reset All Filters</span>
+                </button>
+                <button type="button" onclick="resetAllFilters();selectCategoryTab(&#39;Necklaces&#39;,document.querySelectorAll(&#39;.cat-tab&#39;)[1])" class="px-5 py-2.5 rounded-sm border border-champagne-gold bg-light-surface-container-lowest text-light-primary font-label text-label-lg">
+                  <span data-design-text-token="label-lg">Browse Necklaces</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Product Grid / List Container -->
+            <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch">
+              <!-- Populated by JS from curated catalog -->
+            </div>
+
+            <!-- Pagination -->
+            <nav aria-label="Pagination" class="pt-6 border-t border-light-outline-variant/60 flex items-center justify-between gap-4">
+</nav>
+          </div>
+        </div>
+      </section>
+
+    </main>
+    <main id="top" class="flex-1">
+
+      <!-- Hero Banner -->
+      <section class="relative w-full min-h-[540px] lg:min-h-[620px] flex items-center overflow-hidden bg-dark-brown">
+        <img src="assets/hero.webp" alt="Indian woman wearing Ahilya Saaj kundan and pearl jewellery in sunlit heritage courtyard" class="absolute inset-0 w-full h-full object-cover object-center">
+        <div class="absolute inset-0 bg-gradient-to-r from-dark-brown/85 via-dark-brown/55 to-transparent"></div>
+        <div class="relative z-10 max-w-[1440px] mx-auto w-full px-page-margin-mobile lg:px-page-margin-desktop py-section-sm lg:py-section-lg">
+          <div class="max-w-xl flex flex-col gap-5">
+            <span data-design-text-token="label-md" class="inline-flex items-center gap-2 self-start px-3 py-1 rounded-full bg-dark-brown/75 backdrop-blur-md border border-champagne-gold/60 font-label text-label-md text-ivory uppercase tracking-widest">
+              Heritage Imitation Jewellery
+            </span>
+            <h1 id="hero-headline" data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-ivory text-balance">
+              Jewellery That Completes Your Story
+            </h1>
+            <p id="hero-subcopy" data-design-text-token="body-lg" class="font-body text-body-lg text-soft-beige text-pretty">
+              Discover timeless fashion jewellery crafted for every celebration.
+            </p>
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <a href="#shop" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-sm bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne-gold transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Shop Collection</span>
+              </a>
+              <a href="#try-on" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-sm border border-champagne-gold bg-light-surface-container-lowest/95 text-light-primary font-label text-label-lg hover:bg-light-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne-gold transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">face_retouching_natural</span>
+                <span data-design-text-token="label-lg">Try Jewellery On</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Secondary Festive Promotional Banner -->
+      <section id="festive-offers" class="max-w-[1440px] mx-auto px-page-margin-mobile lg:px-page-margin-desktop pt-section-sm">
+        <div class="relative rounded-lg overflow-hidden border border-champagne-gold/50 bg-light-surface-container">
+          <div class="grid grid-cols-1 lg:grid-cols-12 items-center">
+            <div class="lg:col-span-6 p-gutter-lg lg:p-gutter-xl flex flex-col gap-4">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary uppercase tracking-widest">Festive Edit 2026</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface text-balance">
+                The Rajwada &amp; Kundan Festive Showcase
+              </h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty max-w-prose">
+                Hand-finished antique gold plating, freshwater pearls, and deep burgundy meenakari—curated for weddings, pujas, and family celebrations.
+              </p>
+              <div class="flex flex-wrap items-center gap-4 pt-1">
+                <a href="#shop/Festive" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-sm bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Explore Festive Sets</span>
+                </a>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-3 py-2 rounded-sm bg-light-surface-container-lowest border border-champagne-gold text-light-primary">
+                  <a href="#shop/Festive">CODE: SAAJ15</a>
+                </span>
+              </div>
+            </div>
+            <div class="lg:col-span-6 h-64 lg:h-80">
+              <img src="assets/4.webp" alt="Festive Kundan choker" class="w-full h-full object-cover">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- New Arrivals Product Showcase -->
+      <section id="new-arrivals" class="max-w-[1440px] mx-auto px-page-margin-mobile lg:px-page-margin-desktop py-section-sm lg:py-section-lg">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+          <div class="flex flex-col gap-1">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary uppercase tracking-widest">Just Landed</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">New Arrivals</h2>
+          </div>
+          <a href="#shop" class="inline-flex items-center gap-1 font-label text-label-lg text-light-primary hover:text-light-primary-container">
+            <span data-design-text-token="label-lg">View All Designs</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
+          <!-- Product 1 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group h-full flex flex-col justify-between bg-light-surface-container-lowest rounded-md border border-light-outline-variant/60 overflow-hidden hover:border-champagne-gold transition-colors duration-state-change">
+            <div class="relative aspect-[3/4] bg-light-surface-container-low overflow-hidden">
+              <img src="assets/1.webp" alt="Gulbahar Pearl Necklace" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-surface-enter">
+              <span data-design-text-token="label-sm" class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-light-surface-container text-light-primary border border-champagne-gold font-label text-label-sm">17% Off</span>
+              <button type="button" onclick="toggleWishlist(this, &#39;Gulbahar Pearl Necklace&#39;)" aria-label="Add Gulbahar Pearl Necklace to wishlist" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-light-surface-container-lowest/90 text-light-on-surface flex items-center justify-center hover:text-light-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[18px]">favorite</span>
+              </button>
+            </div>
+            <div class="p-4 flex flex-col gap-2 flex-1 justify-between">
+              <div class="flex flex-col gap-1">
+                <div class="flex items-center justify-between gap-2">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary uppercase tracking-wider">Necklaces</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant flex items-center gap-1 tabular-nums">
+                    <span class="material-symbols-outlined text-[14px] text-champagne-gold" style="font-variation-settings: &#39;FILL&#39; 1;">star</span> 4.9 (128)
+                  </span>
+                </div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Gulbahar Pearl Necklace</h3>
+                <div class="flex items-baseline gap-2 tabular-nums pt-1">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-light-primary">₹2,499</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant line-through">₹2,999</span>
+                </div>
+              </div>
+              <footer class="pt-2 flex items-center gap-2">
+                <button type="button" onclick="addToBag(&#39;Gulbahar Pearl Necklace&#39;)" class="flex-1 py-2 px-3 rounded-sm bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors duration-state-change">
+                  <span data-design-text-token="label-md">Add to Bag</span>
+                </button>
+                <a href="#try-on" class="py-2 px-3 rounded-sm border border-champagne-gold text-light-primary font-label text-label-md hover:bg-light-surface-container transition-colors duration-state-change">
+                  <span data-design-text-token="label-md">Try On</span>
+                </a>
+              </footer>
+            </div>
+          </article>
+
+          <!-- Product 2 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group h-full flex flex-col justify-between bg-light-surface-container-lowest rounded-md border border-light-outline-variant/60 overflow-hidden hover:border-champagne-gold transition-colors duration-state-change">
+            <div class="relative aspect-[3/4] bg-light-surface-container-low overflow-hidden">
+              <img src="assets/2.webp" alt="Rajwada Gold Jhumka" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-surface-enter">
+              <span data-design-text-token="label-sm" class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-warning-container text-warning font-label text-label-sm">Only 4 left</span>
+              <button type="button" onclick="toggleWishlist(this, &#39;Rajwada Gold Jhumka&#39;)" aria-label="Add Rajwada Gold Jhumka to wishlist" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-light-surface-container-lowest/90 text-light-on-surface flex items-center justify-center hover:text-light-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[18px]">favorite</span>
+              </button>
+            </div>
+            <div class="p-4 flex flex-col gap-2 flex-1 justify-between">
+              <div class="flex flex-col gap-1">
+                <div class="flex items-center justify-between gap-2">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary uppercase tracking-wider">Earrings</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant flex items-center gap-1 tabular-nums">
+                    <span class="material-symbols-outlined text-[14px] text-champagne-gold" style="font-variation-settings: &#39;FILL&#39; 1;">star</span> 4.8 (94)
+                  </span>
+                </div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Rajwada Gold Jhumka</h3>
+                <div class="flex items-baseline gap-2 tabular-nums pt-1">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-light-primary">₹1,299</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant line-through">₹1,599</span>
+                </div>
+              </div>
+              <footer class="pt-2 flex items-center gap-2">
+                <button type="button" onclick="addToBag(&#39;Rajwada Gold Jhumka&#39;)" class="flex-1 py-2 px-3 rounded-sm bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors duration-state-change">
+                  <span data-design-text-token="label-md">Add to Bag</span>
+                </button>
+                <a href="#try-on" class="py-2 px-3 rounded-sm border border-champagne-gold text-light-primary font-label text-label-md hover:bg-light-surface-container transition-colors duration-state-change">
+                  <span data-design-text-token="label-md">Try On</span>
+                </a>
+              </footer>
+            </div>
+          </article>
+
+          <!-- Product 3 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group h-full flex flex-col justify-between bg-light-surface-container-lowest rounded-md border border-light-outline-variant/60 overflow-hidden hover:border-champagne-gold transition-colors duration-state-change">
+            <div class="relative aspect-[3/4] bg-light-surface-container-low overflow-hidden">
+              <img src="assets/3.webp" alt="Noor Rose Gold Ring" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-surface-enter">
+              <span data-design-text-token="label-sm" class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-light-surface-container text-light-primary border border-champagne-gold font-label text-label-sm">New Arrival</span>
+              <button type="button" onclick="toggleWishlist(this, &#39;Noor Rose Gold Ring&#39;)" aria-label="Add Noor Rose Gold Ring to wishlist" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-light-surface-container-lowest/90 text-light-on-surface flex items-center justify-center hover:text-light-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[18px]">favorite</span>
+              </button>
+            </div>
+            <div class="p-4 flex flex-col gap-2 flex-1 justify-between">
+              <div class="flex flex-col gap-1">
+                <div class="flex items-center justify-between gap-2">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary uppercase tracking-wider">Rings</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant flex items-center gap-1 tabular-nums">
+                    <span class="material-symbols-outlined text-[14px] text-champagne-gold" style="font-variation-settings: &#39;FILL&#39; 1;">star</span> 4.9 (62)
+                  </span>
+                </div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Noor Rose Gold Ring</h3>
+                <div class="flex items-baseline gap-2 tabular-nums pt-1">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-light-primary">₹899</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant line-through">₹1,149</span>
+                </div>
+              </div>
+              <footer class="pt-2 flex items-center gap-2">
+                <button type="button" onclick="addToBag(&#39;Noor Rose Gold Ring&#39;)" class="flex-1 py-2 px-3 rounded-sm bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors duration-state-change">
+                  <span data-design-text-token="label-md">Add to Bag</span>
+                </button>
+                <a href="#try-on" class="py-2 px-3 rounded-sm border border-champagne-gold text-light-primary font-label text-label-md hover:bg-light-surface-container transition-colors duration-state-change">
+                  <span data-design-text-token="label-md">Try On</span>
+                </a>
+              </footer>
+            </div>
+          </article>
+
+          <!-- Product 4 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group h-full flex flex-col justify-between bg-light-surface-container-lowest rounded-md border border-light-outline-variant/60 overflow-hidden hover:border-champagne-gold transition-colors duration-state-change">
+            <div class="relative aspect-[3/4] bg-light-surface-container-low overflow-hidden">
+              <img src="assets/4.webp" alt="Apsara Kundan Choker" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-surface-enter">
+              <span data-design-text-token="label-sm" class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm">Bestseller</span>
+              <button type="button" onclick="toggleWishlist(this, &#39;Apsara Kundan Choker&#39;)" aria-label="Add Apsara Kundan Choker to wishlist" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-light-surface-container-lowest/90 text-light-on-surface flex items-center justify-center hover:text-light-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[18px]">favorite</span>
+              </button>
+            </div>
+            <div class="p-4 flex flex-col gap-2 flex-1 justify-between">
+              <div class="flex flex-col gap-1">
+                <div class="flex items-center justify-between gap-2">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary uppercase tracking-wider">Bridal Sets</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant flex items-center gap-1 tabular-nums">
+                    <span class="material-symbols-outlined text-[14px] text-champagne-gold" style="font-variation-settings: &#39;FILL&#39; 1;">star</span> 5.0 (214)
+                  </span>
+                </div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Apsara Kundan Choker</h3>
+                <div class="flex items-baseline gap-2 tabular-nums pt-1">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-light-primary">₹3,799</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant line-through">₹4,499</span>
+                </div>
+              </div>
+              <footer class="pt-2 flex items-center gap-2">
+                <button type="button" onclick="addToBag(&#39;Apsara Kundan Choker&#39;)" class="flex-1 py-2 px-3 rounded-sm bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors duration-state-change">
+                  <span data-design-text-token="label-md">Add to Bag</span>
+                </button>
+                <a href="#try-on" class="py-2 px-3 rounded-sm border border-champagne-gold text-light-primary font-label text-label-md hover:bg-light-surface-container transition-colors duration-state-change">
+                  <span data-design-text-token="label-md">Try On</span>
+                </a>
+              </footer>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Shop by Category (8 Categories) -->
+      <section id="categories" class="bg-light-surface-container-low border-y border-light-outline-variant/60 py-section-sm lg:py-section-lg">
+        <div class="max-w-[1440px] mx-auto px-page-margin-mobile lg:px-page-margin-desktop">
+          <div class="text-center max-w-xl mx-auto mb-10 flex flex-col gap-2">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary uppercase tracking-widest">Curated Silhouettes</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">Shop by Category</h2>
+          </div>
+
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 lg:gap-6">
+            <a href="#shop/Necklaces" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col items-center text-center p-4 rounded-md bg-light-surface-container-lowest border border-light-outline-variant/50 hover:border-champagne-gold transition-colors duration-state-change">
+              <div class="w-full aspect-square rounded-sm overflow-hidden mb-3 bg-light-surface-container">
+                <img src="assets/1.webp" alt="Necklaces" class="w-full h-full object-cover group-hover:scale-[1.04] transition-transform duration-surface-enter">
+              </div>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Necklaces</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">64 Designs</p>
+            </a>
+
+            <a href="#shop/Earrings" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col items-center text-center p-4 rounded-md bg-light-surface-container-lowest border border-light-outline-variant/50 hover:border-champagne-gold transition-colors duration-state-change">
+              <div class="w-full aspect-square rounded-sm overflow-hidden mb-3 bg-light-surface-container">
+                <img src="assets/2.webp" alt="Earrings" class="w-full h-full object-cover group-hover:scale-[1.04] transition-transform duration-surface-enter">
+              </div>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Earrings</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">92 Designs</p>
+            </a>
+
+            <a href="#shop/Bangles" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col items-center text-center p-4 rounded-md bg-light-surface-container-lowest border border-light-outline-variant/50 hover:border-champagne-gold transition-colors duration-state-change">
+              <div class="w-full aspect-square rounded-sm overflow-hidden mb-3 bg-light-surface-container">
+                <img src="assets/6.webp" alt="Bangles" class="w-full h-full object-cover group-hover:scale-[1.04] transition-transform duration-surface-enter">
+              </div>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Bangles</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">48 Designs</p>
+            </a>
+
+            <a href="#shop/Rings" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col items-center text-center p-4 rounded-md bg-light-surface-container-lowest border border-light-outline-variant/50 hover:border-champagne-gold transition-colors duration-state-change">
+              <div class="w-full aspect-square rounded-sm overflow-hidden mb-3 bg-light-surface-container">
+                <img src="assets/3.webp" alt="Rings" class="w-full h-full object-cover group-hover:scale-[1.04] transition-transform duration-surface-enter">
+              </div>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Rings</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">38 Designs</p>
+            </a>
+
+            <a href="#shop/Bracelets" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col items-center text-center p-4 rounded-md bg-light-surface-container-lowest border border-light-outline-variant/50 hover:border-champagne-gold transition-colors duration-state-change">
+              <div class="w-full aspect-square rounded-sm overflow-hidden mb-3 bg-light-surface-container">
+                <img src="assets/8.webp" alt="Bracelets" class="w-full h-full object-cover group-hover:scale-[1.04] transition-transform duration-surface-enter">
+              </div>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Bracelets</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">34 Designs</p>
+            </a>
+
+            <a href="#shop/Maang Tikka" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col items-center text-center p-4 rounded-md bg-light-surface-container-lowest border border-light-outline-variant/50 hover:border-champagne-gold transition-colors duration-state-change">
+              <div class="w-full aspect-square rounded-sm overflow-hidden mb-3 bg-light-surface-container">
+                <img src="assets/7.webp" alt="Maang Tikka" class="w-full h-full object-cover group-hover:scale-[1.04] transition-transform duration-surface-enter">
+              </div>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Maang Tikka</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">26 Designs</p>
+            </a>
+
+            <a href="#shop/Hair Accessories" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col items-center text-center p-4 rounded-md bg-light-surface-container-lowest border border-light-outline-variant/50 hover:border-champagne-gold transition-colors duration-state-change">
+              <div class="w-full aspect-square rounded-sm overflow-hidden mb-3 bg-light-surface-container">
+                <img src="assets/9.webp" alt="Hair Accessories" class="w-full h-full object-cover group-hover:scale-[1.04] transition-transform duration-surface-enter">
+              </div>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Hair Accessories</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">22 Designs</p>
+            </a>
+
+            <a href="#shop/Wedding" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col items-center text-center p-4 rounded-md bg-light-surface-container-lowest border border-light-outline-variant/50 hover:border-champagne-gold transition-colors duration-state-change">
+              <div class="w-full aspect-square rounded-sm overflow-hidden mb-3 bg-light-surface-container">
+                <img src="assets/7.webp" alt="Bridal Jewellery" class="w-full h-full object-cover group-hover:scale-[1.04] transition-transform duration-surface-enter">
+              </div>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Bridal Jewellery</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">30 Sets</p>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Shop by Occasion -->
+      <section id="occasions" class="max-w-[1440px] mx-auto px-page-margin-mobile lg:px-page-margin-desktop py-section-sm lg:py-section-lg">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+          <div class="flex flex-col gap-1">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary uppercase tracking-widest">Styled For Every Moment</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">Shop by Occasion</h2>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
+          <a href="#shop/Wedding" class="p-5 rounded-md bg-light-surface-container-low border border-light-outline-variant/60 hover:border-champagne-gold flex flex-col items-center text-center gap-2 transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[28px] text-light-primary">celebration</span>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Wedding</span>
+          </a>
+          <a href="#shop/Festive" class="p-5 rounded-md bg-light-surface-container-low border border-light-outline-variant/60 hover:border-champagne-gold flex flex-col items-center text-center gap-2 transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[28px] text-light-primary">auto_awesome</span>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Festive</span>
+          </a>
+          <a href="#shop/Everyday" class="p-5 rounded-md bg-light-surface-container-low border border-light-outline-variant/60 hover:border-champagne-gold flex flex-col items-center text-center gap-2 transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[28px] text-light-primary">wb_sunny</span>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Everyday</span>
+          </a>
+          <a href="#shop/Party" class="p-5 rounded-md bg-light-surface-container-low border border-light-outline-variant/60 hover:border-champagne-gold flex flex-col items-center text-center gap-2 transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[28px] text-light-primary">nightlife</span>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Party</span>
+          </a>
+          <a href="#shop/Office Wear" class="p-5 rounded-md bg-light-surface-container-low border border-light-outline-variant/60 hover:border-champagne-gold flex flex-col items-center text-center gap-2 transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[28px] text-light-primary">work</span>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Office Wear</span>
+          </a>
+          <a href="#shop/Gifting" class="p-5 rounded-md bg-light-surface-container-low border border-light-outline-variant/60 hover:border-champagne-gold flex flex-col items-center text-center gap-2 transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[28px] text-light-primary">redeem</span>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Gifting</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Try Before You Buy AR Section -->
+      <section id="try-on" class="bg-light-primary text-light-on-primary">
+        <div class="max-w-[1440px] mx-auto px-page-margin-mobile lg:px-page-margin-desktop py-section-sm lg:py-section-lg">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+            <div class="lg:col-span-6 flex flex-col gap-5">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-inverse-primary uppercase tracking-widest">Virtual Studio</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-primary text-balance">
+                Try Jewellery on Your Photo
+              </h2>
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-soft-beige text-pretty max-w-prose">
+                Upload a photo and move or resize a piece to preview your look.
+              </p>
+              <div class="flex flex-wrap items-center gap-4 pt-2">
+                <button type="button" onclick="studio(1)" class="inline-flex items-center gap-2 px-6 py-3 rounded-sm bg-champagne-gold text-dark-brown font-label text-label-lg hover:bg-soft-beige transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">photo_camera</span>
+                  <span data-design-text-token="label-lg">Launch Photo Try-On</span>
+                </button>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-soft-beige">Private &amp; processed securely on your device</span>
+              </div>
+            </div>
+            <div class="lg:col-span-6">
+              <div class="rounded-lg overflow-hidden border border-champagne-gold/40">
+                <img src="assets/hero.webp" alt="Jewellery styling inspiration" class="w-full h-80 lg:h-96 object-cover">
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bestsellers Section -->
+      <section id="bestsellers" class="max-w-[1440px] mx-auto px-page-margin-mobile lg:px-page-margin-desktop py-section-sm lg:py-section-lg">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+          <div class="flex flex-col gap-1">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary uppercase tracking-widest">Most Loved</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">Bestsellers</h2>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
+          <!-- Bestseller 1 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group h-full flex flex-col justify-between bg-light-surface-container-lowest rounded-md border border-light-outline-variant/60 overflow-hidden hover:border-champagne-gold transition-colors duration-state-change">
+            <div class="relative aspect-[3/4] bg-light-surface-container-low overflow-hidden">
+              <img src="assets/5.webp" alt="Meera Pearl Drop Earrings" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-surface-enter">
+              <button type="button" onclick="toggleWishlist(this, &#39;Meera Pearl Drop Earrings&#39;)" aria-label="Add Meera Pearl Drop Earrings to wishlist" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-light-surface-container-lowest/90 text-light-on-surface flex items-center justify-center hover:text-light-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[18px]">favorite</span>
+              </button>
+            </div>
+            <div class="p-4 flex flex-col gap-2 flex-1 justify-between">
+              <div class="flex flex-col gap-1">
+                <div class="flex items-center justify-between gap-2">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary uppercase tracking-wider">Earrings</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant flex items-center gap-1 tabular-nums">
+                    <span class="material-symbols-outlined text-[14px] text-champagne-gold" style="font-variation-settings: &#39;FILL&#39; 1;">star</span> 4.9 (182)
+                  </span>
+                </div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Meera Pearl Drop Earrings</h3>
+                <div class="flex items-baseline gap-2 tabular-nums pt-1">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-light-primary">₹1,149</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant line-through">₹1,449</span>
+                </div>
+              </div>
+              <footer class="pt-2 flex items-center gap-2">
+                <button type="button" onclick="addToBag(&#39;Meera Pearl Drop Earrings&#39;)" class="flex-1 py-2 px-3 rounded-sm bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors duration-state-change">
+                  <span data-design-text-token="label-md">Add to Bag</span>
+                </button>
+              </footer>
+            </div>
+          </article>
+
+          <!-- Bestseller 2 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group h-full flex flex-col justify-between bg-light-surface-container-lowest rounded-md border border-light-outline-variant/60 overflow-hidden hover:border-champagne-gold transition-colors duration-state-change">
+            <div class="relative aspect-[3/4] bg-light-surface-container-low overflow-hidden">
+              <img src="assets/6.webp" alt="Sitara Bangle Set" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-surface-enter">
+              <button type="button" onclick="toggleWishlist(this, &#39;Sitara Bangle Set&#39;)" aria-label="Add Sitara Bangle Set to wishlist" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-light-surface-container-lowest/90 text-light-on-surface flex items-center justify-center hover:text-light-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[18px]">favorite</span>
+              </button>
+            </div>
+            <div class="p-4 flex flex-col gap-2 flex-1 justify-between">
+              <div class="flex flex-col gap-1">
+                <div class="flex items-center justify-between gap-2">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary uppercase tracking-wider">Bangles</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant flex items-center gap-1 tabular-nums">
+                    <span class="material-symbols-outlined text-[14px] text-champagne-gold" style="font-variation-settings: &#39;FILL&#39; 1;">star</span> 4.8 (146)
+                  </span>
+                </div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Sitara Bangle Set</h3>
+                <div class="flex items-baseline gap-2 tabular-nums pt-1">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-light-primary">₹1,899</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant line-through">₹2,299</span>
+                </div>
+              </div>
+              <footer class="pt-2 flex items-center gap-2">
+                <button type="button" onclick="addToBag(&#39;Sitara Bangle Set&#39;)" class="flex-1 py-2 px-3 rounded-sm bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors duration-state-change">
+                  <span data-design-text-token="label-md">Add to Bag</span>
+                </button>
+              </footer>
+            </div>
+          </article>
+
+          <!-- Bestseller 3 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group h-full flex flex-col justify-between bg-light-surface-container-lowest rounded-md border border-light-outline-variant/60 overflow-hidden hover:border-champagne-gold transition-colors duration-state-change">
+            <div class="relative aspect-[3/4] bg-light-surface-container-low overflow-hidden">
+              <img src="assets/1.webp" alt="Gulbahar Pearl Necklace" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-surface-enter">
+              <button type="button" onclick="toggleWishlist(this, &#39;Gulbahar Pearl Necklace&#39;)" aria-label="Add Gulbahar Pearl Necklace to wishlist" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-light-surface-container-lowest/90 text-light-on-surface flex items-center justify-center hover:text-light-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[18px]">favorite</span>
+              </button>
+            </div>
+            <div class="p-4 flex flex-col gap-2 flex-1 justify-between">
+              <div class="flex flex-col gap-1">
+                <div class="flex items-center justify-between gap-2">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary uppercase tracking-wider">Necklaces</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant flex items-center gap-1 tabular-nums">
+                    <span class="material-symbols-outlined text-[14px] text-champagne-gold" style="font-variation-settings: &#39;FILL&#39; 1;">star</span> 4.9 (128)
+                  </span>
+                </div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Gulbahar Pearl Necklace</h3>
+                <div class="flex items-baseline gap-2 tabular-nums pt-1">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-light-primary">₹2,499</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant line-through">₹2,999</span>
+                </div>
+              </div>
+              <footer class="pt-2 flex items-center gap-2">
+                <button type="button" onclick="addToBag(&#39;Gulbahar Pearl Necklace&#39;)" class="flex-1 py-2 px-3 rounded-sm bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors duration-state-change">
+                  <span data-design-text-token="label-md">Add to Bag</span>
+                </button>
+              </footer>
+            </div>
+          </article>
+
+          <!-- Bestseller 4 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group h-full flex flex-col justify-between bg-light-surface-container-lowest rounded-md border border-light-outline-variant/60 overflow-hidden hover:border-champagne-gold transition-colors duration-state-change">
+            <div class="relative aspect-[3/4] bg-light-surface-container-low overflow-hidden">
+              <img src="assets/4.webp" alt="Apsara Kundan Choker" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-surface-enter">
+              <button type="button" onclick="toggleWishlist(this, &#39;Apsara Kundan Choker&#39;)" aria-label="Add Apsara Kundan Choker to wishlist" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-light-surface-container-lowest/90 text-light-on-surface flex items-center justify-center hover:text-light-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[18px]">favorite</span>
+              </button>
+            </div>
+            <div class="p-4 flex flex-col gap-2 flex-1 justify-between">
+              <div class="flex flex-col gap-1">
+                <div class="flex items-center justify-between gap-2">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary uppercase tracking-wider">Bridal Sets</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant flex items-center gap-1 tabular-nums">
+                    <span class="material-symbols-outlined text-[14px] text-champagne-gold" style="font-variation-settings: &#39;FILL&#39; 1;">star</span> 5.0 (214)
+                  </span>
+                </div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Apsara Kundan Choker</h3>
+                <div class="flex items-baseline gap-2 tabular-nums pt-1">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-light-primary">₹3,799</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant line-through">₹4,499</span>
+                </div>
+              </div>
+              <footer class="pt-2 flex items-center gap-2">
+                <button type="button" onclick="addToBag(&#39;Apsara Kundan Choker&#39;)" class="flex-1 py-2 px-3 rounded-sm bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors duration-state-change">
+                  <span data-design-text-token="label-md">Add to Bag</span>
+                </button>
+              </footer>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Customer Testimonials -->
+      <section class="bg-light-surface-container-low border-y border-light-outline-variant/60 py-section-sm lg:py-section-lg">
+        <div class="max-w-[1440px] mx-auto px-page-margin-mobile lg:px-page-margin-desktop">
+          <div class="text-center max-w-xl mx-auto mb-10 flex flex-col gap-2">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary uppercase tracking-widest">Loved Across India</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">Stories From Our Patrons</h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <blockquote class="p-6 rounded-md bg-light-surface-container-lowest border border-light-outline-variant/60 flex flex-col justify-between gap-4">
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface text-pretty">
+                “I wore the Apsara Kundan Choker for my sister’s sangeet in Pune. Everyone thought it was real gold—so lightweight and comfortable for six hours straight.”
+              </p>
+              <footer class="flex items-center justify-between pt-2 border-t border-light-outline-variant/40">
+                <div>
+                  <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Priya Deshmukh</p>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Pune · Verified Buyer</p>
+                </div>
+                <span class="text-light-secondary font-label text-label-sm">★★★★★</span>
+              </footer>
+            </blockquote>
+
+            <blockquote class="p-6 rounded-md bg-light-surface-container-lowest border border-light-outline-variant/60 flex flex-col justify-between gap-4">
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface text-pretty">
+                “The virtual try-on helped me pick the Rajwada Jhumkas that suited my face shape. Packaging felt like unboxing a heirloom gift.”
+              </p>
+              <footer class="flex items-center justify-between pt-2 border-t border-light-outline-variant/40">
+                <div>
+                  <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Kavita Sharma</p>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Mumbai · Verified Buyer</p>
+                </div>
+                <span class="text-light-secondary font-label text-label-sm">★★★★★</span>
+              </footer>
+            </blockquote>
+
+            <blockquote class="p-6 rounded-md bg-light-surface-container-lowest border border-light-outline-variant/60 flex flex-col justify-between gap-4">
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface text-pretty">
+                “Bought the Gulbahar Pearl Necklace for Gudi Padwa. Zero skin irritation and the champagne finish looks timeless with Paithani sarees.”
+              </p>
+              <footer class="flex items-center justify-between pt-2 border-t border-light-outline-variant/40">
+                <div>
+                  <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Snehal Kulkarni</p>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Nashik · Verified Buyer</p>
+                </div>
+                <span class="text-light-secondary font-label text-label-sm">★★★★★</span>
+              </footer>
+            </blockquote>
+          </div>
+        </div>
+      </section>
+
+      <!-- Visit Our Flagship Boutique -->
+      <section id="visit-store" class="max-w-[1440px] mx-auto px-page-margin-mobile lg:px-page-margin-desktop py-section-sm lg:py-section-lg">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center rounded-lg bg-light-surface-container p-6 lg:p-10 border border-champagne-gold/50">
+          <div class="lg:col-span-6">
+            <div class="rounded-md overflow-hidden border border-light-outline-variant">
+              <img src="assets/9.webp" alt="Gold floral hair clip" class="w-full h-72 lg:h-96 object-cover">
+            </div>
+          </div>
+          <div class="lg:col-span-6 flex flex-col gap-4">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary uppercase tracking-widest">Experience In Person</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">Visit Our Pune Flagship</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Explore bridal trousseau styling, custom bangle stacking, and personal consultations with our heritage stylists.
+            </p>
+            <div class="flex flex-col gap-2 pt-1">
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface flex items-center gap-2">
+                <span class="material-symbols-outlined text-[18px] text-light-primary">location_on</span>
+                <span>1182 Fergusson College Road, Shivajinagar, Pune 411004</span>
+              </p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface flex items-center gap-2">
+                <span class="material-symbols-outlined text-[18px] text-light-primary">schedule</span>
+                <span>Open Daily · 10:30 AM – 9:00 PM IST</span>
+              </p>
+            </div>
+            <div class="flex flex-wrap items-center gap-3 pt-2">
+              <button type="button" onclick="visit()" class="px-6 py-3 rounded-sm bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Book Store Visit</span>
+              </button>
+              <a href="tel:+912025530199" class="px-5 py-3 rounded-sm border border-champagne-gold bg-light-surface-container-lowest text-light-primary font-label text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Call Boutique</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer with Newsletter -->
+    <footer class="bg-dark-brown text-ivory border-t border-champagne-gold/30">
+      <div class="max-w-[1440px] mx-auto px-page-margin-mobile lg:px-page-margin-desktop py-section-sm">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-8 pb-10 border-b border-ivory/15">
+          <div class="md:col-span-5 flex flex-col gap-3">
+            <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-champagne-gold">AHILYA SAAJ</span>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-soft-beige max-w-sm">
+              साज तुमच्या सौंदर्याचा — Modern Indian heritage fashion jewellery crafted for celebrations big and small.
+            </p>
+            <form onsubmit="subscribe(event)" class="flex flex-col sm:flex-row gap-2 pt-2 max-w-md">
+              <input type="email" required placeholder="Enter your email for festive previews" class="flex-1 px-3.5 py-2.5 rounded-sm bg-ivory/10 border border-champagne-gold/50 text-ivory placeholder:text-soft-beige/70 font-body text-body-md focus:border-champagne-gold focus:ring-1 focus:ring-champagne-gold">
+              <button type="submit" class="px-5 py-2.5 rounded-sm bg-champagne-gold text-dark-brown font-label text-label-lg hover:bg-soft-beige transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Subscribe</span>
+              </button>
+            </form>
+          </div>
+
+          <div class="md:col-span-2 flex flex-col gap-2">
+            <h3 data-design-text-token="label-md" class="font-label text-label-md text-champagne-gold uppercase tracking-wider mb-1">Shop</h3>
+            <a href="#new-arrivals" class="font-body text-body-md text-soft-beige hover:text-ivory">New Arrivals</a>
+            <a href="#shop/Necklaces" class="font-body text-body-md text-soft-beige hover:text-ivory">Necklaces &amp; Chokers</a>
+            <a href="#shop/Earrings" class="font-body text-body-md text-soft-beige hover:text-ivory">Jhumkas &amp; Drops</a>
+            <a href="#shop/Wedding" class="font-body text-body-md text-soft-beige hover:text-ivory">Bridal &amp; Festive</a>
+          </div>
+
+          <div class="md:col-span-2 flex flex-col gap-2">
+            <h3 data-design-text-token="label-md" class="font-label text-label-md text-champagne-gold uppercase tracking-wider mb-1">Care &amp; Support</h3>
+            <a href="#visit-store" class="font-body text-body-md text-soft-beige hover:text-ivory">Visit Store</a>
+            <a href="#try-on" class="font-body text-body-md text-soft-beige hover:text-ivory">Photo Try-On Guide</a>
+            <a href="#shipping" class="font-body text-body-md text-soft-beige hover:text-ivory">Shipping &amp; Returns</a>
+            <a href="#care" class="font-body text-body-md text-soft-beige hover:text-ivory">Jewellery Care</a>
+          </div>
+
+          <div class="md:col-span-3 flex flex-col gap-2">
+            <h3 data-design-text-token="label-md" class="font-label text-label-md text-champagne-gold uppercase tracking-wider mb-1">Boutique Support</h3>
+            <p class="font-body text-body-md text-soft-beige"><a href="mailto:care@ahilyasaaj.in">care@ahilyasaaj.in</a></p>
+            <p class="font-body text-body-md text-soft-beige"><a href="tel:+912025530199">+91 20 2553 0199</a></p>
+            <p class="font-body text-body-sm text-soft-beige/80">Mon–Sun · 10:30 AM – 9:00 PM IST</p>
+          </div>
+        </div>
+
+        <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-soft-beige/80 font-body text-body-sm">
+          <p>© 2026 Ahilya Saaj. All rights reserved.</p>
+          <p>Prices inclusive of GST · Pan-India Insured Delivery</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Mobile Bottom Navigation -->
+    <nav class="lg:hidden fixed bottom-0 inset-x-0 z-40 bg-light-surface-container-lowest border-t border-light-outline-variant h-16 px-2 grid grid-cols-5 items-center" aria-label="Mobile navigation">
+      <a href="#top" class="flex flex-col items-center justify-center gap-0.5 text-light-primary">
+        <span class="material-symbols-outlined text-[22px]">home</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Home</span>
+      </a>
+      <a href="#shop" class="flex flex-col items-center justify-center gap-0.5 text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-[22px]">storefront</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Shop</span>
+      </a>
+      <a href="#try-on" class="flex flex-col items-center justify-center gap-0.5 text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-[22px]">face_retouching_natural</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Try On</span>
+      </a>
+      <a href="#wishlist" class="flex flex-col items-center justify-center gap-0.5 text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-[22px]">favorite</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Wishlist</span>
+      </a>
+      <a href="#account" class="flex flex-col items-center justify-center gap-0.5 text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-[22px]">person</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Account</span>
+      </a>
+    </nav>
+
+    <!-- WhatsApp Floating Action Button -->
+    <a href="https://wa.me/912025530199" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" class="fixed bottom-20 lg:bottom-6 right-5 z-40 w-12 h-12 rounded-full bg-success text-on-success shadow-lg flex items-center justify-center hover:scale-105 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne-gold transition-transform duration-state-change">
+      <span class="material-symbols-outlined text-[24px]">chat</span>
+    </a>
+
+    <!-- Toast Container -->
+    <div id="toast" hidden role="status" aria-live="polite" class="fixed bottom-20 lg:bottom-8 left-1/2 -translate-x-1/2 z-50 px-5 py-3 rounded-sm bg-dark-brown text-ivory border border-champagne-gold shadow-lg flex items-center gap-2 font-body text-body-md">
+      <span class="material-symbols-outlined text-[18px] text-champagne-gold">check_circle</span>
+      <span id="toast-message">Added to bag</span>
+    </div>
+
+<dialog id="panel"></dialog>
+<a id="template-return-pill" href="../../templates.html" hidden>← Template Pages</a>
+<script src="catalog.js"></script><script src="store.js"></script>
+<script>if(window.self===window.top){document.getElementById('template-return-pill').hidden=false;}</script>
+</body></html>
