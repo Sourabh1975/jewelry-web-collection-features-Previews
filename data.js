@@ -2,7 +2,7 @@
  * AURELIA Digital Blueprint — Core Data, Live State & Jewelry Studio Artwork
  */
 
-const LUXURY_IMG = "https://lh3.googleusercontent.com/aida/ALJJyrDWBhOnW8PbCoQdz-Nz-neOnonSwpMtk5yqW9aVpkLMCLi-1QMQm9EjKgATJHtxxSyuycU10J65OoGHwEl2khphGV0R_ZVBvVtmQEZrpkjlBLKdNcucH73w6mfM1gA4SSN83-nzICTD_-SX-mA7j3LztcPjhbH5XMLAU9pVZTR_0lNFbabNPzIgJNzZZTNTz58NuYoCPSBkxZe3U37ubWRWmEdUAOBI3GneQplOryGW";
+const LUXURY_IMG = "./templates/ahilya-saaj/assets/4.webp";
 
 const CURRENCY_CONFIG = {
   INR: { symbol: "₹", rate: 1, locale: "en-IN", label: "INR (₹)" },

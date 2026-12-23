@@ -1,0 +1,1437 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ahilya Saaj — Fashion &amp; Imitation Jewellery</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#781F25',
+        'on-primary': '#FFF5E9',
+        'secondary': '#E8B49F',
+        'on-secondary': '#35221D',
+        'tertiary': '#D4AF37',
+        'on-tertiary': '#35221D',
+        'primary-peach': '#E8B49F',
+        'soft-peach': '#F5D8C8',
+        'champagne-gold': '#D4AF37',
+        'metallic-gold': '#C49A52',
+        'deep-royal-red': '#781F25',
+        'dark-burgundy': '#48191D',
+        'warm-ivory': '#FFF5E9',
+        'dark-text': '#35221D',
+        'muted-text': '#6E4E46',
+        'surface': '#FFF5E9',
+        'on-surface': '#35221D',
+        'surface-container': '#F5D8C8',
+        'on-surface-container': '#35221D',
+        'surface-dark': '#48191D',
+        'on-surface-dark': '#FFF5E9',
+        'surface-royal': '#781F25',
+        'on-surface-royal': '#FFF5E9',
+        'outline': '#C49A52',
+        'outline-subtle': '#E2C6B7',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '16px',
+        'arch': '9999px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-y': '56px',
+        'section-y-mobile': '40px',
+        'page-x': '48px',
+        'page-x-mobile': '20px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Cormorant Garamond"', 'sans-serif'],
+        'eyebrow': ['"Jost"', 'sans-serif'],
+        'body': ['"Jost"', 'sans-serif'],
+        'label': ['"Jost"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'headline-md': ['32px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-sm': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'eyebrow': ['11px', { lineHeight: '16px', letterSpacing: '2.2px', fontWeight: '500' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '300ms',
+        'image-zoom': '650ms',
+        'surface-enter': '700ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'image-zoom': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.25, 0.46, 0.45, 0.94)',
+        'image-zoom': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&amp;family=Jost:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .shimmer-btn {
+      position: relative;
+      overflow: hidden;
+    }
+    .shimmer-btn::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      transform: translateX(-100%);
+      background: linear-gradient(90deg, transparent, rgba(255, 245, 233, 0.35), transparent);
+      transition: transform 650ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .shimmer-btn:hover::after {
+      transform: translateX(100%);
+    }
+    .nav-link-underline {
+      position: relative;
+    }
+    .nav-link-underline::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 100%;
+      height: 1px;
+      background-color: #D4AF37;
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 300ms cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    }
+    .nav-link-underline:hover::after,
+    .nav-link-underline.is-active::after {
+      transform: scaleX(1);
+    }
+    .gold-glow-hover {
+      transition: transform 350ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 350ms cubic-bezier(0.22, 1, 0.36, 1), border-color 300ms ease;
+    }
+    .gold-glow-hover:hover {
+      box-shadow: 0 12px 32px -8px rgba(212, 175, 55, 0.28);
+    }
+    .arch-shimmer::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: 5;
+      background: linear-gradient(115deg, transparent 30%, rgba(255, 245, 233, 0.22) 50%, transparent 70%);
+      transform: translateX(-120%);
+      transition: transform 700ms cubic-bezier(0.22, 1, 0.36, 1);
+      pointer-events: none;
+    }
+    .arch-shimmer:hover::before {
+      transform: translateX(120%);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .shimmer-btn::after,
+      .nav-link-underline::after,
+      .arch-shimmer::before,
+      .gold-glow-hover {
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary-peach selection:text-dark-text">
+  <div class="min-h-[1024px] flex flex-col w-full overflow-x-hidden" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- 1. TRANSPARENT / STICKY HEADER -->
+    <header id="site-header" class="fixed top-0 left-0 right-0 z-50 transition-colors duration-state-change">
+      <div class="max-w-7xl mx-auto px-page-x-mobile lg:px-page-x h-20 flex items-center justify-between gap-3 sm:gap-gutter-lg">
+        <!-- Brand Logo -->
+        <a href="#hero" class="flex items-center gap-2 sm:gap-gutter-sm group min-w-0">
+          <span aria-hidden="true" class="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-warm-ivory flex items-center justify-center border border-champagne-gold/80 shrink-0 shadow-sm">
+            <svg viewBox="0 0 40 40" class="w-7 h-7" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="20" cy="20" r="17" fill="none" stroke="#C49A52" stroke-width="1.2"/>
+              <text x="20" y="25" text-anchor="middle" fill="#781F25" font-family="Georgia,serif" font-size="14" font-weight="bold" letter-spacing="1">AS</text>
+            </svg>
+          </span>
+          <div class="flex flex-col items-start text-left min-w-0">
+            <span class="font-headline text-[16px] sm:text-title-md tracking-widest text-champagne-gold uppercase leading-tight truncate">Ahilya Saaj</span>
+            <span class="hidden sm:block font-eyebrow text-label-sm tracking-widest text-soft-peach uppercase leading-none opacity-90 truncate">Fashion &amp; Imitation Jewellery</span>
+          </div>
+        </a>
+
+        <!-- Center Navigation -->
+        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-gutter-xl">
+          <a href="#hero" class="nav-link-underline is-active font-body text-label-lg text-warm-ivory hover:text-champagne-gold transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Home</span>
+          </a>
+
+          <!-- Shop Dropdown -->
+          <div class="relative group">
+            <button type="button" class="nav-link-underline inline-flex items-center gap-gutter-xs font-body text-label-lg text-warm-ivory hover:text-champagne-gold transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Shop</span>
+              <span class="material-symbols-outlined text-body-sm" aria-hidden="true">keyboard_arrow_down</span>
+            </button>
+            <div class="invisible opacity-0 translate-y-2 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-state-change absolute left-0 top-full pt-3 w-52">
+              <div class="bg-warm-ivory border border-outline-subtle rounded-md shadow-lg py-2 flex flex-col">
+                <a href="#bestsellers" class="px-4 py-2 text-body-md text-dark-text hover:bg-soft-peach transition-colors duration-state-change">1-Gram Gold Rings</a>
+                <a href="#bestsellers" class="px-4 py-2 text-body-md text-dark-text hover:bg-soft-peach transition-colors duration-state-change">Traditional Earrings</a>
+                <a href="#bestsellers" class="px-4 py-2 text-body-md text-dark-text hover:bg-soft-peach transition-colors duration-state-change">Heritage Necklaces</a>
+                <a href="#bestsellers" class="px-4 py-2 text-body-md text-dark-text hover:bg-soft-peach transition-colors duration-state-change">Royal Bangles</a>
+                <a href="#bestsellers" class="px-4 py-2 text-body-md text-dark-text hover:bg-soft-peach transition-colors duration-state-change">Bridal Jewellery</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Collections Dropdown -->
+          <div class="relative group">
+            <button type="button" class="nav-link-underline inline-flex items-center gap-gutter-xs font-body text-label-lg text-warm-ivory hover:text-champagne-gold transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Collections</span>
+              <span class="material-symbols-outlined text-body-sm" aria-hidden="true">keyboard_arrow_down</span>
+            </button>
+            <div class="invisible opacity-0 translate-y-2 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-state-change absolute left-0 top-full pt-3 w-52">
+              <div class="bg-warm-ivory border border-outline-subtle rounded-md shadow-lg py-2 flex flex-col">
+                <a href="#heritage-edit" class="px-4 py-2 text-body-md text-dark-text hover:bg-soft-peach transition-colors duration-state-change">Heritage Edit</a>
+                <a href="#heritage-edit" class="px-4 py-2 text-body-md text-dark-text hover:bg-soft-peach transition-colors duration-state-change">Peshwai Classics</a>
+                <a href="#heritage-edit" class="px-4 py-2 text-body-md text-dark-text hover:bg-soft-peach transition-colors duration-state-change">Bridal Trousseau</a>
+                <a href="#styling-guide" class="px-4 py-2 text-body-md text-dark-text hover:bg-soft-peach transition-colors duration-state-change">Everyday Elegance</a>
+              </div>
+            </div>
+          </div>
+
+          <a href="#craftsmanship" class="nav-link-underline font-body text-label-lg text-warm-ivory hover:text-champagne-gold transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Our Story</span>
+          </a>
+          <a href="#styling-guide" class="nav-link-underline font-body text-label-lg text-warm-ivory hover:text-champagne-gold transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Journal</span>
+          </a>
+        </nav>
+
+        <!-- Right Icons -->
+        <div class="flex items-center gap-1 sm:gap-gutter-md text-warm-ivory shrink-0">
+          <button type="button" id="header-search-btn" aria-label="Search jewellery" class="p-1.5 hover:text-champagne-gold transition-transform duration-state-change hover:scale-105">
+            <span class="material-symbols-outlined text-[22px] sm:text-headline-sm">search</span>
+          </button>
+          <button type="button" id="header-account-btn" aria-label="Account" class="hidden sm:inline-flex p-1.5 hover:text-champagne-gold transition-transform duration-state-change hover:scale-105">
+            <span class="material-symbols-outlined text-[22px] sm:text-headline-sm">person</span>
+          </button>
+          <button type="button" id="header-wishlist-btn" aria-label="Wishlist" class="relative p-1.5 hover:text-champagne-gold transition-transform duration-state-change hover:scale-105">
+            <span class="material-symbols-outlined text-[22px] sm:text-headline-sm">favorite</span>
+            <span id="wishlist-count" class="hidden absolute -top-0.5 -right-0.5 w-4 h-4 rounded-full bg-primary-peach text-dark-text font-body text-[10px] font-semibold flex items-center justify-center tabular-nums">0</span>
+          </button>
+          <button type="button" id="header-bag-btn" aria-label="Shopping bag" class="relative p-1.5 hover:text-champagne-gold transition-transform duration-state-change hover:scale-105">
+            <span class="material-symbols-outlined text-[22px] sm:text-headline-sm">shopping_bag</span>
+            <span id="bag-count" class="absolute -top-0.5 -right-0.5 w-4 h-4 rounded-full bg-champagne-gold text-dark-text font-body text-label-sm flex items-center justify-center tabular-nums">1</span>
+          </button>
+          <button type="button" id="header-menu-btn" aria-label="Open menu" class="lg:hidden p-1.5 hover:text-champagne-gold transition-transform duration-state-change">
+            <span class="material-symbols-outlined text-[22px]">menu</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- 2. HERO BANNER SECTION (4-SLIDE LUXURY EDITORIAL CAROUSEL) -->
+      <section id="hero" class="relative w-full bg-dark-burgundy overflow-hidden pt-24 pb-12 lg:pt-28 lg:pb-14">
+        <!-- Slides Container -->
+        <div id="hero-slides" class="relative min-h-[460px]">
+
+          <!-- Slide 1 -->
+          <div class="hero-slide relative" data-slide="0">
+            <div class="absolute inset-0 -top-24 -bottom-14">
+              <img src="../ahilya-saaj/assets/hero.webp" alt="Traditional Indian bridal model wearing gold mathapatti, chandbali earrings, layered kundan necklaces, and hand hathphool jewellery" loading="eager" class="hero-bg-img w-full h-full object-cover object-right scale-105 transition-transform duration-image-zoom">
+              <div class="absolute inset-0 bg-gradient-to-r from-dark-burgundy via-dark-burgundy/85 to-transparent"></div>
+              <div class="absolute inset-0 bg-gradient-to-t from-dark-burgundy/70 via-transparent to-dark-burgundy/40"></div>
+            </div>
+            <div class="relative z-10 max-w-7xl mx-auto px-page-x-mobile lg:px-page-x grid grid-cols-1 lg:grid-cols-12 items-center min-h-[460px]">
+              <div class="lg:col-span-6 flex flex-col items-start gap-gutter-md py-6">
+                <span class="hero-stagger font-eyebrow text-eyebrow uppercase text-soft-peach tracking-widest" data-design-text-token="eyebrow">
+                  The Art of
+                </span>
+                <h1 class="hero-stagger font-display text-[40px] leading-[46px] sm:text-display-lg text-warm-ivory text-balance" data-design-text-token="display-lg">
+                  Timeless<br>
+                  <em class="italic font-normal text-soft-peach">Elegance</em>
+                </h1>
+                <p class="hero-stagger font-body text-body-md text-soft-peach/90 max-w-md text-pretty" data-design-text-token="body-md">
+                  Discover exquisite 1-gram gold jewellery inspired by Indian heritage—from ornate mathapatti and jhumkas to bridal necklaces and hand bangles.
+                </p>
+                <div class="hero-stagger pt-2">
+                  <a href="#heritage-edit" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="shimmer-btn inline-flex items-center gap-gutter-sm bg-primary-peach text-on-secondary px-6 py-3 rounded font-body text-label-lg transition-colors duration-state-change hover:bg-champagne-gold">
+                    <span data-design-text-token="label-lg">Explore Collection →</span>
+                  </a>
+                </div>
+                <div class="hero-stagger grid grid-cols-3 gap-gutter-lg pt-6 mt-2 border-t border-metallic-gold/30 w-full max-w-md">
+                  <div class="flex flex-col items-start gap-gutter-xs">
+                    <span class="material-symbols-outlined text-soft-peach text-headline-sm" aria-hidden="true">diamond</span>
+                    <span class="font-body text-body-sm text-warm-ivory/90" data-design-text-token="body-sm">Premium Quality</span>
+                  </div>
+                  <div class="flex flex-col items-start gap-gutter-xs">
+                    <span class="material-symbols-outlined text-soft-peach text-headline-sm" aria-hidden="true">auto_awesome</span>
+                    <span class="font-body text-body-sm text-warm-ivory/90" data-design-text-token="body-sm">Exquisite Designs</span>
+                  </div>
+                  <div class="flex flex-col items-start gap-gutter-xs">
+                    <span class="material-symbols-outlined text-soft-peach text-headline-sm" aria-hidden="true">verified_user</span>
+                    <span class="font-body text-body-sm text-warm-ivory/90" data-design-text-token="body-sm">Affordable Luxury</span>
+                  </div>
+                </div>
+              </div>
+              <div class="hidden lg:block lg:col-span-6"></div>
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="hero-slide relative hidden" data-slide="1">
+            <div class="absolute inset-0 -top-24 -bottom-14">
+              <img src="../ahilya-saaj/assets/4.webp" alt="Traditional Indian royal kundan, ruby and emerald choker necklace" loading="eager" class="hero-bg-img w-full h-full object-cover object-center scale-105 transition-transform duration-image-zoom">
+              <div class="absolute inset-0 bg-gradient-to-r from-dark-burgundy via-dark-burgundy/85 to-transparent"></div>
+              <div class="absolute inset-0 bg-gradient-to-t from-dark-burgundy/70 via-transparent to-dark-burgundy/40"></div>
+            </div>
+            <div class="relative z-10 max-w-7xl mx-auto px-page-x-mobile lg:px-page-x grid grid-cols-1 lg:grid-cols-12 items-center min-h-[460px]">
+              <div class="lg:col-span-6 flex flex-col items-start gap-gutter-md py-6">
+                <span class="font-eyebrow text-eyebrow uppercase text-soft-peach tracking-widest" data-design-text-token="eyebrow">
+                  Royal Bridal Edit
+                </span>
+                <h2 class="font-display text-[40px] leading-[46px] sm:text-display-lg text-warm-ivory text-balance" data-design-text-token="display-lg">
+                  Peshwai<br>
+                  <em class="italic font-normal text-soft-peach">Grandeur</em>
+                </h2>
+                <p class="font-body text-body-md text-soft-peach/90 max-w-md text-pretty" data-design-text-token="body-md">
+                  Adorn your wedding celebrations with heirloom-inspired mathapatti, layered rani haar necklaces, and sculpted gold patlya bangles.
+                </p>
+                <div class="pt-2">
+                  <a href="#bestsellers" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="shimmer-btn inline-flex items-center gap-gutter-sm bg-primary-peach text-on-secondary px-6 py-3 rounded font-body text-label-lg transition-colors duration-state-change hover:bg-champagne-gold">
+                    <span data-design-text-token="label-lg">Shop Bridal Sets →</span>
+                  </a>
+                </div>
+                <div class="grid grid-cols-3 gap-gutter-lg pt-6 mt-2 border-t border-metallic-gold/30 w-full max-w-md">
+                  <div class="flex flex-col items-start gap-gutter-xs">
+                    <span class="material-symbols-outlined text-soft-peach text-headline-sm" aria-hidden="true">diamond</span>
+                    <span class="font-body text-body-sm text-warm-ivory/90" data-design-text-token="body-sm">1-Gram Gold Finish</span>
+                  </div>
+                  <div class="flex flex-col items-start gap-gutter-xs">
+                    <span class="material-symbols-outlined text-soft-peach text-headline-sm" aria-hidden="true">auto_awesome</span>
+                    <span class="font-body text-body-sm text-warm-ivory/90" data-design-text-token="body-sm">Bridal Trousseau</span>
+                  </div>
+                  <div class="flex flex-col items-start gap-gutter-xs">
+                    <span class="material-symbols-outlined text-soft-peach text-headline-sm" aria-hidden="true">verified_user</span>
+                    <span class="font-body text-body-sm text-warm-ivory/90" data-design-text-token="body-sm">Skin-Safe Craft</span>
+                  </div>
+                </div>
+              </div>
+              <div class="hidden lg:block lg:col-span-6"></div>
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="hero-slide relative hidden" data-slide="2">
+            <div class="absolute inset-0 -top-24 -bottom-14">
+              <img src="../ahilya-saaj/assets/2.webp" alt="Antique temple gold pearl jhumkas crafted in heritage style" loading="eager" class="hero-bg-img w-full h-full object-cover object-center scale-105 transition-transform duration-image-zoom">
+              <div class="absolute inset-0 bg-gradient-to-r from-dark-burgundy via-dark-burgundy/85 to-transparent"></div>
+              <div class="absolute inset-0 bg-gradient-to-t from-dark-burgundy/70 via-transparent to-dark-burgundy/40"></div>
+            </div>
+            <div class="relative z-10 max-w-7xl mx-auto px-page-x-mobile lg:px-page-x grid grid-cols-1 lg:grid-cols-12 items-center min-h-[460px]">
+              <div class="lg:col-span-6 flex flex-col items-start gap-gutter-md py-6">
+                <span class="font-eyebrow text-eyebrow uppercase text-soft-peach tracking-widest" data-design-text-token="eyebrow">
+                  Temple Heritage
+                </span>
+                <h2 class="font-display text-[40px] leading-[46px] sm:text-display-lg text-warm-ivory text-balance" data-design-text-token="display-lg">
+                  Sacred<br>
+                  <em class="italic font-normal text-soft-peach">Artistry</em>
+                </h2>
+                <p class="font-body text-body-md text-soft-peach/90 max-w-md text-pretty" data-design-text-token="body-md">
+                  Sculpted temple motifs, antique gold finishes, and pearl-fringed chokers crafted to honour timeless Indian traditions.
+                </p>
+                <div class="pt-2">
+                  <a href="#heritage-edit" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="shimmer-btn inline-flex items-center gap-gutter-sm bg-primary-peach text-on-secondary px-6 py-3 rounded font-body text-label-lg transition-colors duration-state-change hover:bg-champagne-gold">
+                    <span data-design-text-token="label-lg">View Heritage Edit →</span>
+                  </a>
+                </div>
+                <div class="grid grid-cols-3 gap-gutter-lg pt-6 mt-2 border-t border-metallic-gold/30 w-full max-w-md">
+                  <div class="flex flex-col items-start gap-gutter-xs">
+                    <span class="material-symbols-outlined text-soft-peach text-headline-sm" aria-hidden="true">diamond</span>
+                    <span class="font-body text-body-sm text-warm-ivory/90" data-design-text-token="body-sm">Antique Matte Gold</span>
+                  </div>
+                  <div class="flex flex-col items-start gap-gutter-xs">
+                    <span class="material-symbols-outlined text-soft-peach text-headline-sm" aria-hidden="true">auto_awesome</span>
+                    <span class="font-body text-body-sm text-warm-ivory/90" data-design-text-token="body-sm">Hand-Set Pearls</span>
+                  </div>
+                  <div class="flex flex-col items-start gap-gutter-xs">
+                    <span class="material-symbols-outlined text-soft-peach text-headline-sm" aria-hidden="true">verified_user</span>
+                    <span class="font-body text-body-sm text-warm-ivory/90" data-design-text-token="body-sm">Pan-India Delivery</span>
+                  </div>
+                </div>
+              </div>
+              <div class="hidden lg:block lg:col-span-6"></div>
+            </div>
+          </div>
+
+          <!-- Slide 4 -->
+          <div class="hero-slide relative hidden" data-slide="3">
+            <div class="absolute inset-0 -top-24 -bottom-14">
+              <img src="../ahilya-saaj/assets/1.webp" alt="Festive pearl and kundan necklace crafted for contemporary celebrations" loading="eager" class="hero-bg-img w-full h-full object-cover object-center scale-105 transition-transform duration-image-zoom">
+              <div class="absolute inset-0 bg-gradient-to-r from-dark-burgundy via-dark-burgundy/85 to-transparent"></div>
+              <div class="absolute inset-0 bg-gradient-to-t from-dark-burgundy/70 via-transparent to-dark-burgundy/40"></div>
+            </div>
+            <div class="relative z-10 max-w-7xl mx-auto px-page-x-mobile lg:px-page-x grid grid-cols-1 lg:grid-cols-12 items-center min-h-[460px]">
+              <div class="lg:col-span-6 flex flex-col items-start gap-gutter-md py-6">
+                <span class="font-eyebrow text-eyebrow uppercase text-soft-peach tracking-widest" data-design-text-token="eyebrow">
+                  Festive Radiance
+                </span>
+                <h2 class="font-display text-[40px] leading-[46px] sm:text-display-lg text-warm-ivory text-balance" data-design-text-token="display-lg">
+                  Modern<br>
+                  <em class="italic font-normal text-soft-peach">Tradition</em>
+                </h2>
+                <p class="font-body text-body-md text-soft-peach/90 max-w-md text-pretty" data-design-text-token="body-md">
+                  Effortless statement chandbalis, kundan bangles, and delicate haathphool designed for sangeet nights and contemporary grace.
+                </p>
+                <div class="pt-2">
+                  <a href="#bestsellers" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="shimmer-btn inline-flex items-center gap-gutter-sm bg-primary-peach text-on-secondary px-6 py-3 rounded font-body text-label-lg transition-colors duration-state-change hover:bg-champagne-gold">
+                    <span data-design-text-token="label-lg">Discover New Arrivals →</span>
+                  </a>
+                </div>
+                <div class="grid grid-cols-3 gap-gutter-lg pt-6 mt-2 border-t border-metallic-gold/30 w-full max-w-md">
+                  <div class="flex flex-col items-start gap-gutter-xs">
+                    <span class="material-symbols-outlined text-soft-peach text-headline-sm" aria-hidden="true">diamond</span>
+                    <span class="font-body text-body-sm text-warm-ivory/90" data-design-text-token="body-sm">Kundan &amp; Pearl</span>
+                  </div>
+                  <div class="flex flex-col items-start gap-gutter-xs">
+                    <span class="material-symbols-outlined text-soft-peach text-headline-sm" aria-hidden="true">auto_awesome</span>
+                    <span class="font-body text-body-sm text-warm-ivory/90" data-design-text-token="body-sm">Lightweight Wear</span>
+                  </div>
+                  <div class="flex flex-col items-start gap-gutter-xs">
+                    <span class="material-symbols-outlined text-soft-peach text-headline-sm" aria-hidden="true">verified_user</span>
+                    <span class="font-body text-body-sm text-warm-ivory/90" data-design-text-token="body-sm">Gift-Ready Boxes</span>
+                  </div>
+                </div>
+              </div>
+              <div class="hidden lg:block lg:col-span-6"></div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Subtle Hero Slide Controls -->
+        <div class="relative z-20 max-w-7xl mx-auto px-page-x-mobile lg:px-page-x flex items-center justify-end gap-gutter-md pt-2">
+          <div class="flex items-center gap-2" role="tablist" aria-label="Hero banner slides">
+            <button type="button" class="hero-dot w-6 h-1.5 rounded-full bg-champagne-gold transition-all duration-state-change" data-slide-to="0" aria-label="Slide 1"></button>
+            <button type="button" class="hero-dot w-2 h-1.5 rounded-full bg-warm-ivory/40 hover:bg-soft-peach transition-all duration-state-change" data-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" class="hero-dot w-2 h-1.5 rounded-full bg-warm-ivory/40 hover:bg-soft-peach transition-all duration-state-change" data-slide-to="2" aria-label="Slide 3"></button>
+            <button type="button" class="hero-dot w-2 h-1.5 rounded-full bg-warm-ivory/40 hover:bg-soft-peach transition-all duration-state-change" data-slide-to="3" aria-label="Slide 4"></button>
+          </div>
+          <div class="flex items-center gap-2">
+            <button type="button" id="hero-prev" aria-label="Previous banner" class="w-8 h-8 rounded-full border border-metallic-gold/50 text-warm-ivory hover:bg-champagne-gold hover:text-dark-text flex items-center justify-center transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-body-md">chevron_left</span>
+            </button>
+            <button type="button" id="hero-next" aria-label="Next banner" class="w-8 h-8 rounded-full border border-metallic-gold/50 text-warm-ivory hover:bg-champagne-gold hover:text-dark-text flex items-center justify-center transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-body-md">chevron_right</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. SEASONAL COLLECTION SECTION (HERITAGE EDIT) -->
+      <section id="heritage-edit" class="relative bg-warm-ivory py-section-y overflow-hidden">
+        <!-- Subtle Traditional Arch / Botanical Silhouette Left Edge -->
+        <svg aria-hidden="true" class="hidden xl:block absolute left-0 bottom-0 h-56 w-28 text-primary-peach/30 pointer-events-none" viewBox="0 0 120 240" fill="currentColor">
+          <path d="M0,240 L0,110 C25,95 45,70 48,40 C51,70 72,95 96,110 L96,240 Z" opacity="0.55"></path>
+          <circle cx="48" cy="28" r="6" opacity="0.6"></circle>
+        </svg>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-page-x-mobile lg:px-page-x grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <!-- Left Copy -->
+          <div class="lg:col-span-4 flex flex-col items-start gap-gutter-md reveal-up">
+            <span class="font-eyebrow text-eyebrow uppercase text-muted-text" data-design-text-token="eyebrow">
+              Seasonal Collection
+            </span>
+            <h2 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">
+              <em class="italic font-medium">Heritage Edit</em>
+            </h2>
+            <p class="font-body text-body-md text-muted-text text-pretty max-w-xs" data-design-text-token="body-md">
+              A curated collection of timeless jewellery inspired by royal Indian traditions.
+            </p>
+            <div class="pt-2">
+              <a href="#bestsellers" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="shimmer-btn inline-flex items-center gap-gutter-sm bg-primary text-on-primary px-6 py-3 rounded font-body text-label-lg transition-colors duration-state-change hover:bg-dark-burgundy">
+                <span data-design-text-token="label-lg">Shop the Collection →</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Three Arch-Top Cards -->
+          <div class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-3 gap-gutter-md sm:gap-gutter-lg">
+            <!-- Arch Card 1 -->
+            <a href="#bestsellers" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="arch-shimmer gold-glow-hover group relative h-72 rounded-t-arch rounded-b-none overflow-hidden bg-dark-burgundy border border-transparent hover:border-champagne-gold transition-colors duration-state-change reveal-up">
+              <img src="../ahilya-saaj/assets/2.webp" alt="Traditional 1-gram gold and pearl chandbali earrings" loading="eager" class="w-full h-full object-cover transition-transform duration-image-zoom group-hover:scale-105">
+              <div class="absolute inset-0 bg-gradient-to-t from-dark-burgundy/85 via-dark-burgundy/20 to-transparent opacity-80 group-hover:opacity-95 transition-opacity duration-state-change"></div>
+              <div class="absolute inset-x-0 bottom-0 p-4 text-center transform translate-y-1 group-hover:translate-y-0 transition-transform duration-state-change">
+                <h3 class="font-headline text-headline-sm text-warm-ivory" data-design-text-token="headline-sm">Traditional Earrings</h3>
+              </div>
+            </a>
+
+            <!-- Arch Card 2 -->
+            <a href="#bestsellers" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="arch-shimmer gold-glow-hover group relative h-72 rounded-t-arch rounded-b-none overflow-hidden bg-dark-burgundy border border-transparent hover:border-champagne-gold transition-colors duration-state-change reveal-up">
+              <img src="../ahilya-saaj/assets/6.webp" alt="Royal 1-gram gold kundan carved bangles" loading="eager" class="w-full h-full object-cover transition-transform duration-image-zoom group-hover:scale-105">
+              <div class="absolute inset-0 bg-gradient-to-t from-dark-burgundy/85 via-dark-burgundy/20 to-transparent opacity-80 group-hover:opacity-95 transition-opacity duration-state-change"></div>
+              <div class="absolute inset-x-0 bottom-0 p-4 text-center transform translate-y-1 group-hover:translate-y-0 transition-transform duration-state-change">
+                <h3 class="font-headline text-headline-sm text-warm-ivory" data-design-text-token="headline-sm">Royal Bangles</h3>
+              </div>
+            </a>
+
+            <!-- Arch Card 3 -->
+            <a href="#bestsellers" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="arch-shimmer gold-glow-hover group relative h-72 rounded-t-arch rounded-b-none overflow-hidden bg-dark-burgundy border border-transparent hover:border-champagne-gold transition-colors duration-state-change reveal-up">
+              <img src="../ahilya-saaj/assets/4.webp" alt="Heritage 1-gram gold pendant necklace with ruby and pearls" loading="eager" class="w-full h-full object-cover transition-transform duration-image-zoom group-hover:scale-105">
+              <div class="absolute inset-0 bg-gradient-to-t from-dark-burgundy/85 via-dark-burgundy/20 to-transparent opacity-80 group-hover:opacity-95 transition-opacity duration-state-change"></div>
+              <div class="absolute inset-x-0 bottom-0 p-4 text-center transform translate-y-1 group-hover:translate-y-0 transition-transform duration-state-change">
+                <h3 class="font-headline text-headline-sm text-warm-ivory" data-design-text-token="headline-sm">Heritage Necklaces</h3>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. BESTSELLERS SECTION -->
+      <section id="bestsellers" class="bg-dark-burgundy py-section-y text-on-surface-dark">
+        <div class="max-w-7xl mx-auto px-page-x-mobile lg:px-page-x flex flex-col gap-gutter-xl">
+          <!-- Section Header -->
+          <div class="flex items-end justify-between gap-gutter-md reveal-up">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-eyebrow text-eyebrow uppercase text-primary-peach" data-design-text-token="eyebrow">
+                Featured Pieces
+              </span>
+              <h2 class="font-headline text-headline-lg text-warm-ivory" data-design-text-token="headline-lg">
+                Bestsellers
+              </h2>
+            </div>
+            <a href="#bestsellers" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-warm-ivory hover:text-champagne-gold transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">View All →</span>
+            </a>
+          </div>
+
+          <!-- 4 Product Cards in Single Row -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+            <!-- Product 1 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group bg-primary/40 border border-metallic-gold/25 hover:border-champagne-gold rounded-md overflow-hidden flex flex-col justify-between transition-all duration-state-change hover:-translate-y-1 reveal-up">
+              <div class="relative aspect-[4/3] overflow-hidden bg-dark-burgundy">
+                <img src="../ahilya-saaj/assets/3.webp" alt="Royal Heritage Ring in 1-gram gold with ruby centerpiece" loading="eager" class="w-full h-full object-cover transition-transform duration-image-zoom group-hover:scale-105">
+                <span class="absolute top-3 left-3 bg-dark-burgundy/85 border border-champagne-gold/50 text-champagne-gold px-2.5 py-0.5 rounded-full font-body text-label-sm" data-design-text-token="label-sm">Bestseller</span>
+                <button type="button" aria-label="Add Royal Heritage Ring to wishlist" class="wishlist-btn absolute top-3 right-3 w-8 h-8 rounded-full bg-dark-burgundy/70 text-warm-ivory hover:text-primary-peach flex items-center justify-center transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-body-lg">favorite</span>
+                </button>
+              </div>
+              <div class="p-4 flex items-center justify-between gap-gutter-sm">
+                <div class="flex flex-col gap-0.5">
+                  <h3 class="font-body text-label-lg text-warm-ivory" data-design-text-token="label-lg">Royal Heritage Ring</h3>
+                  <span class="font-body text-body-md text-primary-peach tabular-nums" data-design-text-token="body-md">₹1,499</span>
+                </div>
+                <button type="button" aria-label="Add Royal Heritage Ring to bag" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="quick-add-btn w-9 h-9 rounded-full bg-soft-peach text-dark-text flex items-center justify-center shrink-0 transition-transform duration-state-change hover:scale-105 hover:bg-champagne-gold">
+                  <span class="material-symbols-outlined text-body-lg">shopping_bag</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- Product 2 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group bg-primary/40 border border-metallic-gold/25 hover:border-champagne-gold rounded-md overflow-hidden flex flex-col justify-between transition-all duration-state-change hover:-translate-y-1 reveal-up">
+              <div class="relative aspect-[4/3] overflow-hidden bg-dark-burgundy">
+                <img src="../ahilya-saaj/assets/5.webp" alt="Traditional Pearl Earrings in 1-gram gold" loading="eager" class="w-full h-full object-cover transition-transform duration-image-zoom group-hover:scale-105">
+                <button type="button" aria-label="Add Traditional Pearl Earrings to wishlist" class="wishlist-btn absolute top-3 right-3 w-8 h-8 rounded-full bg-dark-burgundy/70 text-warm-ivory hover:text-primary-peach flex items-center justify-center transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-body-lg">favorite</span>
+                </button>
+              </div>
+              <div class="p-4 flex items-center justify-between gap-gutter-sm">
+                <div class="flex flex-col gap-0.5">
+                  <h3 class="font-body text-label-lg text-warm-ivory" data-design-text-token="label-lg">Traditional Pearl Earrings</h3>
+                  <span class="font-body text-body-md text-primary-peach tabular-nums" data-design-text-token="body-md">₹1,299</span>
+                </div>
+                <button type="button" aria-label="Add Traditional Pearl Earrings to bag" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="quick-add-btn w-9 h-9 rounded-full bg-soft-peach text-dark-text flex items-center justify-center shrink-0 transition-transform duration-state-change hover:scale-105 hover:bg-champagne-gold">
+                  <span class="material-symbols-outlined text-body-lg">shopping_bag</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- Product 3 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group bg-primary/40 border border-metallic-gold/25 hover:border-champagne-gold rounded-md overflow-hidden flex flex-col justify-between transition-all duration-state-change hover:-translate-y-1 reveal-up">
+              <div class="relative aspect-[4/3] overflow-hidden bg-dark-burgundy">
+                <img src="../ahilya-saaj/assets/4.webp" alt="Antique Gold Choker with kundan and pearl fringe" loading="eager" class="w-full h-full object-cover transition-transform duration-image-zoom group-hover:scale-105">
+                <span class="absolute top-3 left-3 bg-dark-burgundy/85 border border-champagne-gold/50 text-champagne-gold px-2.5 py-0.5 rounded-full font-body text-label-sm" data-design-text-token="label-sm">Bestseller</span>
+                <button type="button" aria-label="Add Antique Gold Choker to wishlist" class="wishlist-btn absolute top-3 right-3 w-8 h-8 rounded-full bg-dark-burgundy/70 text-warm-ivory hover:text-primary-peach flex items-center justify-center transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-body-lg">favorite</span>
+                </button>
+              </div>
+              <div class="p-4 flex items-center justify-between gap-gutter-sm">
+                <div class="flex flex-col gap-0.5">
+                  <h3 class="font-body text-label-lg text-warm-ivory" data-design-text-token="label-lg">Antique Gold Choker</h3>
+                  <span class="font-body text-body-md text-primary-peach tabular-nums" data-design-text-token="body-md">₹3,499</span>
+                </div>
+                <button type="button" aria-label="Add Antique Gold Choker to bag" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="quick-add-btn w-9 h-9 rounded-full bg-soft-peach text-dark-text flex items-center justify-center shrink-0 transition-transform duration-state-change hover:scale-105 hover:bg-champagne-gold">
+                  <span class="material-symbols-outlined text-body-lg">shopping_bag</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- Product 4 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group bg-primary/40 border border-metallic-gold/25 hover:border-champagne-gold rounded-md overflow-hidden flex flex-col justify-between transition-all duration-state-change hover:-translate-y-1 reveal-up">
+              <div class="relative aspect-[4/3] overflow-hidden bg-dark-burgundy">
+                <img src="../ahilya-saaj/assets/6.webp" alt="Classic Designer Bangles in 1-gram gold filigree" loading="eager" class="w-full h-full object-cover transition-transform duration-image-zoom group-hover:scale-105">
+                <button type="button" aria-label="Add Classic Designer Bangles to wishlist" class="wishlist-btn absolute top-3 right-3 w-8 h-8 rounded-full bg-dark-burgundy/70 text-warm-ivory hover:text-primary-peach flex items-center justify-center transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-body-lg">favorite</span>
+                </button>
+              </div>
+              <div class="p-4 flex items-center justify-between gap-gutter-sm">
+                <div class="flex flex-col gap-0.5">
+                  <h3 class="font-body text-label-lg text-warm-ivory" data-design-text-token="label-lg">Classic Designer Bangles</h3>
+                  <span class="font-body text-body-md text-primary-peach tabular-nums" data-design-text-token="body-md">₹1,899</span>
+                </div>
+                <button type="button" aria-label="Add Classic Designer Bangles to bag" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="quick-add-btn w-9 h-9 rounded-full bg-soft-peach text-dark-text flex items-center justify-center shrink-0 transition-transform duration-state-change hover:scale-105 hover:bg-champagne-gold">
+                  <span class="material-symbols-outlined text-body-lg">shopping_bag</span>
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4B. INTERACTIVE ON-MODEL JEWELLERY SHOWCASE -->
+      <section id="wear-showcase" class="bg-warm-ivory py-section-y border-b border-outline-subtle">
+        <div class="max-w-7xl mx-auto px-page-x-mobile lg:px-page-x flex flex-col gap-gutter-xl">
+          <!-- Section Header -->
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md reveal-up">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-eyebrow text-eyebrow uppercase text-primary" data-design-text-token="eyebrow">
+                Virtual Lookbook
+              </span>
+              <h2 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">
+                See How It <em class="italic font-medium">Adorns You</em>
+              </h2>
+            </div>
+            <p class="font-body text-body-md text-muted-text max-w-md text-pretty" data-design-text-token="body-md">
+              Hover or click any piece—earrings, bangles, maang tikka, or necklace—to see how it drapes and shines when worn.
+            </p>
+          </div>
+
+          <!-- 2-Column Interactive Stage -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-stretch">
+            <!-- Left 2x2 Jewellery Selector Grid -->
+            <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-gutter-md sm:gap-gutter-lg">
+
+              <!-- Item 1: Earrings -->
+              <button type="button" data-showcase-item="earrings" data-title="Chandbali Jhumkas" data-category="Earrings" data-price="₹1,699" data-model-src="../ahilya-saaj/assets/hero.webp" data-model-alt="Indian model wearing 1-gram gold Chandbali Jhumka earrings" class="showcase-card is-selected group text-left bg-warm-ivory border border-champagne-gold rounded-md overflow-hidden flex flex-col gold-glow-hover reveal-up">
+                <div class="relative aspect-[4/3] w-full overflow-hidden bg-dark-burgundy">
+                  <img src="../ahilya-saaj/assets/2.webp" alt="Chandbali Jhumka earrings product view" loading="eager" class="w-full h-full object-cover transition-all duration-image-zoom group-hover:scale-105 group-hover:opacity-0">
+                  <img src="../ahilya-saaj/assets/hero.webp" alt="Chandbali Jhumka earrings worn on model" loading="eager" class="absolute inset-0 w-full h-full object-cover opacity-0 group-hover:opacity-100 transition-opacity duration-image-zoom">
+                  <span class="absolute top-2.5 right-2.5 bg-warm-ivory/90 text-dark-text px-2.5 py-0.5 rounded-full font-body text-label-sm opacity-0 group-hover:opacity-100 transition-opacity duration-state-change">As Worn</span>
+                </div>
+                <div class="p-4 flex items-center justify-between gap-2 w-full">
+                  <div>
+                    <span class="font-eyebrow text-label-sm uppercase text-primary block" data-design-text-token="label-sm">Earrings</span>
+                    <h3 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Chandbali Jhumkas</h3>
+                  </div>
+                  <span class="font-body text-body-md text-muted-text tabular-nums" data-design-text-token="body-md">₹1,699</span>
+                </div>
+              </button>
+
+              <!-- Item 2: Bangles -->
+              <button type="button" data-showcase-item="bangles" data-title="Royal Kundan Kada" data-category="Bangles" data-price="₹2,199" data-model-src="../ahilya-saaj/assets/8.webp" data-model-alt="Indian model wearing carved 1-gram gold Royal Kundan Kada bangles" class="showcase-card group text-left bg-warm-ivory border border-outline-subtle hover:border-champagne-gold rounded-md overflow-hidden flex flex-col gold-glow-hover reveal-up">
+                <div class="relative aspect-[4/3] w-full overflow-hidden bg-dark-burgundy">
+                  <img src="../ahilya-saaj/assets/6.webp" alt="Royal Kundan Kada bangles product view" loading="eager" class="w-full h-full object-cover transition-all duration-image-zoom group-hover:scale-105 group-hover:opacity-0">
+                  <img src="../ahilya-saaj/assets/8.webp" alt="Royal Kundan Kada bangles worn on model" loading="eager" class="absolute inset-0 w-full h-full object-cover opacity-0 group-hover:opacity-100 transition-opacity duration-image-zoom">
+                  <span class="absolute top-2.5 right-2.5 bg-warm-ivory/90 text-dark-text px-2.5 py-0.5 rounded-full font-body text-label-sm opacity-0 group-hover:opacity-100 transition-opacity duration-state-change">As Worn</span>
+                </div>
+                <div class="p-4 flex items-center justify-between gap-2 w-full">
+                  <div>
+                    <span class="font-eyebrow text-label-sm uppercase text-primary block" data-design-text-token="label-sm">Bangles</span>
+                    <h3 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Royal Kundan Kada</h3>
+                  </div>
+                  <span class="font-body text-body-md text-muted-text tabular-nums" data-design-text-token="body-md">₹2,199</span>
+                </div>
+              </button>
+
+              <!-- Item 3: Maang Tikka -->
+              <button type="button" data-showcase-item="maang-tikka" data-title="Peshwai Maang Tikka" data-category="Maang Tikka" data-price="₹1,399" data-model-src="../ahilya-saaj/assets/9.webp" data-model-alt="Indian model wearing ornate 1-gram gold Peshwai Maang Tikka" class="showcase-card group text-left bg-warm-ivory border border-outline-subtle hover:border-champagne-gold rounded-md overflow-hidden flex flex-col gold-glow-hover reveal-up">
+                <div class="relative aspect-[4/3] w-full overflow-hidden bg-dark-burgundy">
+                  <img src="../ahilya-saaj/assets/7.webp" alt="Peshwai Maang Tikka product view" loading="eager" class="w-full h-full object-cover transition-all duration-image-zoom group-hover:scale-105 group-hover:opacity-0">
+                  <img src="../ahilya-saaj/assets/9.webp" alt="Peshwai Maang Tikka worn on model" loading="eager" class="absolute inset-0 w-full h-full object-cover opacity-0 group-hover:opacity-100 transition-opacity duration-image-zoom">
+                  <span class="absolute top-2.5 right-2.5 bg-warm-ivory/90 text-dark-text px-2.5 py-0.5 rounded-full font-body text-label-sm opacity-0 group-hover:opacity-100 transition-opacity duration-state-change">As Worn</span>
+                </div>
+                <div class="p-4 flex items-center justify-between gap-2 w-full">
+                  <div>
+                    <span class="font-eyebrow text-label-sm uppercase text-primary block" data-design-text-token="label-sm">Maang Tikka</span>
+                    <h3 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Peshwai Maang Tikka</h3>
+                  </div>
+                  <span class="font-body text-body-md text-muted-text tabular-nums" data-design-text-token="body-md">₹1,399</span>
+                </div>
+              </button>
+
+              <!-- Item 4: Necklace -->
+              <button type="button" data-showcase-item="necklace" data-title="Heritage Rani Haar" data-category="Necklace" data-price="₹3,899" data-model-src="../ahilya-saaj/assets/4.webp" data-model-alt="Indian model wearing 1-gram gold Heritage Rani Haar necklace" class="showcase-card group text-left bg-warm-ivory border border-outline-subtle hover:border-champagne-gold rounded-md overflow-hidden flex flex-col gold-glow-hover reveal-up">
+                <div class="relative aspect-[4/3] w-full overflow-hidden bg-dark-burgundy">
+                  <img src="../ahilya-saaj/assets/1.webp" alt="Heritage Rani Haar necklace product view" loading="eager" class="w-full h-full object-cover transition-all duration-image-zoom group-hover:scale-105 group-hover:opacity-0">
+                  <img src="../ahilya-saaj/assets/4.webp" alt="Heritage Rani Haar necklace worn on model" loading="eager" class="absolute inset-0 w-full h-full object-cover opacity-0 group-hover:opacity-100 transition-opacity duration-image-zoom">
+                  <span class="absolute top-2.5 right-2.5 bg-warm-ivory/90 text-dark-text px-2.5 py-0.5 rounded-full font-body text-label-sm opacity-0 group-hover:opacity-100 transition-opacity duration-state-change">As Worn</span>
+                </div>
+                <div class="p-4 flex items-center justify-between gap-2 w-full">
+                  <div>
+                    <span class="font-eyebrow text-label-sm uppercase text-primary block" data-design-text-token="label-sm">Necklace</span>
+                    <h3 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Heritage Rani Haar</h3>
+                  </div>
+                  <span class="font-body text-body-md text-muted-text tabular-nums" data-design-text-token="body-md">₹3,899</span>
+                </div>
+              </button>
+
+            </div>
+
+            <!-- Right Live Model Preview Stage -->
+            <div class="lg:col-span-5 flex flex-col justify-between bg-dark-burgundy rounded-md overflow-hidden border border-metallic-gold/40 shadow-xl reveal-up">
+              <div class="relative flex-1 min-h-[380px] overflow-hidden">
+                <img id="showcase-model-img" src="../ahilya-saaj/assets/hero.webp" alt="Indian model wearing 1-gram gold Chandbali Jhumka earrings" loading="eager" class="w-full h-full object-cover transition-all duration-image-zoom">
+                <div class="absolute inset-0 bg-gradient-to-t from-dark-burgundy via-transparent to-transparent"></div>
+                <span class="absolute top-4 left-4 inline-flex items-center gap-1.5 bg-dark-burgundy/85 border border-champagne-gold/60 text-champagne-gold px-3 py-1 rounded-full font-body text-label-sm" data-design-text-token="label-sm">
+                  <span class="material-symbols-outlined text-body-sm" aria-hidden="true">visibility</span>
+                  Worn on Model
+                </span>
+              </div>
+              <div class="p-6 flex items-center justify-between gap-gutter-md bg-dark-burgundy text-warm-ivory border-t border-metallic-gold/25">
+                <div class="flex flex-col gap-0.5">
+                  <span id="showcase-model-category" class="font-eyebrow text-label-sm uppercase text-primary-peach" data-design-text-token="label-sm">Earrings</span>
+                  <h3 id="showcase-model-title" class="font-headline text-headline-sm text-warm-ivory" data-design-text-token="headline-sm">Chandbali Jhumkas</h3>
+                  <span id="showcase-model-price" class="font-body text-body-md text-soft-peach tabular-nums" data-design-text-token="body-md">₹1,699</span>
+                </div>
+                <a href="#bestsellers" class="shimmer-btn inline-flex items-center gap-2 bg-primary-peach text-on-secondary px-5 py-2.5 rounded font-body text-label-lg hover:bg-champagne-gold transition-colors duration-state-change shrink-0">
+                  <span data-design-text-token="label-lg">Shop Piece →</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. CRAFTSMANSHIP AND BRAND STORY SECTION -->
+      <section id="craftsmanship" class="bg-soft-peach py-section-y">
+        <div class="max-w-7xl mx-auto px-page-x-mobile lg:px-page-x grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <!-- Left Editorial Craft Photo -->
+          <div class="lg:col-span-5 overflow-hidden rounded-md reveal-left">
+            <img src="../ahilya-saaj/assets/9.webp" alt="Intricate gold filigree floral and pearl metalwork craftsmanship" loading="eager" class="w-full h-72 object-cover rounded-md transition-transform duration-image-zoom hover:scale-105">
+          </div>
+
+          <!-- Center Editorial Copy -->
+          <div class="lg:col-span-4 flex flex-col items-start gap-gutter-md reveal-up">
+            <span class="font-eyebrow text-eyebrow uppercase text-muted-text" data-design-text-token="eyebrow">
+              The Craftsmanship
+            </span>
+            <h2 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">
+              Crafted with Elegance
+            </h2>
+            <p class="font-body text-body-md text-muted-text text-pretty" data-design-text-token="body-md">
+              Every piece at Ahilya Saaj reflects intricate detailing, traditional inspiration, and timeless beauty, bringing the elegance of gold-finish jewellery to every occasion.
+            </p>
+            <div class="pt-1">
+              <a href="#craftsmanship" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="shimmer-btn inline-flex items-center gap-gutter-sm bg-primary text-on-primary px-6 py-2.5 rounded font-body text-label-lg transition-colors duration-state-change hover:bg-dark-burgundy">
+                <span data-design-text-token="label-lg">Our Story →</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Three Vertically Aligned Benefits -->
+          <div class="lg:col-span-3 flex flex-col gap-gutter-lg lg:border-l lg:border-metallic-gold/30 lg:pl-gutter-xl reveal-up">
+            <div class="flex items-center gap-gutter-md">
+              <span class="material-symbols-outlined text-primary text-headline-md shrink-0" aria-hidden="true">diamond</span>
+              <span class="font-body text-body-md text-on-surface font-medium" data-design-text-token="body-md">Intricate Detailing</span>
+            </div>
+            <div class="flex items-center gap-gutter-md">
+              <span class="material-symbols-outlined text-primary text-headline-md shrink-0" aria-hidden="true">workspace_premium</span>
+              <span class="font-body text-body-md text-on-surface font-medium" data-design-text-token="body-md">Premium Finish</span>
+            </div>
+            <div class="flex items-center gap-gutter-md">
+              <span class="material-symbols-outlined text-primary text-headline-md shrink-0" aria-hidden="true">all_inclusive</span>
+              <span class="font-body text-body-md text-on-surface font-medium" data-design-text-token="body-md">Timeless Designs</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. JEWELLERY STYLING GUIDE SECTION -->
+      <section id="styling-guide" class="relative bg-primary py-section-y text-on-surface-royal overflow-hidden">
+        <div class="max-w-7xl mx-auto px-page-x-mobile lg:px-page-x grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <!-- Left Copy -->
+          <div class="lg:col-span-4 flex flex-col items-start gap-gutter-md reveal-up">
+            <span class="font-eyebrow text-eyebrow uppercase text-soft-peach" data-design-text-token="eyebrow">
+              Styling Guide
+            </span>
+            <h2 class="font-headline text-headline-lg text-warm-ivory leading-tight" data-design-text-token="headline-lg">
+              One Jewellery,<br>Many Looks
+            </h2>
+            <p class="font-body text-body-md text-soft-peach/90 text-pretty max-w-xs" data-design-text-token="body-md">
+              Discover beautiful ways to style your favourite jewellery for weddings, celebrations, and everyday elegance.
+            </p>
+            <div class="pt-2">
+              <button type="button" id="styling-tips-btn" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="shimmer-btn inline-flex items-center gap-gutter-sm bg-primary-peach text-on-secondary px-6 py-3 rounded font-body text-label-lg transition-colors duration-state-change hover:bg-champagne-gold">
+                <span data-design-text-token="label-lg">Get Styling Tips →</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Right Overlapping Tilted Photo Collage -->
+          <div class="lg:col-span-8 grid grid-cols-3 gap-2.5 sm:gap-gutter-md items-center py-4 px-1">
+            <figure class="bg-warm-ivory p-2.5 rounded-sm shadow-xl transform -rotate-3 hover:rotate-0 hover:-translate-y-2 hover:z-20 transition-all duration-image-zoom reveal-up">
+              <div class="overflow-hidden aspect-[3/4]">
+                <img src="../ahilya-saaj/assets/1.webp" alt="Festive pearl and kundan necklace styling inspiration" loading="eager" class="w-full h-full object-cover transition-transform duration-image-zoom hover:scale-105">
+              </div>
+            </figure>
+
+            <figure class="bg-warm-ivory p-2.5 rounded-sm shadow-xl transform rotate-2 translate-y-2 hover:rotate-0 hover:-translate-y-2 hover:z-20 transition-all duration-image-zoom reveal-up">
+              <div class="overflow-hidden aspect-[3/4]">
+                <img src="../ahilya-saaj/assets/hero.webp" alt="Bridal royal silk saree styled with heritage choker and jhumkas" loading="eager" class="w-full h-full object-cover transition-transform duration-image-zoom hover:scale-105">
+              </div>
+            </figure>
+
+            <figure class="bg-warm-ivory p-2.5 rounded-sm shadow-xl transform rotate-3 -translate-x-2 hover:rotate-0 hover:-translate-y-2 hover:z-20 transition-all duration-image-zoom reveal-up">
+              <div class="overflow-hidden aspect-[3/4]">
+                <img src="../ahilya-saaj/assets/4.webp" alt="Ivory tissue saree styled with kundan emerald choker" loading="eager" class="w-full h-full object-cover transition-transform duration-image-zoom hover:scale-105">
+              </div>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. CUSTOMER TESTIMONIALS SECTION -->
+      <section id="testimonials" class="relative bg-warm-ivory py-section-y overflow-hidden">
+        <!-- Subtle Floral Decorations Left & Right -->
+        <svg aria-hidden="true" class="hidden lg:block absolute left-0 top-1/2 -translate-y-1/2 w-28 h-48 text-primary-peach/35 pointer-events-none" viewBox="0 0 100 180" fill="currentColor">
+          <path d="M0,140 C35,125 55,95 45,60 C70,75 80,115 55,150 Z"></path>
+          <path d="M0,90 C25,80 35,55 25,30 C45,45 50,75 30,100 Z" opacity="0.6"></path>
+        </svg>
+        <svg aria-hidden="true" class="hidden lg:block absolute right-0 top-1/2 -translate-y-1/2 w-28 h-48 text-primary-peach/35 pointer-events-none scale-x-[-1]" viewBox="0 0 100 180" fill="currentColor">
+          <path d="M0,140 C35,125 55,95 45,60 C70,75 80,115 55,150 Z"></path>
+          <path d="M0,90 C25,80 35,55 25,30 C45,45 50,75 30,100 Z" opacity="0.6"></path>
+        </svg>
+
+        <div class="relative z-10 max-w-6xl mx-auto px-page-x-mobile lg:px-page-x flex flex-col items-center gap-gutter-xl">
+          <h2 class="font-eyebrow text-eyebrow uppercase text-on-surface tracking-widest text-center reveal-up" data-design-text-token="eyebrow">
+            Loved by Our Clients
+          </h2>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg w-full items-stretch">
+            <!-- Testimonial 1 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="gold-glow-hover hover:-translate-y-1 bg-warm-ivory border border-outline-subtle rounded p-6 flex flex-col items-center justify-between text-center gap-gutter-md hover:border-metallic-gold transition-all duration-state-change reveal-up">
+              <div class="flex items-center gap-1 text-champagne-gold" aria-label="5 out of 5 stars">
+                <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              </div>
+              <p class="font-body text-body-sm text-on-surface italic text-pretty" data-design-text-token="body-sm">
+                “The detailing is absolutely stunning. My 1-gram gold choker felt so regal at my sister’s wedding!”
+              </p>
+              <div class="flex items-center gap-gutter-sm pt-1">
+                <span class="w-9 h-9 rounded-full bg-dark-burgundy text-champagne-gold border border-metallic-gold/60 font-headline text-label-lg flex items-center justify-center shrink-0">AD</span>
+                <div class="text-left">
+                  <p class="font-body text-label-lg text-on-surface leading-tight" data-design-text-token="label-lg">Ananya D.</p>
+                  <p class="font-body text-body-sm text-muted-text leading-tight" data-design-text-token="body-sm">Pune</p>
+                </div>
+              </div>
+            </article>
+
+            <!-- Testimonial 2 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="gold-glow-hover hover:-translate-y-1 bg-warm-ivory border border-outline-subtle rounded p-6 flex flex-col items-center justify-between text-center gap-gutter-md hover:border-metallic-gold transition-all duration-state-change reveal-up">
+              <div class="flex items-center gap-1 text-champagne-gold" aria-label="5 out of 5 stars">
+                <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              </div>
+              <p class="font-body text-body-sm text-on-surface italic text-pretty" data-design-text-token="body-sm">
+                “Ahilya Saaj never disappoints. The finish, weight, and velvet box packaging feel truly luxurious.”
+              </p>
+              <div class="flex items-center gap-gutter-sm pt-1">
+                <span class="w-9 h-9 rounded-full bg-primary text-warm-ivory border border-metallic-gold/60 font-headline text-label-lg flex items-center justify-center shrink-0">MK</span>
+                <div class="text-left">
+                  <p class="font-body text-label-lg text-on-surface leading-tight" data-design-text-token="label-lg">Meera K.</p>
+                  <p class="font-body text-body-sm text-muted-text leading-tight" data-design-text-token="body-sm">Mumbai</p>
+                </div>
+              </div>
+            </article>
+
+            <!-- Testimonial 3 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="gold-glow-hover hover:-translate-y-1 bg-warm-ivory border border-outline-subtle rounded p-6 flex flex-col items-center justify-between text-center gap-gutter-md hover:border-metallic-gold transition-all duration-state-change reveal-up">
+              <div class="flex items-center gap-1 text-champagne-gold" aria-label="5 out of 5 stars">
+                <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              </div>
+              <p class="font-body text-body-sm text-on-surface italic text-pretty" data-design-text-token="body-sm">
+                “A perfect blend of Maharashtrian tradition and modern grace. Everyone thought it was real gold!”
+              </p>
+              <div class="flex items-center gap-gutter-sm pt-1">
+                <span class="w-9 h-9 rounded-full bg-soft-peach text-dark-burgundy border border-metallic-gold/60 font-headline text-label-lg flex items-center justify-center shrink-0">PJ</span>
+                <div class="text-left">
+                  <p class="font-body text-label-lg text-on-surface leading-tight" data-design-text-token="label-lg">Priya J.</p>
+                  <p class="font-body text-body-sm text-muted-text leading-tight" data-design-text-token="body-sm">Nashik</p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 8. FOOTER SECTION (5 COLUMNS) -->
+    <footer class="bg-dark-burgundy text-warm-ivory pt-14 pb-10 border-t border-metallic-gold/25">
+      <div class="max-w-7xl mx-auto px-page-x-mobile lg:px-page-x grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-gutter-xl">
+        <!-- Column 1: Brand Identity -->
+        <div class="lg:col-span-3 flex flex-col gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <span aria-hidden="true" class="w-10 h-10 rounded-full bg-warm-ivory flex items-center justify-center border border-champagne-gold/80 shrink-0">
+              <svg viewBox="0 0 40 40" class="w-7 h-7" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="20" cy="20" r="17" fill="none" stroke="#C49A52" stroke-width="1.2"/>
+                <text x="20" y="25" text-anchor="middle" fill="#781F25" font-family="Georgia,serif" font-size="14" font-weight="bold" letter-spacing="1">AS</text>
+              </svg>
+            </span>
+            <div class="flex flex-col items-start">
+              <span class="font-headline text-headline-sm tracking-widest text-champagne-gold uppercase">Ahilya Saaj</span>
+              <span class="font-body text-body-sm text-primary-peach">साज तुमच्या सौंदर्याचा</span>
+            </div>
+          </div>
+          <p class="font-body text-body-sm text-warm-ivory/80 max-w-xs" data-design-text-token="body-sm">
+            Exquisite 1-gram gold, bridal, and traditional imitation jewellery crafted for timeless Indian elegance.
+          </p>
+          <div class="flex items-center gap-gutter-md pt-2 text-soft-peach">
+            <a href="#instagram" aria-label="Instagram" class="hover:text-champagne-gold transition-transform duration-state-change hover:-translate-y-0.5 text-body-sm">Instagram</a>
+            <a href="#facebook" aria-label="Facebook" class="hover:text-champagne-gold transition-transform duration-state-change hover:-translate-y-0.5 text-body-sm">Facebook</a>
+            <a href="#pinterest" aria-label="Pinterest" class="hover:text-champagne-gold transition-transform duration-state-change hover:-translate-y-0.5 text-body-sm">Pinterest</a>
+            <a href="#whatsapp" aria-label="WhatsApp" class="hover:text-champagne-gold transition-transform duration-state-change hover:-translate-y-0.5 text-body-sm">WhatsApp</a>
+          </div>
+        </div>
+
+        <!-- Column 2: Shop -->
+        <div class="lg:col-span-2 flex flex-col gap-gutter-sm">
+          <h3 class="font-headline text-title-md text-champagne-gold" data-design-text-token="title-md">Shop</h3>
+          <ul class="flex flex-col gap-1.5 font-body text-body-sm text-warm-ivory/85">
+            <li><a href="#bestsellers" class="hover:text-primary-peach transition-colors duration-state-change">Rings</a></li>
+            <li><a href="#bestsellers" class="hover:text-primary-peach transition-colors duration-state-change">Earrings</a></li>
+            <li><a href="#bestsellers" class="hover:text-primary-peach transition-colors duration-state-change">Necklaces</a></li>
+            <li><a href="#bestsellers" class="hover:text-primary-peach transition-colors duration-state-change">Bangles</a></li>
+            <li><a href="#heritage-edit" class="hover:text-primary-peach transition-colors duration-state-change">Bridal Jewellery</a></li>
+            <li><a href="#heritage-edit" class="hover:text-primary-peach transition-colors duration-state-change">New Arrivals</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Customer Support -->
+        <div class="lg:col-span-2 flex flex-col gap-gutter-sm">
+          <h3 class="font-headline text-title-md text-champagne-gold" data-design-text-token="title-md">Customer Support</h3>
+          <ul class="flex flex-col gap-1.5 font-body text-body-sm text-warm-ivory/85">
+            <li><a href="#faq" class="hover:text-primary-peach transition-colors duration-state-change">FAQs</a></li>
+            <li><a href="#shipping" class="hover:text-primary-peach transition-colors duration-state-change">Shipping &amp; Delivery</a></li>
+            <li><a href="#returns" class="hover:text-primary-peach transition-colors duration-state-change">Returns &amp; Exchanges</a></li>
+            <li><a href="#care" class="hover:text-primary-peach transition-colors duration-state-change">Jewellery Care</a></li>
+            <li><a href="#contact" class="hover:text-primary-peach transition-colors duration-state-change">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 4: About -->
+        <div class="lg:col-span-2 flex flex-col gap-gutter-sm">
+          <h3 class="font-headline text-title-md text-champagne-gold" data-design-text-token="title-md">About</h3>
+          <ul class="flex flex-col gap-1.5 font-body text-body-sm text-warm-ivory/85">
+            <li><a href="#craftsmanship" class="hover:text-primary-peach transition-colors duration-state-change">Our Story</a></li>
+            <li><a href="#heritage-edit" class="hover:text-primary-peach transition-colors duration-state-change">Our Collections</a></li>
+            <li><a href="#styling-guide" class="hover:text-primary-peach transition-colors duration-state-change">Journal</a></li>
+            <li><a href="#store" class="hover:text-primary-peach transition-colors duration-state-change">Store Location</a></li>
+            <li><a href="#privacy" class="hover:text-primary-peach transition-colors duration-state-change">Privacy Policy</a></li>
+            <li><a href="#terms" class="hover:text-primary-peach transition-colors duration-state-change">Terms &amp; Conditions</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 5: Join Our Circle -->
+        <div class="lg:col-span-3 flex flex-col gap-gutter-sm">
+          <h3 class="font-headline text-title-md text-champagne-gold" data-design-text-token="title-md">Join Our Circle</h3>
+          <p class="font-body text-body-sm text-warm-ivory/80" data-design-text-token="body-sm">
+            Be the first to discover new collections, exclusive offers, and styling inspiration.
+          </p>
+          <form id="newsletter-form" class="flex items-stretch mt-1 border border-metallic-gold/40 rounded-sm overflow-hidden focus-within:border-champagne-gold transition-colors duration-state-change">
+            <label for="newsletter-email" class="sr-only">Email address</label>
+            <input id="newsletter-email" type="email" required placeholder="Enter your email" class="w-full bg-dark-burgundy/60 border-0 text-warm-ivory placeholder:text-soft-peach/60 text-body-sm px-3 py-2.5 focus:ring-0">
+            <button type="submit" aria-label="Subscribe to newsletter" class="bg-primary-peach text-dark-text px-4 flex items-center justify-center hover:bg-champagne-gold transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-body-lg">arrow_forward</span>
+            </button>
+          </form>
+          <p id="newsletter-status" class="font-body text-body-sm text-champagne-gold hidden"></p>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-page-x-mobile lg:px-page-x mt-10 pt-6 border-t border-metallic-gold/15 flex flex-col sm:flex-row items-center justify-between gap-gutter-sm text-body-sm text-soft-peach/70">
+        <span>© 2026 Ahilya Saaj — Fashion &amp; Imitation Jewellery. All rights reserved.</span>
+        <span>साज तुमच्या सौंदर्याचा</span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Interactive Editorial Modal & Bag Drawer -->
+  <div id="editorial-modal" hidden class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-dark-burgundy/75 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="editorial-modal-title">
+    <div class="w-full max-w-lg max-h-[88vh] bg-warm-ivory border border-metallic-gold/50 rounded-xl shadow-2xl flex flex-col overflow-hidden text-dark-text">
+      <div class="px-5 py-4 bg-dark-burgundy text-warm-ivory flex items-center justify-between border-b border-metallic-gold/30">
+        <h3 id="editorial-modal-title" class="font-headline text-headline-sm text-champagne-gold">Ahilya Saaj</h3>
+        <button type="button" id="editorial-modal-close" aria-label="Close" class="p-1 text-soft-peach hover:text-warm-ivory">
+          <span class="material-symbols-outlined">close</span>
+        </button>
+      </div>
+      <div id="editorial-modal-body" class="p-5 overflow-y-auto space-y-4"></div>
+    </div>
+  </div>
+
+  <!-- Editorial Toast -->
+  <div id="editorial-toast" hidden class="fixed bottom-16 right-4 z-50 px-4 py-2.5 rounded-lg bg-dark-burgundy text-warm-ivory border border-champagne-gold/60 shadow-xl flex items-center gap-2 font-body text-body-sm">
+    <span class="material-symbols-outlined text-champagne-gold text-body-lg">check_circle</span>
+    <span id="editorial-toast-text">Added to bag</span>
+  </div>
+
+  <!-- Standalone Back to Template Pages Pill (hidden when framed inside templates.html) -->
+  <a id="template-return-pill" href="../../templates.html" hidden class="fixed right-4 bottom-4 z-40 inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-dark-burgundy/95 text-warm-ivory border border-champagne-gold font-body text-[12px] shadow-lg backdrop-blur hover:bg-primary transition-colors">
+    ← Template Pages
+  </a>
+
+  <!-- GSAP & ScrollTrigger -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script>
+    (function () {
+      if (window.self === window.top) {
+        const pill = document.getElementById('template-return-pill');
+        if (pill) pill.hidden = false;
+      }
+
+      const header = document.getElementById('site-header');
+      const navLinks = header ? header.querySelectorAll('nav a, nav button, header .flex.items-center button') : [];
+
+      function updateHeader() {
+        if (!header) return;
+        if (window.scrollY > 40) {
+          header.classList.add('bg-warm-ivory', 'shadow-md');
+          header.classList.remove('bg-transparent');
+          navLinks.forEach((el) => {
+            el.classList.remove('text-warm-ivory');
+            el.classList.add('text-dark-text');
+          });
+        } else {
+          header.classList.remove('bg-warm-ivory', 'shadow-md');
+          navLinks.forEach((el) => {
+            el.classList.add('text-warm-ivory');
+            el.classList.remove('text-dark-text');
+          });
+        }
+      }
+      window.addEventListener('scroll', updateHeader, { passive: true });
+      updateHeader();
+
+      // Hero 4-Slide Banner Carousel
+      const slides = document.querySelectorAll('.hero-slide');
+      const dots = document.querySelectorAll('.hero-dot');
+      const prevBtn = document.getElementById('hero-prev');
+      const nextBtn = document.getElementById('hero-next');
+      const heroEl = document.getElementById('hero');
+      let currentSlide = 0;
+      let slideTimer = null;
+
+      function goToSlide(index) {
+        if (!slides.length) return;
+        currentSlide = (index + slides.length) % slides.length;
+        slides.forEach((s, i) => s.classList.toggle('hidden', i !== currentSlide));
+        dots.forEach((d, i) => {
+          d.classList.toggle('w-6', i === currentSlide);
+          d.classList.toggle('bg-champagne-gold', i === currentSlide);
+          d.classList.toggle('w-2', i !== currentSlide);
+          d.classList.toggle('bg-warm-ivory/40', i !== currentSlide);
+        });
+      }
+
+      if (prevBtn) prevBtn.addEventListener('click', () => goToSlide(currentSlide - 1));
+      if (nextBtn) nextBtn.addEventListener('click', () => goToSlide(currentSlide + 1));
+      dots.forEach((dot) => {
+        dot.addEventListener('click', () => goToSlide(Number(dot.getAttribute('data-slide-to') || 0)));
+      });
+
+      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (!reduceMotion && slides.length > 1) {
+        slideTimer = setInterval(() => goToSlide(currentSlide + 1), 5500);
+        if (heroEl) {
+          heroEl.addEventListener('mouseenter', () => clearInterval(slideTimer));
+          heroEl.addEventListener('mouseleave', () => {
+            clearInterval(slideTimer);
+            slideTimer = setInterval(() => goToSlide(currentSlide + 1), 5500);
+          });
+        }
+      }
+
+      // Interactive Modal & State Helpers
+      const modal = document.getElementById('editorial-modal');
+      const modalTitle = document.getElementById('editorial-modal-title');
+      const modalBody = document.getElementById('editorial-modal-body');
+      const modalClose = document.getElementById('editorial-modal-close');
+      const toastEl = document.getElementById('editorial-toast');
+      const toastText = document.getElementById('editorial-toast-text');
+      const bagCountEl = document.getElementById('bag-count');
+      const wishCountEl = document.getElementById('wishlist-count');
+
+      const CATALOG_ITEMS = [
+        { name: 'Royal Heritage Ring', price: 1499, category: 'Rings' },
+        { name: 'Traditional Pearl Earrings', price: 1299, category: 'Earrings' },
+        { name: 'Antique Gold Choker', price: 3499, category: 'Necklaces' },
+        { name: 'Classic Designer Bangles', price: 1899, category: 'Bangles' },
+        { name: 'Chandbali Jhumkas', price: 1699, category: 'Earrings' },
+        { name: 'Royal Kundan Kada', price: 2199, category: 'Bangles' },
+        { name: 'Peshwai Maang Tikka', price: 1399, category: 'Maang Tikka' },
+        { name: 'Heritage Rani Haar', price: 3899, category: 'Necklaces' }
+      ];
+
+      let bagItems = [{ name: 'Antique Gold Choker', price: 3499, qty: 1 }];
+      let wishlistNames = [];
+
+      function showToast(msg) {
+        if (!toastEl || !toastText) return;
+        toastText.textContent = msg;
+        toastEl.hidden = false;
+        clearTimeout(window._edToastTimer);
+        window._edToastTimer = setTimeout(() => { toastEl.hidden = true; }, 2600);
+      }
+
+      function syncCounters() {
+        const totalQty = bagItems.reduce((sum, x) => sum + x.qty, 0);
+        if (bagCountEl) bagCountEl.textContent = String(totalQty);
+        if (wishCountEl) {
+          wishCountEl.textContent = String(wishlistNames.length);
+          wishCountEl.classList.toggle('hidden', wishlistNames.length === 0);
+        }
+      }
+
+      function openModal(title, html) {
+        modalTitle.textContent = title;
+        modalBody.innerHTML = html;
+        modal.hidden = false;
+      }
+
+      function closeModal() {
+        modal.hidden = true;
+      }
+
+      if (modalClose) modalClose.addEventListener('click', closeModal);
+      if (modal) modal.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
+      document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && modal && !modal.hidden) closeModal(); });
+
+      function addItemToBag(name, price) {
+        const existing = bagItems.find(x => x.name === name);
+        if (existing) existing.qty += 1;
+        else bagItems.push({ name, price: Number(price) || 1499, qty: 1 });
+        syncCounters();
+        showToast(name + ' added to bag');
+      }
+
+      function renderBagModal() {
+        const subtotal = bagItems.reduce((s, x) => s + x.price * x.qty, 0);
+        const rows = bagItems.length
+          ? bagItems.map((item, idx) => `
+              <div class="flex items-center justify-between gap-3 py-3 border-b border-outline-subtle">
+                <div>
+                  <p class="font-headline text-title-md text-dark-text">${item.name}</p>
+                  <p class="font-body text-body-sm text-muted-text">₹${(item.price * item.qty).toLocaleString('en-IN')}</p>
+                </div>
+                <div class="flex items-center gap-2">
+                  <button type="button" data-qty-idx="${idx}" data-qty-delta="-1" class="w-7 h-7 rounded border border-outline-subtle hover:border-primary">−</button>
+                  <span class="font-body text-body-md w-5 text-center">${item.qty}</span>
+                  <button type="button" data-qty-idx="${idx}" data-qty-delta="1" class="w-7 h-7 rounded border border-outline-subtle hover:border-primary">+</button>
+                </div>
+              </div>
+            `).join('')
+          : '<p class="text-body-md text-muted-text py-4">Your royal jewel bag is currently empty.</p>';
+
+        openModal('Shopping Bag (' + bagItems.reduce((s, x) => s + x.qty, 0) + ')', `
+          <div>${rows}</div>
+          <div class="pt-3 flex items-center justify-between font-headline text-title-md">
+            <span>Subtotal</span>
+            <span class="text-primary">₹${subtotal.toLocaleString('en-IN')}</span>
+          </div>
+          <p class="font-body text-body-sm text-muted-text">Complimentary velvet box packaging &amp; insured pan-India shipping.</p>
+          ${bagItems.length ? '<button type="button" id="editorial-checkout-btn" class="w-full py-3 rounded bg-primary text-on-primary font-body text-label-lg hover:bg-dark-burgundy transition-colors">Proceed to Demo Checkout</button>' : ''}
+        `);
+
+        modalBody.querySelectorAll('[data-qty-idx]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const idx = Number(btn.getAttribute('data-qty-idx'));
+            const delta = Number(btn.getAttribute('data-qty-delta'));
+            bagItems[idx].qty += delta;
+            if (bagItems[idx].qty <= 0) bagItems.splice(idx, 1);
+            syncCounters();
+            renderBagModal();
+          });
+        });
+
+        const chk = document.getElementById('editorial-checkout-btn');
+        if (chk) {
+          chk.addEventListener('click', () => {
+            bagItems = [];
+            syncCounters();
+            closeModal();
+            showToast('Demo order placed! Order #AS-' + Math.floor(1000 + Math.random() * 9000));
+          });
+        }
+      }
+
+      // Interactive On-Model Jewellery Showcase (hover + click)
+      const showcaseCards = document.querySelectorAll('.showcase-card');
+      const modelImg = document.getElementById('showcase-model-img');
+      const modelCat = document.getElementById('showcase-model-category');
+      const modelTitle = document.getElementById('showcase-model-title');
+      const modelPrice = document.getElementById('showcase-model-price');
+
+      function activateShowcaseCard(card) {
+        if (!card) return;
+        showcaseCards.forEach((c) => {
+          c.classList.remove('is-selected', 'border-champagne-gold');
+          c.classList.add('border-outline-subtle');
+        });
+        card.classList.add('is-selected', 'border-champagne-gold');
+        card.classList.remove('border-outline-subtle');
+
+        const nextSrc = card.getAttribute('data-model-src');
+        const nextAlt = card.getAttribute('data-model-alt');
+        const nextTitle = card.getAttribute('data-title');
+        const nextCat = card.getAttribute('data-category');
+        const nextPrice = card.getAttribute('data-price');
+
+        if (modelImg && nextSrc && modelImg.getAttribute('src') !== nextSrc) {
+          modelImg.classList.add('opacity-75', 'scale-105');
+          setTimeout(() => {
+            modelImg.setAttribute('src', nextSrc);
+            if (nextAlt) modelImg.setAttribute('alt', nextAlt);
+            modelImg.classList.remove('opacity-75', 'scale-105');
+          }, 140);
+        }
+        if (modelCat && nextCat) modelCat.textContent = nextCat;
+        if (modelTitle && nextTitle) modelTitle.textContent = nextTitle;
+        if (modelPrice && nextPrice) modelPrice.textContent = nextPrice;
+      }
+
+      showcaseCards.forEach((card) => {
+        card.addEventListener('mouseenter', () => activateShowcaseCard(card));
+        card.addEventListener('click', () => activateShowcaseCard(card));
+      });
+
+      // Interactive Wishlist & Quick-Add Bag
+      document.querySelectorAll('.quick-add-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const card = btn.closest('article');
+          const name = card?.querySelector('h3')?.textContent.trim() || 'Ahilya Jewellery';
+          const priceStr = card?.querySelector('span.tabular-nums')?.textContent.replace(/[^\d]/g, '') || '1499';
+          addItemToBag(name, Number(priceStr));
+          btn.classList.add('scale-110');
+          setTimeout(() => btn.classList.remove('scale-110'), 250);
+        });
+      });
+
+      document.querySelectorAll('.wishlist-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const card = btn.closest('article');
+          const name = card?.querySelector('h3')?.textContent.trim() || 'Ahilya Piece';
+          const icon = btn.querySelector('.material-symbols-outlined');
+          const active = btn.classList.toggle('is-wishlisted');
+          if (icon) icon.style.fontVariationSettings = active ? "'FILL' 1" : "'FILL' 0";
+          btn.classList.toggle('text-champagne-gold', active);
+          if (active) {
+            if (!wishlistNames.includes(name)) wishlistNames.push(name);
+            showToast(name + ' saved to wishlist');
+          } else {
+            wishlistNames = wishlistNames.filter(n => n !== name);
+            showToast(name + ' removed from wishlist');
+          }
+          syncCounters();
+        });
+      });
+
+      // Header Actions (Bag, Search, Wishlist, Account, Mobile Menu)
+      document.getElementById('header-bag-btn')?.addEventListener('click', renderBagModal);
+
+      document.getElementById('header-search-btn')?.addEventListener('click', () => {
+        const renderSearchList = (q = '') => {
+          const matches = CATALOG_ITEMS.filter(p => !q || p.name.toLowerCase().includes(q.toLowerCase()) || p.category.toLowerCase().includes(q.toLowerCase()));
+          const box = document.getElementById('ed-search-results');
+          if (!box) return;
+          box.innerHTML = matches.map(p => `
+            <div class="flex items-center justify-between gap-3 py-2.5 border-b border-outline-subtle">
+              <div><p class="font-headline text-title-md">${p.name}</p><span class="text-body-sm text-muted-text">${p.category} · ₹${p.price.toLocaleString('en-IN')}</span></div>
+              <button type="button" data-search-add="${p.name}" data-search-price="${p.price}" class="px-3 py-1.5 rounded bg-primary text-on-primary text-label-sm">Add to Bag</button>
+            </div>
+          `).join('') || '<p class="text-body-sm text-muted-text py-3">No matching jewellery found.</p>';
+          box.querySelectorAll('[data-search-add]').forEach(b => {
+            b.addEventListener('click', () => addItemToBag(b.getAttribute('data-search-add'), b.getAttribute('data-search-price')));
+          });
+        };
+        openModal('Search Ahilya Saaj', `
+          <input id="ed-search-in" type="text" placeholder="Search rings, jhumkas, chokers, rani haar…" class="w-full px-3.5 py-2.5 rounded border border-outline-subtle bg-white text-dark-text focus:border-primary focus:ring-1 focus:ring-primary"/>
+          <div id="ed-search-results" class="max-h-64 overflow-y-auto"></div>
+        `);
+        renderSearchList();
+        const sIn = document.getElementById('ed-search-in');
+        sIn?.focus();
+        sIn?.addEventListener('input', () => renderSearchList(sIn.value));
+      });
+
+      document.getElementById('header-wishlist-btn')?.addEventListener('click', () => {
+        const html = wishlistNames.length
+          ? wishlistNames.map(n => {
+              const found = CATALOG_ITEMS.find(c => c.name === n) || { name: n, price: 1499 };
+              return `<div class="flex items-center justify-between py-2.5 border-b border-outline-subtle"><span class="font-headline text-title-md">${found.name}</span><button type="button" data-wadd="${found.name}" data-wprice="${found.price}" class="px-3 py-1.5 rounded bg-primary text-on-primary text-label-sm">Move to Bag</button></div>`;
+            }).join('')
+          : '<p class="text-body-md text-muted-text">Tap the heart icon on any bestseller card to save pieces to your wishlist.</p>';
+        openModal('Saved Wishlist (' + wishlistNames.length + ')', html);
+        modalBody.querySelectorAll('[data-wadd]').forEach(b => {
+          b.addEventListener('click', () => addItemToBag(b.getAttribute('data-wadd'), b.getAttribute('data-wprice')));
+        });
+      });
+
+      document.getElementById('header-account-btn')?.addEventListener('click', () => {
+        openModal('Patron Concierge Account', `
+          <p class="text-body-md text-muted-text">Sign in via mobile number to track bridal trousseau orders and saved wishlist pieces.</p>
+          <input type="tel" value="+91 98201 44510" class="w-full px-3 py-2 rounded border border-outline-subtle bg-white"/>
+          <button type="button" id="ed-otp-btn" class="w-full py-2.5 rounded bg-primary text-on-primary font-body text-label-lg">Send WhatsApp OTP</button>
+        `);
+        document.getElementById('ed-otp-btn')?.addEventListener('click', () => {
+          closeModal();
+          showToast('OTP sent to +91 98201 44510');
+        });
+      });
+
+      document.getElementById('header-menu-btn')?.addEventListener('click', () => {
+        openModal('Explore Ahilya Saaj', `
+          <nav class="flex flex-col gap-2 text-title-md font-headline">
+            <a href="#hero" class="py-2 border-b border-outline-subtle hover:text-primary" data-nav-close>Home</a>
+            <a href="#heritage-edit" class="py-2 border-b border-outline-subtle hover:text-primary" data-nav-close>Heritage Edit</a>
+            <a href="#bestsellers" class="py-2 border-b border-outline-subtle hover:text-primary" data-nav-close>Bestsellers</a>
+            <a href="#wear-showcase" class="py-2 border-b border-outline-subtle hover:text-primary" data-nav-close>See How It Adorns You</a>
+            <a href="#craftsmanship" class="py-2 border-b border-outline-subtle hover:text-primary" data-nav-close>Our Story</a>
+            <a href="#styling-guide" class="py-2 border-b border-outline-subtle hover:text-primary" data-nav-close>Styling Guide</a>
+          </nav>
+        `);
+        modalBody.querySelectorAll('[data-nav-close]').forEach(a => a.addEventListener('click', closeModal));
+      });
+
+      document.getElementById('styling-tips-btn')?.addEventListener('click', () => {
+        openModal('Bridal & Saree Styling Guide', `
+          <div class="space-y-3 text-body-md text-muted-text">
+            <p><strong class="text-dark-text">Deep V / Sweetheart Blouse:</strong> Layer an Antique Gold Choker close to the collarbone with a longer Heritage Rani Haar.</p>
+            <p><strong class="text-dark-text">High-Neck Paithani:</strong> Skip the necklace and let statement Chandbali Jhumkas paired with a Royal Kundan Kada shine.</p>
+            <p><strong class="text-dark-text">Care Ritual:</strong> Apply fragrance before putting on 1-gram gold pieces and wipe dry with soft muslin after celebrations.</p>
+          </div>
+        `);
+      });
+
+      // Footer info anchor modals
+      const footerInfo = {
+        '#faq': ['Frequently Asked Questions', 'All Ahilya Saaj 1-gram gold jewellery is crafted on skin-safe brass/copper alloy with multi-layer micro-gold plating and arrives in velvet keepsake boxes.'],
+        '#shipping': ['Shipping & Insured Delivery', 'Complimentary pan-India insured delivery on orders above ₹999. Dispatch within 24–48 business hours from our Pune atelier.'],
+        '#returns': ['Returns & Exchanges', 'Hassle-free 7-day size exchange or transit-damage replacement with original velvet packaging intact.'],
+        '#care': ['1-Gram Gold Jewellery Care', 'Keep away from direct perfume, hairspray, and water. Store individually in airtight zip pouches inside your Ahilya velvet box.'],
+        '#contact': ['Boutique Concierge', 'Email: care@ahilyasaaj.in · WhatsApp Concierge: +91 20 2553 0199 (Mon–Sun, 10:30 AM – 8:30 PM IST).'],
+        '#store': ['Flagship Boutique Location', 'Ahilya Saaj Atelier, Fergusson College Road, Shivajinagar, Pune 411004. Private bridal appointments available daily.'],
+        '#privacy': ['Privacy Policy', 'Patron details and bridal order histories remain strictly confidential and are never shared with third-party marketers.'],
+        '#terms': ['Terms & Conditions', 'Prices include applicable GST. Handcrafted kundan & pearl finishes may exhibit natural artisanal variations.']
+      };
+      document.querySelectorAll('footer a[href^="#"]').forEach((link) => {
+        const href = link.getAttribute('href');
+        if (footerInfo[href]) {
+          link.addEventListener('click', (e) => {
+            e.preventDefault();
+            openModal(footerInfo[href][0], '<p class="text-body-md text-muted-text">' + footerInfo[href][1] + '</p>');
+          });
+        }
+      });
+
+      // Newsletter feedback
+      const form = document.getElementById('newsletter-form');
+      const status = document.getElementById('newsletter-status');
+      if (form && status) {
+        form.addEventListener('submit', (e) => {
+          e.preventDefault();
+          status.textContent = 'Welcome to the Ahilya Saaj circle.';
+          status.classList.remove('hidden');
+          form.reset();
+        });
+      }
+
+      // GSAP Scroll-triggered animations (respects reduced motion)
+      const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (!prefersReduced && typeof gsap !== 'undefined' && typeof ScrollTrigger !== 'undefined') {
+        gsap.registerPlugin(ScrollTrigger);
+        gsap.from('.hero-stagger', {
+          y: 16,
+          duration: 0.7,
+          stagger: 0.08,
+          ease: 'power3.out',
+          clearProps: 'transform'
+        });
+
+        gsap.utils.toArray('.reveal-up').forEach((el) => {
+          gsap.from(el, {
+            y: 20,
+            duration: 0.65,
+            ease: 'power2.out',
+            immediateRender: false,
+            clearProps: 'transform',
+            scrollTrigger: { trigger: el, start: 'top 90%', once: true }
+          });
+        });
+
+        gsap.utils.toArray('.reveal-left').forEach((el) => {
+          gsap.from(el, {
+            x: -24,
+            duration: 0.7,
+            ease: 'power2.out',
+            immediateRender: false,
+            clearProps: 'transform',
+            scrollTrigger: { trigger: el, start: 'top 90%', once: true }
+          });
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

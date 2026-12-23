@@ -6,8 +6,8 @@
 const READYMADE_TEMPLATES = [
   {
     id: "ahilya-saaj",
-    name: "Ahilya Saaj",
-    subtitle: "साज तुमच्या सौंदर्याचा · Luxury Fashion & Imitation Jewellery",
+    name: "Ahilya Saaj · Classic Heritage Store",
+    subtitle: "साज तुमच्या सौंदर्याचा · Multi-Page Catalog & Photo Try-On",
     category: "Bridal & Imitation Jewellery",
     styleBadge: "Heritage Burgundy & Champagne Gold",
     status: "Ready Live Demo",
@@ -39,6 +39,42 @@ const READYMADE_TEMPLATES = [
       "Photo Try-On Studio",
       "Wishlist & Account",
       "Pune Store Visit"
+    ]
+  },
+  {
+    id: "ahilya-saaj-editorial",
+    name: "Ahilya Saaj · Royal Editorial Lookbook",
+    subtitle: "4-Slide Bridal Hero · Arch Gallery & Live On-Model Stage",
+    category: "Bridal & 1-Gram Gold Lookbook",
+    styleBadge: "Royal Crimson, Soft Peach & Gold",
+    status: "Ready Live Demo",
+    liveUrl: "./templates/ahilya-saaj-editorial/index.html",
+    previewImage: "./templates/ahilya-saaj/assets/4.webp",
+    galleryImages: [
+      "./templates/ahilya-saaj/assets/3.webp",
+      "./templates/ahilya-saaj/assets/6.webp",
+      "./templates/ahilya-saaj/assets/7.webp"
+    ],
+    palette: ["#781F25", "#48191D", "#E8B49F", "#D4AF37"],
+    languages: "English · 1-Gram Gold Heritage",
+    catalogCount: "8 Featured Pieces · 4 Hero Slides",
+    description:
+      "An editorial storytelling & high-fashion lookbook storefront featuring a 4-slide bridal hero carousel, Mughal arch-top collection cards, dark burgundy bestsellers, an interactive 'See How It Adorns You' on-model swapper, tilted saree styling collage, and live Bag/Search/Wishlist drawers.",
+    highlights: [
+      "4-Slide Bridal Hero Carousel (Timeless Elegance, Peshwai Grandeur, Temple Heritage, Modern Tradition)",
+      "Interactive On-Model Jewellery Swapper ('See How It Adorns You') + Arch-Top Heritage Edit",
+      "Live Shopping Bag Drawer, Instant Catalog Search, Wishlist Sync & GSAP Scroll Animations",
+      "Tilted Polaroid Saree Styling Collage, Artisan Story & Interactive Policy/Support Modals"
+    ],
+    pagesIncluded: [
+      "4-Slide Hero Carousel",
+      "Arch Heritage Edit",
+      "Burgundy Bestsellers",
+      "On-Model Lookbook",
+      "Craftsmanship Story",
+      "Styling Collage",
+      "Bag & Search Drawers",
+      "Client Testimonials"
     ]
   }
 ];
