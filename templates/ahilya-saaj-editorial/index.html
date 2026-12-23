@@ -271,17 +271,36 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     <main class="flex-1">
 
       <!-- 2. HERO BANNER SECTION (4-SLIDE LUXURY EDITORIAL CAROUSEL) -->
-      <section id="hero" class="relative w-full bg-dark-burgundy overflow-hidden pt-24 pb-12 lg:pt-28 lg:pb-14">
-        <!-- Slides Container -->
-        <div id="hero-slides" class="relative min-h-[460px]">
+      <section id="hero" class="relative w-full bg-dark-burgundy overflow-hidden pt-24 pb-8 lg:pt-28 lg:pb-10">
+        <!-- Full-Bleed Edge-to-Edge Slide Backgrounds (Zero top/bottom gap) -->
+        <div id="hero-backgrounds" class="absolute inset-0 pointer-events-none overflow-hidden">
+          <div class="hero-bg-layer absolute inset-0" data-bg-slide="0">
+            <img src="../ahilya-saaj/assets/hero.webp" alt="" aria-hidden="true" loading="eager" class="w-full h-full object-cover object-[75%_20%] sm:object-right">
+            <div class="absolute inset-0 bg-gradient-to-r from-dark-burgundy via-dark-burgundy/80 to-dark-burgundy/10"></div>
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-burgundy/65 via-transparent to-dark-burgundy/35"></div>
+          </div>
+          <div class="hero-bg-layer absolute inset-0 hidden" data-bg-slide="1">
+            <img src="../ahilya-saaj/assets/4.webp" alt="" aria-hidden="true" loading="eager" class="w-full h-full object-cover object-center">
+            <div class="absolute inset-0 bg-gradient-to-r from-dark-burgundy via-dark-burgundy/85 to-dark-burgundy/25"></div>
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-burgundy/75 via-transparent to-dark-burgundy/40"></div>
+          </div>
+          <div class="hero-bg-layer absolute inset-0 hidden" data-bg-slide="2">
+            <img src="../ahilya-saaj/assets/2.webp" alt="" aria-hidden="true" loading="eager" class="w-full h-full object-cover object-center">
+            <div class="absolute inset-0 bg-gradient-to-r from-dark-burgundy via-dark-burgundy/85 to-dark-burgundy/25"></div>
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-burgundy/75 via-transparent to-dark-burgundy/40"></div>
+          </div>
+          <div class="hero-bg-layer absolute inset-0 hidden" data-bg-slide="3">
+            <img src="../ahilya-saaj/assets/1.webp" alt="" aria-hidden="true" loading="eager" class="w-full h-full object-cover object-center">
+            <div class="absolute inset-0 bg-gradient-to-r from-dark-burgundy via-dark-burgundy/85 to-dark-burgundy/25"></div>
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-burgundy/75 via-transparent to-dark-burgundy/40"></div>
+          </div>
+        </div>
+
+        <!-- Slides Foreground Content -->
+        <div id="hero-slides" class="relative z-10 min-h-[460px]">
 
           <!-- Slide 1 -->
           <div class="hero-slide relative" data-slide="0">
-            <div class="absolute inset-0 -top-24 -bottom-14">
-              <img src="../ahilya-saaj/assets/hero.webp" alt="Traditional Indian bridal model wearing gold mathapatti, chandbali earrings, layered kundan necklaces, and hand hathphool jewellery" loading="eager" class="hero-bg-img w-full h-full object-cover object-right scale-105 transition-transform duration-image-zoom">
-              <div class="absolute inset-0 bg-gradient-to-r from-dark-burgundy via-dark-burgundy/85 to-transparent"></div>
-              <div class="absolute inset-0 bg-gradient-to-t from-dark-burgundy/70 via-transparent to-dark-burgundy/40"></div>
-            </div>
             <div class="relative z-10 max-w-7xl mx-auto px-page-x-mobile lg:px-page-x grid grid-cols-1 lg:grid-cols-12 items-center min-h-[460px]">
               <div class="lg:col-span-6 flex flex-col items-start gap-gutter-md py-6">
                 <span class="hero-stagger font-eyebrow text-eyebrow uppercase text-soft-peach tracking-widest" data-design-text-token="eyebrow">
@@ -320,11 +339,6 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
           <!-- Slide 2 -->
           <div class="hero-slide relative hidden" data-slide="1">
-            <div class="absolute inset-0 -top-24 -bottom-14">
-              <img src="../ahilya-saaj/assets/4.webp" alt="Traditional Indian royal kundan, ruby and emerald choker necklace" loading="eager" class="hero-bg-img w-full h-full object-cover object-center scale-105 transition-transform duration-image-zoom">
-              <div class="absolute inset-0 bg-gradient-to-r from-dark-burgundy via-dark-burgundy/85 to-transparent"></div>
-              <div class="absolute inset-0 bg-gradient-to-t from-dark-burgundy/70 via-transparent to-dark-burgundy/40"></div>
-            </div>
             <div class="relative z-10 max-w-7xl mx-auto px-page-x-mobile lg:px-page-x grid grid-cols-1 lg:grid-cols-12 items-center min-h-[460px]">
               <div class="lg:col-span-6 flex flex-col items-start gap-gutter-md py-6">
                 <span class="font-eyebrow text-eyebrow uppercase text-soft-peach tracking-widest" data-design-text-token="eyebrow">
@@ -363,11 +377,6 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
           <!-- Slide 3 -->
           <div class="hero-slide relative hidden" data-slide="2">
-            <div class="absolute inset-0 -top-24 -bottom-14">
-              <img src="../ahilya-saaj/assets/2.webp" alt="Antique temple gold pearl jhumkas crafted in heritage style" loading="eager" class="hero-bg-img w-full h-full object-cover object-center scale-105 transition-transform duration-image-zoom">
-              <div class="absolute inset-0 bg-gradient-to-r from-dark-burgundy via-dark-burgundy/85 to-transparent"></div>
-              <div class="absolute inset-0 bg-gradient-to-t from-dark-burgundy/70 via-transparent to-dark-burgundy/40"></div>
-            </div>
             <div class="relative z-10 max-w-7xl mx-auto px-page-x-mobile lg:px-page-x grid grid-cols-1 lg:grid-cols-12 items-center min-h-[460px]">
               <div class="lg:col-span-6 flex flex-col items-start gap-gutter-md py-6">
                 <span class="font-eyebrow text-eyebrow uppercase text-soft-peach tracking-widest" data-design-text-token="eyebrow">
@@ -406,11 +415,6 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
           <!-- Slide 4 -->
           <div class="hero-slide relative hidden" data-slide="3">
-            <div class="absolute inset-0 -top-24 -bottom-14">
-              <img src="../ahilya-saaj/assets/1.webp" alt="Festive pearl and kundan necklace crafted for contemporary celebrations" loading="eager" class="hero-bg-img w-full h-full object-cover object-center scale-105 transition-transform duration-image-zoom">
-              <div class="absolute inset-0 bg-gradient-to-r from-dark-burgundy via-dark-burgundy/85 to-transparent"></div>
-              <div class="absolute inset-0 bg-gradient-to-t from-dark-burgundy/70 via-transparent to-dark-burgundy/40"></div>
-            </div>
             <div class="relative z-10 max-w-7xl mx-auto px-page-x-mobile lg:px-page-x grid grid-cols-1 lg:grid-cols-12 items-center min-h-[460px]">
               <div class="lg:col-span-6 flex flex-col items-start gap-gutter-md py-6">
                 <span class="font-eyebrow text-eyebrow uppercase text-soft-peach tracking-widest" data-design-text-token="eyebrow">
@@ -1065,6 +1069,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
       // Hero 4-Slide Banner Carousel
       const slides = document.querySelectorAll('.hero-slide');
+      const bgLayers = document.querySelectorAll('.hero-bg-layer');
       const dots = document.querySelectorAll('.hero-dot');
       const prevBtn = document.getElementById('hero-prev');
       const nextBtn = document.getElementById('hero-next');
@@ -1076,6 +1081,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         if (!slides.length) return;
         currentSlide = (index + slides.length) % slides.length;
         slides.forEach((s, i) => s.classList.toggle('hidden', i !== currentSlide));
+        bgLayers.forEach((b, i) => b.classList.toggle('hidden', i !== currentSlide));
         dots.forEach((d, i) => {
           d.classList.toggle('w-6', i === currentSlide);
           d.classList.toggle('bg-champagne-gold', i === currentSlide);
