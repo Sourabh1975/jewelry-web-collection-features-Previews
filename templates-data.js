@@ -33,12 +33,12 @@ const READYMADE_TEMPLATES = [
     pagesIncluded: [
       "Home Showcase",
       "Shop All & Filters",
+      "Full Product Detail Page",
       "Quick View Modal",
       "Bag & SAAJ15 Promo",
       "Demo Checkout",
       "Photo Try-On Studio",
-      "Wishlist & Account",
-      "Pune Store Visit"
+      "Wishlist & Account"
     ]
   },
   {
@@ -69,12 +69,12 @@ const READYMADE_TEMPLATES = [
     pagesIncluded: [
       "4-Slide Hero Carousel",
       "Arch Heritage Edit",
+      "Shop Catalog & Filters",
+      "Full Product Detail Page",
       "Burgundy Bestsellers",
       "On-Model Lookbook",
       "Craftsmanship Story",
-      "Styling Collage",
-      "Bag & Search Drawers",
-      "Client Testimonials"
+      "Bag & Search Drawers"
     ]
   }
 ];

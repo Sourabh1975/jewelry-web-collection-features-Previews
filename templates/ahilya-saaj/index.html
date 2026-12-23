@@ -293,6 +293,7 @@
       </section>
 
     </main>
+    <main id="product-page" hidden class="flex-1"></main>
     <main id="top" class="flex-1">
 
       <!-- Hero Banner -->
@@ -950,7 +951,7 @@
     </div>
 
 <dialog id="panel"></dialog>
-<a id="template-return-pill" href="../../templates.html" hidden>← Template Pages</a>
+<div id="template-return-pill" hidden><a href="../../templates.html">← Template Pages</a><button type="button" id="dismiss-return-pill" aria-label="Dismiss template switcher">×</button></div>
 <script src="catalog.js"></script><script src="store.js"></script>
-<script>if(window.self===window.top){document.getElementById('template-return-pill').hidden=false;}</script>
+<script>(function(){var p=document.getElementById('template-return-pill'),b=document.getElementById('dismiss-return-pill');if(window.self===window.top&&p&&!sessionStorage.getItem('as_pill_dismissed')){p.hidden=false;}if(b){b.addEventListener('click',function(){if(p)p.hidden=true;try{sessionStorage.setItem('as_pill_dismissed','1');}catch(_){}});}})();</script>
 </body></html>

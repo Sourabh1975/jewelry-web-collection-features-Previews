@@ -60,6 +60,7 @@
                 </div>
                 <div class="flex flex-wrap items-center gap-2 pt-2">
                   <button type="button" onclick="addToBag('${p.name}')" class="px-5 py-2 rounded-sm bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container">Add to Bag</button>
+                  <a href="#product/${p.id}" class="px-4 py-2 rounded-sm border border-champagne-gold text-light-primary font-label text-label-md hover:bg-light-surface-container">View Details</a>
                   <button type="button" onclick="openQuickView(${p.id})" class="px-4 py-2 rounded-sm border border-light-outline-variant text-light-on-surface font-label text-label-md hover:border-champagne-gold">Quick View</button>
                   <button type="button" onclick="toggleWishlist(this, '${p.name}')" aria-label="Add ${p.name} to wishlist" class="p-2 rounded-sm border border-light-outline-variant text-light-on-surface hover:text-light-primary">
                     <span class="material-symbols-outlined text-[18px]">favorite</span>
@@ -102,6 +103,9 @@
                 <button type="button" onclick="addToBag('${p.name}')" class="flex-1 py-2 px-3 rounded-sm bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors duration-state-change">
                   <span data-design-text-token="label-md">Add to Bag</span>
                 </button>
+                <a href="#product/${p.id}" class="py-2 px-3 rounded-sm border border-light-outline-variant text-light-on-surface font-label text-label-md hover:border-champagne-gold transition-colors duration-state-change">
+                  <span>View</span>
+                </a>
                 <a href="#try-on" class="py-2 px-3 rounded-sm border border-champagne-gold text-light-primary font-label text-label-md hover:bg-light-surface-container transition-colors duration-state-change">
                   <span data-design-text-token="label-md">Try On</span>
                 </a>

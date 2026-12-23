@@ -37,19 +37,132 @@ function sync(){
   btn.setAttribute('aria-pressed',liked)
   btn.setAttribute('aria-label',(liked?'Remove from wishlist ':'Add to wishlist ')+p.name)
   btn.querySelector('span').style.fontVariationSettings='"FILL" '+Number(liked)
-  card.querySelector('h3').innerHTML='<button onclick="openQuickView('+p.id+')">'+p.name+'</button>'
-  card.querySelector('img').onclick=()=>openQuickView(p.id)
+  card.querySelector('h3').innerHTML='<a href="#product/'+p.id+'">'+p.name+'</a>'
+  card.querySelector('img').onclick=()=>{location.hash='#product/'+p.id}
   const link=card.querySelector('a[href$="try-on"]')
   if(link)link.onclick=e=>{e.preventDefault();studio(p.id)}
  })
  translate(state.lang);save()
 }
+const pdpState={qty:1,finish:'22K Antique Matte',size:null,tab:'specs',thumbIdx:0,zoomed:false,pin:'411004'}
+function pdpSizesFor(p){
+ if(p.category==='Rings')return['US 6 (16.5mm)','US 7 (17.3mm)','US 8 (18.1mm)','Adjustable']
+ if(p.category==='Bangles')return['2.4 (Small)','2.6 (Medium)','2.8 (Large)']
+ if(p.category==='Necklaces')return['16" Choker + Dori','18" Princess + Dori']
+ return['Standard Comfort Fit']
+}
+function openProductPage(id){
+ const p=product(id)||PRODUCTS[0]
+ const sizes=pdpSizesFor(p)
+ if(!sizes.includes(pdpState.size))pdpState.size=sizes[0]
+ const thumbs=[
+  {src:p.img,label:'Studio'},
+  {src:'assets/hero.webp',label:'Styled Look'},
+  {src:p.img,label:'Close-Up'},
+  {src:'assets/4.webp',label:'Bridal Edit'}
+ ]
+ const activeThumb=thumbs[pdpState.thumbIdx]||thumbs[0]
+ const related=PRODUCTS.filter(x=>x.id!==p.id).slice(0,4)
+ const tabHtml={
+  specs:`<div class="pdp-spec-table"><div><strong>Craft Finish</strong><br>${pdpState.finish}</div><div><strong>Base Metal</strong><br>Skin-safe Jeweller's Brass</div><div><strong>Selected Fit</strong><br>${pdpState.size}</div><div><strong>SKU</strong><br>AS-${100+p.id}-${p.category.slice(0,2).toUpperCase()}</div></div>`,
+  care:`Keep jewellery dry. Apply perfume &amp; hairspray first, wipe gently with a soft muslin cloth after wear, and store separately in the velvet Ahilya keepsake box.`,
+  shipping:`Complimentary pan-India insured delivery above ₹999. Dispatched within 24–48 hours from our Pune flagship with 7-day easy exchange.`
+ }[pdpState.tab]
+ const liked=state.wish.includes(p.id)
+ $('#product-page').innerHTML=`
+  <div class="pdp-wrap">
+   <nav class="pdp-crumb" aria-label="Breadcrumb">
+    <a href="#top">Home</a><span>/</span>
+    <a href="#shop">All Jewellery</a><span>/</span>
+    <a href="#shop/${encodeURIComponent(p.category)}">${p.category}</a><span>/</span>
+    <span>${p.name}</span>
+   </nav>
+   <div class="pdp-grid">
+    <div class="pdp-gallery">
+     <div id="pdp-zoom-box" class="pdp-main-frame ${pdpState.zoomed?'is-zoomed':''}" onclick="pdpState.zoomed=!pdpState.zoomed;openProductPage(${p.id})">
+      <img src="${activeThumb.src}" alt="${p.name} — ${activeThumb.label}">
+      <span class="pdp-badge">${p.fewLeft?'Only Few Left':p.discount}</span>
+     </div>
+     <div class="pdp-thumbs">
+      ${thumbs.map((t,i)=>`<button type="button" class="pdp-thumb ${i===pdpState.thumbIdx?'is-active':''}" onclick="pdpState.thumbIdx=${i};pdpState.zoomed=false;openProductPage(${p.id})"><img src="${t.src}" alt="${t.label}"><span>${t.label}</span></button>`).join('')}
+     </div>
+    </div>
+    <div class="pdp-info">
+     <div class="pdp-cat-row">
+      <span class="pdp-cat">${p.category} · ${p.type} · ${p.occasion}</span>
+      <span class="pdp-rating">★ ${p.rating} (${p.reviews} verified reviews)</span>
+     </div>
+     <h1 class="pdp-title">${p.name}</h1>
+     <div class="pdp-price-row">
+      <span class="pdp-price">${money(p.price)}</span>
+      <span class="pdp-mrp">${money(p.oldPrice)}</span>
+      <span class="pdp-save">${p.discount}</span>
+     </div>
+     <p class="pdp-tax-note">Inclusive of GST · Code <strong>SAAJ15</strong> saves 15% on Festive sets · Click image to zoom</p>
+     <p class="pdp-desc">Handcrafted in our Pune heritage atelier featuring multi-layer ${p.type.toLowerCase()} artistry, skin-safe comfort finish, and heirloom velvet box presentation for weddings and celebrations.</p>
+
+     <div class="pdp-block">
+      <span class="pdp-label">Finish / Plating: ${pdpState.finish}</span>
+      <div class="pdp-pills">
+       ${[['22K Antique Matte','#cfa352'],['Champagne Gold','#e6c785'],['Rose Gold Polish','#dca495']].map(([f,hex])=>`<button type="button" class="pdp-pill-btn ${pdpState.finish===f?'is-active':''}" onclick="pdpState.finish='${f}';openProductPage(${p.id})"><span class="pdp-dot" style="background:${hex}"></span>${f}</button>`).join('')}
+      </div>
+     </div>
+
+     <div class="pdp-block">
+      <span class="pdp-label">Size / Fit</span>
+      <div class="pdp-pills">
+       ${sizes.map(s=>`<button type="button" class="pdp-pill-btn ${pdpState.size===s?'is-active':''}" onclick="pdpState.size='${s}';openProductPage(${p.id})">${s}</button>`).join('')}
+      </div>
+     </div>
+
+     <div class="pdp-actions">
+      <div class="pdp-qty">
+       <button type="button" aria-label="Decrease quantity" onclick="pdpState.qty=Math.max(1,pdpState.qty-1);openProductPage(${p.id})">−</button>
+       <span>${pdpState.qty}</span>
+       <button type="button" aria-label="Increase quantity" onclick="pdpState.qty+=1;openProductPage(${p.id})">+</button>
+      </div>
+      <button type="button" class="pdp-btn-primary" onclick="state.bag[${p.id}]=(state.bag[${p.id}]||0)+pdpState.qty;sync();showToast('${p.name} ('+pdpState.qty+') added to bag')">Add to Bag</button>
+      <button type="button" class="pdp-btn-gold" onclick="state.bag[${p.id}]=(state.bag[${p.id}]||0)+pdpState.qty;sync();bag()">Buy Now</button>
+      <button type="button" class="pdp-btn-outline" onclick="studio(${p.id})">Try On</button>
+      <button type="button" class="pdp-btn-outline" onclick="toggleWishlist(this,'${p.name}');openProductPage(${p.id})">${liked?'♥ Saved':'♡ Wishlist'}</button>
+     </div>
+
+     <div class="pdp-pin-box">
+      <span class="pdp-label" style="margin-bottom:4px">Delivery &amp; Boutique Pickup Check</span>
+      <div class="pdp-pin-row">
+       <input id="pdp-pin-in" type="text" maxlength="6" value="${pdpState.pin}" placeholder="Enter 6-digit PIN code">
+       <button type="button" onclick="pdpState.pin=document.getElementById('pdp-pin-in').value.trim()||'411004';openProductPage(${p.id})">Check</button>
+      </div>
+      <p class="pdp-pin-msg">✓ Free insured delivery to PIN ${pdpState.pin} in 2–4 business days · Pune boutique pickup available</p>
+     </div>
+
+     <div class="pdp-block">
+      <div class="pdp-tabs-nav">
+       ${[['specs','Specifications'],['care','Jewellery Care'],['shipping','Shipping &amp; Exchange']].map(([k,lbl])=>`<button type="button" class="pdp-tab-btn ${pdpState.tab===k?'is-active':''}" onclick="pdpState.tab='${k}';openProductPage(${p.id})">${lbl}</button>`).join('')}
+      </div>
+      <div class="pdp-tab-panel">${tabHtml}</div>
+     </div>
+    </div>
+   </div>
+
+   <section class="pdp-related">
+    <h2>Pair It With · Related Jewellery</h2>
+    <div class="pdp-related-grid">
+     ${related.map(r=>`<a class="pdp-rel-card" href="#product/${r.id}"><img src="${r.img}" alt="${r.name}"><div class="pdp-rel-body"><span style="font-size:11px;color:#803545;text-transform:uppercase;letter-spacing:.08em">${r.category}</span><h3>${r.name}</h3><p>${money(r.price)}</p></div></a>`).join('')}
+    </div>
+   </section>
+  </div>`
+}
 function route(){
  panel.close()
  const [target,filter]=location.hash.slice(1).split('/')
- const shop=target==='shop'
- $('#shop').hidden=!shop;$('#top').hidden=shop
+ const shop=target==='shop', prod=target==='product'
+ $('#shop').hidden=!shop;$('#product-page').hidden=!prod;$('#top').hidden=shop||prod
  bar.hidden=true
+ if(prod){
+  pdpState.qty=1;pdpState.thumbIdx=0;pdpState.zoomed=false
+  openProductPage(Number(filter)||1)
+ }
  if(shop){
   resetAllFilters()
   const val=decodeURIComponent(filter||'')
@@ -58,7 +171,7 @@ function route(){
   if(option){option.checked=true;applyFilters()}
   if(tab)selectCategoryTab(val,tab)
  }
- if(shop||!target||target==='top')requestAnimationFrame(()=>window.scrollTo(0,0))
+ if(shop||prod||!target||target==='top')requestAnimationFrame(()=>window.scrollTo(0,0))
  else document.getElementById(target)?.scrollIntoView()
 }
 window.onhashchange=route
@@ -78,7 +191,7 @@ function toggleSearchBar(){
 search.oninput=()=>{
  if($('#shop').hidden){
   history.pushState(null,'','#shop')
-  $('#top').hidden=true;$('#shop').hidden=false
+  $('#top').hidden=true;$('#product-page').hidden=true;$('#shop').hidden=false
   const q=search.value;resetAllFilters();search.value=q
  }
  window.scrollTo(0,0);applyFilters()
@@ -117,7 +230,7 @@ const addBtn=p=>'<button class="primary" onclick="addToBag(product('+p.id+').nam
 function openQuickView(id){
  const p=product(id)
  modal(p.name,`<img class="detail" src="${p.img}" alt="${p.name}"><p>${p.type} · ${p.category} · ${p.occasion}</p><strong>${money(p.price)}</strong> <s>${money(p.oldPrice)}</s> · ${p.discount}
- ${addBtn(p)}<button onclick="studio(${id})">Try On</button> <button onclick="toggleWishlist(this,product(${id}).name)">${state.wish.includes(id)?'Remove from wishlist':'Save to wishlist'}</button>`)
+ ${addBtn(p)}<a href="#product/${id}">View Full Product Page →</a> <button onclick="studio(${id})">Try On</button> <button onclick="toggleWishlist(this,product(${id}).name)">${state.wish.includes(id)?'Remove from wishlist':'Save to wishlist'}</button>`)
 }
 function row(p,controls){
  return `<div class="item"><button onclick="openQuickView(${p.id})"><img src="${p.img}" alt="${p.name}"></button><div><b>${p.name}</b><p>${money(p.price)}</p>${controls}</div></div>`
